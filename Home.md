@@ -1,1 +1,8 @@
-Welcome to the scala wiki!
+
+### 스칼라 입문 스터디 (SBE Study)
+
+* 일시: 2010년 10월 23일 부터 격주 토요일
+* 장소: 참여자 수에 따라 결정
+* 수준: 스칼라 입문
+* 교재: Scala By Example(www.scala-lang.org/docu/files/ScalaByExample.pdf)
+* [[스터디참가하기전에]]
