@@ -85,9 +85,9 @@ bb:hellosbt anarcher$ sbt
 > idea 
 [info] 
 [info] == idea ==
-[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/.idea
-[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/project/project.iml
-[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/hellosbt.iml
+[info] Created /scm/gits/codeport/scala/hellosbt/.idea
+[info] Created /scm/gits/codeport/scala/hellosbt/project/project.iml
+[info] Created /scm/gits/codeport/scala/hellosbt/hellosbt.iml
 [info] == idea ==
 [success] Successful.
 </code></pre>
