@@ -59,7 +59,7 @@ class Project(info:ProjectInfo) extends DefaultProject(info) {
 
 ### 플러그인 설정하기 
 
-* 간단하게 IntelliJ 플러그인을 설정해 보겠습니다.
+* 간단하게 IntelliJ 플러그인을 설정해 보겠습니다. [https://github.com/mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea)
 * project/plugins/Plugins.scala
 ```scala
 import sbt._
@@ -91,6 +91,8 @@ bb:hellosbt anarcher$ sbt
 [info] == idea ==
 [success] Successful.
 </code></pre>
+
+
 
 
 
