@@ -92,6 +92,69 @@ bb:hellosbt anarcher$ sbt
 [success] Successful.
 </code></pre>
 
+### 간단한 Task 만들어 보기.
+* 예를 들어, 컴파일때에 logs라는 디렉토리를 만들고, clean할때 함께 이 디렉토리도 정리하려면 어떻게 해야 할까요? 간단하게 구현해보면 다음과 같습니다.
+```scala
+class Project(info:ProjectInfo) extends DefaultProject(info) with IdeaProject {
+
+  val casbah = "com.novus" % "casbah_2.8.0" % "1.0.8.5"
+  val bumnetworksRepo = "bumnetworks Repo" at "http://repo.bumnetworks.com/releases/"
+
+  val logsPath = "logs"
+  lazy val mkdirLogs = task {
+    logsPath.asFile.mkdirs()
+    None
+  } describedAs "mkdir logs/ "
+  
+  lazy val cleanLogs =  cleanTask(logsPath) describedAs ("clean logs/  ")
+
+  override def compileAction = super.compileAction dependsOn(mkdirLogs)
+  override def cleanAction = super.cleanAction dependsOn(cleanLogs)
+
+}
+```
+<pre><code>
+> mkdir-logs 
+[info] 
+[info] == mkdir-logs ==
+[info] == mkdir-logs ==
+[success] Successful.
+[info] 
+[info] Total time: 0 s, completed 2010. 12. 26 #########:37
+> compile 
+[info] 
+[info] == mkdir-logs ==
+[info] == mkdir-logs ==
+[info] 
+[info] == compile ==
+[info]   Source analysis: 0 new/modified, 0 indirectly invalidated, 0 removed.
+[info] Compiling main sources...
+[info] Nothing to compile.
+[info]   Post-analysis: 0 classes.
+[info] == compile ==
+[success] Successful.
+
+> clean-lib 
+[info] 
+[info] == clean-lib ==
+[info] == clean-lib ==
+[success] Successful.
+> clean
+[info] 
+[info] == clean-logs ==
+[info] Deleting directory /scm/gits/codeport/scala/hellosbt/logs
+[info] == clean-logs ==
+[info] 
+[info] == clean ==
+[info] Deleting directory /scm/gits/codeport/scala/hellosbt/target/scala_2.8.1
+[info] == clean ==
+[success] Successful.
+</code></pre>
+
+ * [http://code.google.com/p/simple-build-tool/wiki/CustomActions](http://code.google.com/p/simple-build-tool/wiki/CustomActions)
+ * [http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html](http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html)
+
+
 
 
 
