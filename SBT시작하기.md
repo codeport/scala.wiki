@@ -134,10 +134,10 @@ class Project(info:ProjectInfo) extends DefaultProject(info) with IdeaProject {
 [info] == compile ==
 [success] Successful.
 
-> clean-lib 
+> clean-logs 
 [info] 
-[info] == clean-lib ==
-[info] == clean-lib ==
+[info] == clean-logs ==
+[info] == clean-logs ==
 [success] Successful.
 > clean
 [info] 
@@ -151,12 +151,12 @@ class Project(info:ProjectInfo) extends DefaultProject(info) with IdeaProject {
 [success] Successful.
 </code></pre>
 
- * [http://code.google.com/p/simple-build-tool/wiki/CustomActions](http://code.google.com/p/simple-build-tool/wiki/CustomActions)
- * [http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html](http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html)
+ * 참고 
+     * [http://code.google.com/p/simple-build-tool/wiki/CustomActions](http://code.google.com/p/simple-build-tool/wiki/CustomActions)
+     * [http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html](http://simple-build-tool.googlecode.com/svn/artifacts/latest/api/sbt/DefaultProject.html)
 
----
 
- * 저도 첨 써보는 것이라서 잘은 모릅니다. -- anarcher
+
 
 
 
