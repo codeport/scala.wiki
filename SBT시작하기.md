@@ -76,7 +76,7 @@ class Project(info:ProjectInfo) extends DefaultProject(info) with IdeaProject {
 
 ```
 
-```
+<pre><code>
 bb:hellosbt anarcher$ sbt
 [info] Recompiling project definition...
 [info]    Source analysis: 1 new/modified, 0 indirectly invalidated, 0 removed.
@@ -90,7 +90,8 @@ bb:hellosbt anarcher$ sbt
 [info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/hellosbt.iml
 [info] == idea ==
 [success] Successful.
-```
+</code></pre>
+
 
 
 
