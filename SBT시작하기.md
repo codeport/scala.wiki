@@ -55,6 +55,7 @@ class Project(info:ProjectInfo) extends DefaultProject(info) {
 ```
   * 딱보시면 아시겠지만 casbah는 라이브러리 설정리고 bumn..Repo는 레파지토리 설정입니다. 
   * sbt는 디렉로리 구조를 보시면 아시겠지만.   lib와 lib_managed으로 나누어져있습니다. 즉 lib_managed는 위와 같은 의존성 설정으로 관리되는 패캐지들이 존재하고 lib은 의존성 관리 없이 추가되는 라이브러리 공간입니다. (저는 이 구조가 마음에 들더군요. :-)
+  * 이렇게 설정하고 sbt을 실행하면 설정이 변경되었다는 감지하여 update가 자동으로 이루어지지만 sbt 콘솔로 사용중일때에는 reload , update을 해야 됩니다. 
 
 ### 플러그인 설정하기 
 
@@ -63,14 +64,34 @@ class Project(info:ProjectInfo) extends DefaultProject(info) {
 ```scala
 import sbt._
 class Plugins(info: ProjectInfo) extends PluginDefinition(info) {
-  val sbtIdea = "com.github.mpeltonen" % "sbt-idea-plugin" % "0.2.0"
   val sbtIdeaRepo = "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
+  val sbtIdea = "com.github.mpeltonen" % "sbt-idea-plugin" % "0.2.0"
 }
 ```
 * project/build/Project.scala
 ```scala
+class Project(info:ProjectInfo) extends DefaultProject(info) with IdeaProject {
+...
+}
 
 ```
+
+```
+bb:hellosbt anarcher$ sbt
+[info] Recompiling project definition...
+[info]    Source analysis: 1 new/modified, 0 indirectly invalidated, 0 removed.
+[info] Building project hellosbt 0.1 against Scala 2.8.1
+[info]    using Project with sbt 0.7.4 and Scala 2.7.7
+> idea 
+[info] 
+[info] == idea ==
+[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/.idea
+[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/project/project.iml
+[info] Created /Users/anarcher/scm/gits/codeport/scala/hellosbt/hellosbt.iml
+[info] == idea ==
+[success] Successful.
+```
+
 
 
 
