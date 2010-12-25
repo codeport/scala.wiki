@@ -27,14 +27,51 @@ Version [1.0]: 0.1
 Scala version [2.7.7]: 2.8.1
 sbt version [0.7.4]: 
 Getting Scala 2.7.7 ...
-... (omitted..)
+...
 ```
-* 이렇게 생성되는 sbt는 설정에 관련된 파일(build.properties)을 하나만 만듭니다. sbt는 대개 설정에 관련된 파일이 3개정도 있는데요.  나머지 두개는 직접 만들어야 하더군요. (혹시 저만 그럴걸까욤?;  )
 
-```bash
+* 이렇게 생성되는 sbt는 설정에 관련된 파일(build.properties)을 하나만 만듭니다. sbt는 대개 설정에 관련된 파일이 3개정도 있는데요.  나머지 두개는 직접 만들어야 하더군요. (기본적으로 다 많을어주면 편할텐데욤.)
+  <pre><code>
 ./project/build.properties
 ./project/build/Project.scala  # 프로젝트 설정 
-./project/plugins/Plugins.scala # sbt plugins 설정 /
+./project/plugins/Plugins.scala # sbt plugins 설정 
+  </code></pre>
+
+* 디렉토리 구조는 maven의 구조와 흡사합니다.  (src/main/scala ... src/test/scala .. ) 
+
+### Project 설정하기 
+
+* [http://code.google.com/p/simple-build-tool/wiki/BuildConfiguration](http://code.google.com/p/simple-build-tool/wiki/BuildConfiguration)
+* maven의 pom.xml에 해당하는 Project.scala을 만들어 보면,
+```scala
+import sbt._
+
+class Project(info:ProjectInfo) extends DefaultProject(info) {
+
+    val casbah = "com.novus" % "casbah_2.8.0" % "1.0.8.5"   
+    val bumnetworksRepo = "bumnetworks Repo" at "http://repo.bumnetworks.com/releases/"  
+
+}
 ```
+  * 딱보시면 아시겠지만 casbah는 라이브러리 설정리고 bumn..Repo는 레파지토리 설정입니다. 
+  * sbt는 디렉로리 구조를 보시면 아시겠지만.   lib와 lib_managed으로 나누어져있습니다. 즉 lib_managed는 위와 같은 의존성 설정으로 관리되는 패캐지들이 존재하고 lib은 의존성 관리 없이 추가되는 라이브러리 공간입니다. (저는 이 구조가 마음에 들더군요. :-)
+
+### 플러그인 설정하기 
+
+* 간단하게 IntelliJ 플러그인을 설정해 보겠습니다.
+* project/plugins/Plugins.scala
+```scala
+import sbt._
+class Plugins(info: ProjectInfo) extends PluginDefinition(info) {
+  val sbtIdea = "com.github.mpeltonen" % "sbt-idea-plugin" % "0.2.0"
+  val sbtIdeaRepo = "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
+}
+```
+* project/build/Project.scala
+```scala
+
+```
+
+
 
 
