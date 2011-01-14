@@ -7,5 +7,5 @@
 * [[스터디참가하기전에]]
 * [[SBE스터디과제]] 
 * [[SBE스터디퀴즈]]
-    - 12장 관련 퀴즈를 추가했습니다.
+    - [12장 관련 퀴즈](https://github.com/codeport/scala/wiki/Sbequizch12) 를 추가했습니다.
 * [[SBT시작하기]]
