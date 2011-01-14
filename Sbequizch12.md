@@ -4,9 +4,7 @@
 2. Stream과 비슷한 녀석 StreamLike를 만들어 봅시다. (난이도 상) 
 
 3. 다음은 Scaladoc의 Stream에 나오는 예제 코드이다. 읽고 이해해보자.
-    
     ~~~~~~~~~~~~~~~~~~~~~~~~
-
     object Main extends Application {  
        def from(n: Int): Stream[Int] =
          Stream.cons(n, from(n + 1))     
@@ -15,5 +13,4 @@
        def primes = sieve(from(2))
        primes take 10 print
     }
-
     ~~~~~~~~~~~~~~~~~~~~~~~~
