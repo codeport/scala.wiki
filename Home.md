@@ -7,8 +7,5 @@
 * [[스터디참가하기전에]]
 * [[SBE스터디과제]] 
 * [[SBE스터디퀴즈]]
+    - 12장 관련 퀴즈를 추가했습니다.
 * [[SBT시작하기]]
-
-
-- 11/01/15 스터디(Stream, Iterators, Lazy Values) 관련
-    - [Stream을 잘 정리한 블로그(http://blog.danielwellman.com)](http://blog.danielwellman.com/2008/03/streams-in-scal.html)
