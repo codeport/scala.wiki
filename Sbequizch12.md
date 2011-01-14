@@ -5,7 +5,7 @@
 
 3. 다음은 Scaladoc의 Stream에 나오는 예제 코드이다. 읽고 이해해보자.
 
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{ .scala}
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     object Main extends Application {
     
        def from(n: Int): Stream[Int] =
