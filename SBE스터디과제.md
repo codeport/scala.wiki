@@ -23,6 +23,9 @@
 
          scala> res26.map( _:List[Int])
          res29: (List[Int]) => List[Int] = <function1>
+  
+    2. [복잡한 _의 세계](http://www.slideshare.net/normation/scala-dreaded)
+    3. [단독 _ 은 함수가 아니다. 실수에서 배우다](http://stackoverflow.com/questions/2353222/in-scala-what-is-the-difference-between-using-the-and-using-a-named-identifi)
 
 - 14장 Lazy Values
     1. [lazy val 관련 글](http://daily-scala.blogspot.com/2009/09/lazy-val.html) 
