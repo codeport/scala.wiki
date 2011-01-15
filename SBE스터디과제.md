@@ -8,8 +8,9 @@
 
 스터디 5차 과제 (2010/1/15)
 -------------------------------------------
-- 12
+- 12장 Computing with streams
     1. [Stream을 잘 정리한 블로그](http://blog.danielwellman.com/2008/03/streams-in-scal.html) 읽기
-- 14
+
+- 14장 Lazy Values
     1. [lazy val 관련 글](http://daily-scala.blogspot.com/2009/09/lazy-val.html) 읽기
     2. [symbols 관련 글](http://daily-scala.blogspot.com/2010/01/symbols.html) 읽기 (14장의 Symbols, Symbol과는 무관)
