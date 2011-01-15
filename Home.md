@@ -5,7 +5,9 @@
 * 수준: 스칼라 입문
 * 교재: Scala By Example(http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
 * [[스터디참가하기전에]]
-* [[SBE스터디과제]] 
+* [[SBE스터디과제]]
+    - 4차 스터디 과제 추가
+    - 5차 스터디 과제 및 관련 링크 추가 
 * [[SBE스터디퀴즈]]
     - [12장 관련 퀴즈](https://github.com/codeport/scala/wiki/Sbequizch12) 를 추가했습니다.
 * [[SBT시작하기]]
