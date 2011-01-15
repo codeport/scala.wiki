@@ -9,5 +9,5 @@
     - 4차 스터디 과제 추가
     - 5차 스터디 과제 및 관련 링크 추가 
 * [[SBE스터디퀴즈]]
-    - [12장 관련 퀴즈](https://github.com/codeport/scala/wiki/Sbequizch12) 를 추가했습니다.
+    - [12장 퀴즈](https://github.com/codeport/scala/wiki/Sbequizch12)추가
 * [[SBT시작하기]]
