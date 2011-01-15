@@ -10,6 +10,19 @@
 -------------------------------------------
 - 12장 Computing with streams
     1. [Stream을 잘 정리한 블로그](http://blog.danielwellman.com/2008/03/streams-in-scal.html)
+- 13장 Iterators
+    1. 왜 안되나요?
+
+         scala> res26.map( _ )
+            <console>:7: error: missing parameter type for expanded function ((x$1) => res26.map(x$1))
+            res26.map( _ )
+                        ^
+
+         scala> res26.map( x => x )
+         res28: List[Int] = List(1, 2, 3, 4, 5)
+
+         scala> res26.map( _:List[Int])
+         res29: (List[Int]) => List[Int] = <function1>
 
 - 14장 Lazy Values
     1. [lazy val 관련 글](http://daily-scala.blogspot.com/2009/09/lazy-val.html) 
