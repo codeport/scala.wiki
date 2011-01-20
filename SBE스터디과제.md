@@ -30,3 +30,8 @@
 - 14장 Lazy Values
     1. [lazy val 관련 글](http://daily-scala.blogspot.com/2009/09/lazy-val.html) 
     2. [symbols 관련 글](http://daily-scala.blogspot.com/2010/01/symbols.html) (14장의 Symbols, Symbol과는 무관)
+
+- 15장 Implicit Parameters And Conversions
+    1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html) 
+    1. [참고: Default Parameter and Named Parameter(이전 스터디)] https://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
+
