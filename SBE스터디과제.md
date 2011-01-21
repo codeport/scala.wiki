@@ -63,6 +63,7 @@
                 
                 scala> Test.print  
                 hi
-                    
+                
+        - override `def` with `val`?    
         - Abstract vars (PIS 20.4)
 
