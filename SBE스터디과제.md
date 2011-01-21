@@ -44,7 +44,20 @@
             -- Scala By Example, p55 --
         
     4. [A Tour of Scala: Views](http://www.scala-lang.org/node/130)
-    5. Trait
+    5. View Bounds < Upper Boundsdef ?
+
+            scala> class Parent
+            defined class Parent
+            
+            scala> class Child extends Parent
+            defined class Child
+            
+            scala> def printf[A <% Parent](obj:A):Unit = {
+                 |   println( obj + "!!!" );              
+                 | }
+            printf: [A](obj: A)(implicit evidence$1: (A) => Parent)Unit
+
+    6. Trait
         - PIS 12, 20장 참고
         - Abstract vals (PIS 20.3)
                 
