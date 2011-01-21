@@ -12,18 +12,18 @@
     1. [Stream을 잘 정리한 블로그](http://blog.danielwellman.com/2008/03/streams-in-scal.html)
 - 13장 Iterators
     1. 왜 안되나요?
-
-         scala> res26.map( _ )
-            <console>:7: error: missing parameter type for expanded function ((x$1) => res26.map(x$1))
-            res26.map( _ )
-                        ^
-
-         scala> res26.map( x => x )
-         res28: List[Int] = List(1, 2, 3, 4, 5)
-
-         scala> res26.map( _:List[Int])
-         res29: (List[Int]) => List[Int] = <function1>
-  
+        
+            scala> res26.map( _ )
+               <console>:7: error: missing parameter type for expanded function ((x$1) => res26.map(x$1))
+               res26.map( _ )
+                           ^
+            
+            scala> res26.map( x => x )
+            res28: List[Int] = List(1, 2, 3, 4, 5)
+            
+            scala> res26.map( _:List[Int])
+            res29: (List[Int]) => List[Int] = <function1>
+            
     2. [복잡한 _의 세계](http://www.slideshare.net/normation/scala-dreaded)
     3. [단독 _ 은 함수가 아니다. 실수에서 배우다](http://stackoverflow.com/questions/2353222/in-scala-what-is-the-difference-between-using-the-and-using-a-named-identifi)
 
@@ -35,13 +35,34 @@
     1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html) 
     2. [참고: Default Parameter and Named Parameter](http://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
     3. View Bounds의 정의
-    > View bounds <% are weaker than plain bounds <:: 
-    > A view bounded type parameter clause [A <% T] only specifies 
-    > that the bounded type A must be convertible to the bound type T, 
-    > using an **implicit conversion**.
-    > 
-    > -- Scala By Example, p55 --
+   
+            View bounds <% are weaker than plain bounds <:: 
+            A view bounded type parameter clause [A <% T] only specifies 
+            that the bounded type A must be convertible to the bound type T, 
+            using an **implicit conversion**.
+             
+            -- Scala By Example, p55 --
+        
     4. [A Tour of Scala: Views](http://www.scala-lang.org/node/130)
     5. Trait
         - PIS 12, 20장 참고
+        - Abstract vals (PIS 20.3)
+                
+                scala> trait TestLinearization {
+                     |   val message:String
+                     |   def print():Unit = {
+                     |     println(message)
+                     |   }
+                     | }
+                defined trait TestLinearization
+                
+                scala> object Test extends TestLinearization {
+                     |   val message = "hi"
+                     | }
+                defined module Test
+                
+                scala> Test.print  
+                hi
+                    
+        - Abstract vars (PIS 20.4)
 
