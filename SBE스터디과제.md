@@ -84,6 +84,11 @@
         - override `def` with `val`?    
         - Abstract vars (PIS 20.4)
     7. [DisjointType ('Int or String' Type)](http://cleverlytitled.blogspot.com/2009/03/so-i-read-both-jim-mcbeath-and-michids.html) 
-      
+      - Infix Types
+
+                // This
+                type Foo[Bar,Baz]
+                // is the same as 
+                type Bar Foo Baz
 
 
