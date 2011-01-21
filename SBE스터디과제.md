@@ -34,4 +34,14 @@
 - 15장 Implicit Parameters And Conversions
     1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html) 
     2. [참고: Default Parameter and Named Parameter](http://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
+    3. View Bounds의 정의
+    > View bounds <% are weaker than plain bounds <:: 
+    > A view bounded type parameter clause [A <% T] only specifies 
+    > that the bounded type A must be convertible to the bound type T, 
+    > using an **implicit conversion**.
+    > 
+    > -- Scala By Example, p55 --
+    4. [A Tour of Scala: Views](http://www.scala-lang.org/node/130)
+    5. Trait
+        - PIS 12, 20장 참고
 
