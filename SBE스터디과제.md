@@ -6,8 +6,9 @@
 *   11.2    whileLoop로 power구현하기 (p91)
 *   11.3    Discrete Event Simulation (p92~)
 
-스터디 5차 과제 및 참고 링크(2010/1/15)
+스터디 5차 내용 요약(2010/1/15)
 -------------------------------------------
+
 - 12장 Computing with streams
     1. [Stream을 잘 정리한 블로그](http://blog.danielwellman.com/2008/03/streams-in-scal.html)
 - 13장 Iterators
@@ -31,6 +32,9 @@
     1. [lazy val 관련 글](http://daily-scala.blogspot.com/2009/09/lazy-val.html) 
     2. [symbols 관련 글](http://daily-scala.blogspot.com/2010/01/symbols.html) (14장의 Symbols, Symbol과는 무관)
 
+스터디 6차 내용 요약(2010/1/22)
+-------------------------------------------
+
 - 15장 Implicit Parameters And Conversions
     1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html) 
     2. [참고: Default Parameter and Named Parameter](http://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
@@ -44,7 +48,7 @@
             -- Scala By Example, p55 --
         
     4. [A Tour of Scala: Views](http://www.scala-lang.org/node/130)
-    5. View Bounds < Upper Boundsdef ?
+    5. View Bounds < Upper Bounds ?
 
             scala> class Parent
             defined class Parent
