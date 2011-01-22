@@ -140,4 +140,6 @@
                 // is the same as 
                 type Bar Foo Baz
 
+    8. 과제 Persistent DSL 만들고 공유하기
 
+       - SBT 
