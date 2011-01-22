@@ -61,7 +61,23 @@
                 <console>:1: error: ';' expected but integer literal found.
                        p 1
                          ^
+         - 함수 정의 형태에 따른 차이, Function0... 객체의 관계를 명확히 하자
 
+                scala> def p:()=>Unit = () => { println("##"); } 
+                p: () => Unit
+                
+                scala> def p2():Unit = {println("@@@"); }      
+                p2: ()Unit
+                
+                scala> val x:()=>Unit = p2
+                x: () => Unit = <function0>
+                
+                scala> x
+                res32: () => Unit = <function0>
+                
+                scala> x()
+                @@@
+                
     2. [참고: Default Parameter and Named Parameter](http://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
     3. View Bounds의 정의
    
