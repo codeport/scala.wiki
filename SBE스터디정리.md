@@ -171,7 +171,6 @@
         res24: Int = 3
 
 - 함수 정리
-    - (A)=>B == Function1[A,B]
         
         scala> val f1:(Int,Int)=>String = (a,b)=> { a + b + "!" }
         f1: (Int, Int) => String = <function2>
@@ -190,6 +189,9 @@
         scala> f3(3,4) 
         res40: String = 7!
         
+    - (A)=>B == Function1[A,B]
     - 함수도 결국 (객체의) 인스턴스
     - 함수를 실행하려면 ()사용
     
+- Scala로 control structure를 정의해 JDBC loop 구현 예
+    - Beginning Scala p109 참고
