@@ -89,7 +89,7 @@
             -- Scala By Example, p55 --
         
         - [scala 예외 설명(codecommit)](http://www.codecommit.com/blog/scala/scala-for-java-refugees-part-4)
-        - 스칼라 에외와 자바 예외의 차이 
+        - 스칼라 예외와 자바 예외의 차이 
             - PIS p161 note 참고
             - PIS p598 
        
