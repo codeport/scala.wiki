@@ -88,6 +88,13 @@
              
             -- Scala By Example, p55 --
         
+        - [scala 예외 설명(codecommit)](http://www.codecommit.com/blog/scala/scala-for-java-refugees-part-4)
+        - 스칼라 에외와 자바 예외의 차이 
+            - PIS p161 note 참고
+            - PIS p598 
+       
+        - 
+
     4. [A Tour of Scala: Views](http://www.scala-lang.org/node/130)
     5. View Bounds < Upper Bounds ?
 
