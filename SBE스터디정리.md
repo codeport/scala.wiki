@@ -36,7 +36,32 @@
 -------------------------------------------
 
 - 15장 Implicit Parameters And Conversions
-    1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html) 
+    1. [Implicit Parameters 관련 글](http://daily-scala.blogspot.com/2010/04/implicit-parameters.html)
+        - 괄호 생략을 명확히 할 필요가 있음
+
+                scala> def log(headAndTail:String, p:() => Unit):Unit = {
+                     |   println(headAndTail);
+                     |    
+                     | {
+                     | }}
+                log: (headAndTail: String,p: () => Unit)Unit
+                
+                scala> p
+                res8: () => Unit = <function0>
+                
+                scala> p()
+                ME!
+
+        - 인자 1개인 경우 괄호 생략? 
+
+                scala> def p = (x:Int) => { println ("x= " + x); }
+                p: (Int) => Unit
+                
+                scala> p 1
+                <console>:1: error: ';' expected but integer literal found.
+                       p 1
+                         ^
+
     2. [참고: Default Parameter and Named Parameter](http://bytebucket.org/nephilim/scalastudy/wiki/summary/default_and_named_args_s2.8.html) 
     3. View Bounds의 정의
    
@@ -83,6 +108,7 @@
                 
         - override `def` with `val`?    
         - Abstract vars (PIS 20.4)
+
     7. [DisjointType ('Int or String' Type)](http://cleverlytitled.blogspot.com/2009/03/so-i-read-both-jim-mcbeath-and-michids.html) 
       - Infix Types
 
