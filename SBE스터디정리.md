@@ -143,3 +143,53 @@
     8. 과제 Persistent DSL 만들고 공유하기
 
        - SBT 
+
+스터디 6차 후 내용 추가
+-------------------------------------------
+
+- def, val 차이
+
+        scala> def a:Int = { println("A"); 3 } 
+        a: Int
+
+        scala> a
+        A
+        res11: Int = 3
+
+        scala> a
+        A
+        res12: Int = 3
+
+        scala> val a = { println("A");3}
+        A
+        a: Int = 3
+
+        scala> a
+        res23: Int = 3
+
+        scala> a
+        res24: Int = 3
+
+- 함수 정리
+    - (A)=>B == Function1[A,B]
+        
+        scala> val f1:(Int,Int)=>String = (a,b)=> { a + b + "!" }
+        f1: (Int, Int) => String = <function2>
+        
+        scala> val f2:Function2[Int,Int,String] = f1
+        f2: (Int, Int) => String = <function2>
+        
+        scala> f2(3,4)
+        res39: String = 7!
+        
+        scala> val f3 = new Function2[Int,Int,String] {              
+            |   def apply(x:Int, y:Int) = { x + y + "!" } 
+            | }
+        f3: java.lang.Object with (Int, Int) => String = <function2>
+        
+        scala> f3(3,4) 
+        res40: String = 7!
+        
+    - 함수도 결국 (객체의) 인스턴스
+    - 함수를 실행하려면 ()사용
+    
