@@ -195,3 +195,9 @@
     
 - Scala로 control structure를 정의해 JDBC loop 구현 예
     - Beginning Scala p109 참고
+
+스터디 7차 관련 내용 추가
+-------------------------------------------
+
+- Hindley-Milner 에 대한 설명 링크
+    - [[http://www.codecommit.com/blog/scala/what-is-hindley-milner-and-why-is-it-cool]]
