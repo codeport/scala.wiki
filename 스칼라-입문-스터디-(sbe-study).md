@@ -7,11 +7,11 @@ Scala By Example (종료됨)
 * 교재: Scala By Example(http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
 
 * [[스터디참가하기전에]]
-* [[스터디정리]]
+* [[SBE스터디정리]]
     - 4차 스터디('10/12/11) 과제 추가
     - 5차 스터디('11/01/15) 요약 및 관련 링크 추가 
     - 6차 스터디('11/01/22) 요약 및 관련 링크 추가
          - 스터디 후 조사 내용 추가 
     - 7차 스터디('11/02/05)
-* [[Quiz]]
+* [[SBE스터디퀴즈]]
     - [12장 퀴즈](https://github.com/codeport/scala/wiki/Sbequizch12) 추가
