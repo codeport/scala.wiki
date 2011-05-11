@@ -14,7 +14,7 @@
 - map/reduce: arawn 
 - markdown parser: 
 - xml 관련:
-- rest 관련:
+- rest 관련: kingori
 - http/tcp: 
 - grizzled(gplibrary): outsider
     - twitter-util: 
