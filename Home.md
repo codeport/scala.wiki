@@ -8,8 +8,8 @@
 ----------
 
 - [[스칼라 입문 스터디 (SBE Study)]] (종료됨)
-- [[Lift 스터디]] (2011/03~ 예정)
-
+- <strike>[[Lift 스터디]] (2011/03~ 예정)</strike>
+- [[Season03 Exploring Scala Libs]]
 
 참고 자료
 --------
