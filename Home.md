@@ -7,9 +7,11 @@
 스터디 일정 
 ----------
 
-- [[스칼라 입문 스터디 (SBE Study)]] (종료됨)
+- S02 - [[스칼라 입문 스터디 (SBE Study)]] (종료됨)
 - <strike>[[Lift 스터디]] (2011/03~ 예정)</strike>
-- [[Season03 Exploring Scala Libs]]
+- <strike>[[Season03 Exploring Scala Libs]]</strike>
+- Season 03
+    - [S03E00-킥오프 회의](https://github.com/codeport/scala/wiki/s03e00-kickoff)
 
 참고 자료
 --------
