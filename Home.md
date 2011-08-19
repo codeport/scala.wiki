@@ -20,4 +20,4 @@
 
 Season 3
 ----------------
-[Programming in Scala]
+[[Programming in Scala]]
