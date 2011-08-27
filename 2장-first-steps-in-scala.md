@@ -59,3 +59,94 @@
     > In the interpreter, however, you can define a new val with a name that was already used before. - p71
 
 * Lion업데이트 뒤인지 2.9부터인지 REPL이 겁나 느린 느낌인데 저만 그런가요?(오랜만에 해서 그런가.. ㅡㅡ;;)
+
+----
+
+### anarch
+
+#### Learn to use the Scala interpreter
+ 
+<pre><code> 
+   scala> 1 + 2
+   res0 : Int = 3
+</code></pre>
+-  value name(res0) : type (Int)
+- packaging 
+    - global namespaces
+         - scala._
+         - System.out._
+
+#### Define some variables
+
+- vals and vars
+    - val은 Java의 final variable와 비슷하다. 
+         - 생성되면, 재할당 할수 없다. 
+    - var는 Java의 non-final 변수와 흡사. 
+  
+- type inference
+   - 타입을 작성하지 않으면, scala가 타입을 추론한다. 
+   - 단, 함수의 인수는 타입이 있어야 한다. (return type은 아니다)
+
+
+
+#### Define some functions
+
+<pre><code>
+def max(x:Int,y:Int) : Int = {
+   if (x>y) x
+   else y
+}
+</code></pre>
+
+- 함수의 인자는 타입을 함께 작성해야 한다. 
+
+#### Write some Scala scripts
+
+- command-line 인수는 args라는 scala array으로 통해 사용 할수 있다. 
+- scala array은 zero-based이고, ()으로 각 요소를 접근 할 수 있다. []이 아니다. 
+- 주석은 //,/* .. */ 
+
+
+#### Loop with while; decide with if
+
+    var i = 0
+    while (i < args.length) {
+        if (i != 0)
+            print(" ")
+        print(args(i))
+        i += 1 
+    }
+    println()
+
+- block :  while의 {}
+    - block안에 한 문장만 있다면 {}을 생략 할 수 있다. 
+- while,if의 ()에는java처럼 boolean expression을 넣어야 한다. 
+- 루비처럼 if i < 10 은 안된다. 
+- 자바처럼 문장의 끝에 ;으로 끝낼수 있다. 
+
+
+#### Iterate with foreach and for
+
+- imperative style
+    - 다른 function사이에서 mutable state을 변경을 가하게 된다. 
+    - scala는 imperative style이 가능하지만, functional style도 가능하다. 
+
+<pre><code>
+    args.foreach(arg => println(arg))
+    args.foreach((arg:String) => println(arg))
+    args.foreach(println)
+</code></pre>
+
+- function literal
+    - 괄호 안에 인자 이름, 오른쪽 화살표, 펑션 몸체로 구성
+    - args의 foreach에 function을 인수로 전달한다. 
+
+    for(arg <- args)
+       println(arg)
+
+- for expression
+    - python의 list comprehesion과 흡사하다. 
+    - arg는 var가 아니고 val이다. 
+        - for block안에서 arg을 변경 할 수 없다. 
+
+
