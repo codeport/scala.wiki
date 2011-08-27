@@ -44,6 +44,7 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 * mutable set은 재할당될 필요가 없으므로 변수가 val이 될 수 있고 immutable set은 재할당이 되어야 하므로(+=를 사용해서) 반드시 변수가 var가 되어야 한다.
     - immutable : obj = obj + "string"
     - mutable : obj.+=("string")
+* Map은 기본적으로 immutable이다.(no import)
 
 ### Step 11. Learn to recognize the functional style
 
