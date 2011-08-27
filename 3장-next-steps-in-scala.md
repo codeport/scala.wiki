@@ -44,7 +44,6 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 * mutable set은 재할당될 필요가 없으므로 변수가 val이 될 수 있고 immutable set은 재할당이 되어야 하므로(+=를 사용해서) 반드시 변수가 var가 되어야 한다.
     - immutable : obj = obj + "string"
     - mutable : obj.+=("string")
-* Map은 기본적으로 immutable이다.(no import)
 
 ### Step 11. Learn to recognize the functional style
 
@@ -63,3 +62,55 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 * Set등의 경우 mutable과 immutable이 이름이 동일한데 혼동될 여지는 없나요?
 * 추론되는 타입에 대해서도 import를 해야하나요?
 * Listing 3.10의 컨벤션은 좀 혼란스럽지 않은가요?
+
+----
+
+### anarch
+
+#### Parameterize Arrays With Types
+
+```scala
+    val greetStrings = new Array[String](3)
+    greetStrings(0) = "Hello"
+    greetStrings(1) = ", "
+    greetStrings(2) = "world!\n"
+    for (i <- 0 to 2)
+        print(greetStrings(i))
+```
+
+- 객체를 생성할때
+    - new 을 사용한다.
+    - 값이나 타입을 인자로 초기화할 수 있다.
+- Array의 각 원소는 ( ) 를 통해 접근한다.
+- 모든 오퍼레이션의 호출을 메소드 호출이다. 
+    - 1 + 2 
+    - (1).+(2)
+- ()은 apply()와 같다. 
+    - greetStrings(0) == greetStrings.apply(0)
+- () 할당은 update()와 같다.
+    - greetStrings(0) = 1
+    - greetStrings.update(0,1)
+- Array 생성
+
+```scala
+val array = Array(1,2,3)
+val array = Array.apply(1,2,3)
+```
+
+-  Array은 Sigleton object일까?
+
+
+#### Use lists
+
+- functional style의 가장 큰 개념중 하나는 method이 side-effect가 없다는 점.
+- Array와 List는 element의 Type이 같어야 하지만, Array은 mutable하고, List은 immutable이다. 
+- List는 functional programming이 가능하도록 만들어져 있다. 
+
+
+#### Use sets and maps
+
+#### Learn to recognize the functional style
+
+#### Read lines from a file
+
+
