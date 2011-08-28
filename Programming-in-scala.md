@@ -2,3 +2,5 @@
 * [[2장 First Steps in Scala]]
 * [[3장 Next Steps in Scala]]
 * [[4장 Classes and Objects]]
+* [[5장 Basic Types and Operations]]
+* [[6장 Functional Objects]]
