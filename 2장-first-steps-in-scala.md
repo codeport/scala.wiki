@@ -74,7 +74,8 @@
 - packaging 
     - global namespaces
          - scala._
-         - System.out._
+         - scala.Predef._
+         - java.lang._
 
 #### Define some variables
 
