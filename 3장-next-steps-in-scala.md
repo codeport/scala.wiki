@@ -32,7 +32,7 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 ### Step 9. Use tuples
 
 * tuple은 유용한 컨테이너 객체이다.
-    - 튜플은 불편하다.
+    - 튜플은 불변하다.
     - 다른 종류의 타입을 함께 담을 수 있다.
     - 현재 스칼라는 Tuple22까지 지원한다.
     - 튜플의 엘리먼트에 접근할 때는 tuple._1과 같이 접근한다.(타입이 다르기 때문에 별수 없음)
