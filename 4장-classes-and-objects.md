@@ -118,7 +118,20 @@ x
 - JVM의 특정 구현은 Application trait으로 실행되는 object의 생성 코드에 대한 최적화가 되어 있지 않다.
 - 간단하게 single-therad일때만 쓰라. 
 
+---
 
+### kingori
 
-
+- Application 이 trait라는 걸 이제서야 알았음. 맨날 extends만 하다보니.
+ - main() 의 내용이 생성자 안에서 호출이 되는 거군. (그럴 줄 알았음)
+- Application과 main() 은 서로 장/단점이 있음.
+ - Application은 타자가 편하긴 하지만 간단한 앱에서만 유용.
+ - command args, 멀티쓰레드, 최적화가 필요할 땐 main() 
+- scalac 가 느린 건 컴파일러를 띄우기 위한 초기화 작업이 필요해서임 -> fsc를 이용하자. 
+ - intelliJ에선 어떻게 해야 할까?
+- *질문*: 68pg 에서 언급한 synthetic class가 뭘까? $가 붙는 다는게 무슨 의미? java에서 inner class등에 $ 붙는 건 알지만.
+- companion class가 없는 singleton obj. 를 standlone object라고 부름.
+- *질문*: 67pg. 마지막 줄의 내용이 뭐지? type A에선 extends하지 않고 object A가 맘대로 triat를 mixin하거나, 다른 클래스를 extends할 수 있단 소린가?
+- procedure style: function을 정의할 때 = 없이 { } 로만 감싸는 형태.
+- procedure: a method that is executed only for its side effects.
 
