@@ -16,3 +16,65 @@
 
 ###5.3 Operators are methods
 ***
+
+---
+kingori
+
+###5.1
+* String 은 java.lang 패키지
+* 나머지 기본 타입은 scala 패키지
+* scala의 기본 타입의 range는 자바의 기본 타입의 range와 같음
+
+###5.2
+* 리터럴을 다루는 syntax는 java와 동일하지만, scala는 추가적인 syntax 제공
+** """ -> raw string. newline, quotation mark, special character 포함 가능. 들여쓰기 줄의 leading space를 없애기 위해선 각 줄 앞에 | 를 붙인 후, stripMargin 메서드를 호출함 (pg. 79)
+* symbol literal: '가 앞에 붙은 리터럴(alphanumeric만 허용한다고 하니 _, * 등의 특수기호는 못쓰는 듯?) type은 Symbol. 단순히 identifier를 생성해 주는 역할인 듯?
+** symbol 은 interned. 즉, 여러 번 심볼을 언급해도 모두 동일한 instance를 가리킴. 자바 string의 intern() 메서드 호출 결과와 동일한 듯.
+
+    val s='aSymbol -> val s= Symbol("aSymbol") -> s:Symbol = 'aSymbol
+
+###5.3
+* 메서드 호출 시 . 를 빼도 되는 건 알고 있었는데, argument가 여러개일 경우 ( ) 앞에도 공백을 넣을 수 있구나.
+
+    s indexOf ('o' , 5 ) -> s.indexOf('o,'5)
+
+* . 빼고 호출하는 형태를 operator notation이라고 하나 봄. (pg 82, 중간 회색 박스)
+* operator notation. prefix와 postfix는 unary. unary operator 선언 시엔 unary_ 를 붙여야 함.
+** infix: 객체와 매개변수 사이에 메서드가 위치. ex) 3.+(4)
+** prefix: 호출 객체 앞에 메서드가 위치. +, -, !, ~ 만 쓸 수 있음. ex) -7 -> 7.unary_-
+** postfix: 객체 뒤에 메서드가 위치. ex) 7 toLong   <- 이건 형태만 보면 인자 없는 infix랑 같지 않나? 설명도 그렇게 나온 듯.
+
+###5.4
+
+부동소수점 숫자에 대해 % 연산자를 실행할 경우, IEEE 754에선 rounding division을 쓴다고 한다. (뭔 소린지?) 하여간 결과가 이렇게 나온다고 함. 근데 쓸 덴 없을 듯.
+
+    11.0 % 4.0 -> 3.0
+    math.IEEEremainder(11.0, 4.0) -> -1.0
+
+###5.5
+
+logical-and 와 logical-or 는 자바와 동일하게 short-circuited. 어떻게 이게 가능한가는 Section 9.5의 by-name parameter를 보라고 함. && 도 메서드라면 java 같은 경우 호출 시점에 모든 parameter가 eval되어야 하는데 scala에선 by-name parameter 덕분에 선택적으로 eval할 수 있음.
+
+*질문*: chap. 9.5 의 설명을 보면 byNameAssert(5>3) 에서 apply 메서드로 5>3 이 eval 된다고 하는데 왜 apply 메서드가 실행되는가?
+
+###5.6 
+
+이건 뭐 언제 쓸 일 있을까?
+
+###5.7 
+
+==가 동치성 비교. 자바에선 ==는 참조 동일성 비교인 점에서 주의가 필요할 듯. (pg 90, 회색박스 참고)
+== 는 내부적으로 null 체크와 equals 호출을 병행함.
+
+1. 좌변이 null인지
+1. null 아니면 equals 호출.
+
+참조 동일성 비교를 위한 method는 eq, ne 임. 단, 이 메서드들은 Java 객체에 directly map된 객체에만 쓸 수 있다고 함. (쓰지 말라는 소린가?)
+
+###5.8
+
+연산자 우선순위는 java와 비슷한 듯. 다만 :로 끝나는 연산자의 경우, 우에서 좌로 grouping됨. a:::b:::c -> a:::(b:::c)
+
+###5.9
+
+implicit conversion을 이용한 다양한 rich wrapper가 제공됨. 야호!
