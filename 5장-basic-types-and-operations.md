@@ -15,7 +15,20 @@
 * Boolean literals  
 
 ###5.3 Operators are methods
-***
+* prefix operators
+
+    +, -, !, ~
+
+* *의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
+
+###5.4 Arithmetic operations
+* IEEE 754 remainder
+
+> scala\> math.IEEEremainder(11.0 , 4.0)
+
+> res14: Double = -1.0
+
+ * 부동 소수점에 % 연산자를 호출한 결과 값은 IEEE 754 표준에 정의된 remainder가 아니다. 그래서 정수 %(remainder) operator와 전혀 다른 결과가 나올 것이다.
 
 ---
 kingori
@@ -40,9 +53,9 @@ kingori
 
 * . 빼고 호출하는 형태를 operator notation이라고 하나 봄. (pg 82, 중간 회색 박스)
 * operator notation. prefix와 postfix는 unary. unary operator 선언 시엔 unary_ 를 붙여야 함.
-** infix: 객체와 매개변수 사이에 메서드가 위치. ex) 3.+(4)
-** prefix: 호출 객체 앞에 메서드가 위치. +, -, !, ~ 만 쓸 수 있음. ex) -7 -> 7.unary_-
-** postfix: 객체 뒤에 메서드가 위치. ex) 7 toLong   <- 이건 형태만 보면 인자 없는 infix랑 같지 않나? 설명도 그렇게 나온 듯.
+ * infix: 객체와 매개변수 사이에 메서드가 위치. ex) 3.+(4)
+ * prefix: 호출 객체 앞에 메서드가 위치. +, -, !, ~ 만 쓸 수 있음. ex) -7 -> 7.unary_-
+ * postfix: 객체 뒤에 메서드가 위치. ex) 7 toLong   <- 이건 형태만 보면 인자 없는 infix랑 같지 않나? 설명도 그렇게 나온 듯.
 
 ###5.4
 
