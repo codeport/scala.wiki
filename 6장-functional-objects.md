@@ -71,6 +71,30 @@ skip
 
 implicit conversion, operator 재정의는 코드를 간결하게 하는 데 유용하긴 하지만, 남들이 코드를 읽을 때 혼동의 여지를 주기도 하므로 주의해서 사용해야 함.
 
+Outsider
+-------
 
+### 6.1 A specification for class Rational
+
+### 6.2 Constructing a Rational
+
+* 클래스명 뒤에 괄호 안에오는 파라미터를 클래스 파라미터라고 부고 primary 생성자에 전달한다.
+* 불면객체
+    - 장점
+        - 뮤터블 보다 쉽다.
+        - 걱정없이 전달할 수 있다.
+        - 동시성에 대한 걱정이 없다.
+        - 안전한 해쉬테이블 키를 만들 수 있다.
+    - 단점
+        - 큰 객체를 복사할때 비용이 든다.
+* 필드나 메서드 정의가 아닌 클래스의 바디에 있는 코드가 primary 생성자가 된다
+
+### 6.3 Reimplementing the toString method
+
+### 6.4 Checking preconditions
+
+### 질문
+
+* 불변객체 단점 잘 모르겠음(p141)
 
 
