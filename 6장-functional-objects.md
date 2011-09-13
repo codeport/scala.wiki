@@ -93,6 +93,19 @@ Outsider
 
 ### 6.4 Checking preconditions
 
+* require를 사용해서 메서드나 생성자에 전달된 값을 체크할 수 있다.
+* require는 boolean값을 파라미터로 받는다.
+* require가 충족되지 않으면 IllegalArgumentException 예외가 발생한다.
+
+### 6.5 Adding fields
+
+### 6.6 Self references
+
+### 6.7 Auxiliary constructors
+
+* primary constructor가 아닌 생성자는 auxiliary constructor라고 부른다.
+
+
 ### 질문
 
 * 불변객체 단점 잘 모르겠음(p141)
