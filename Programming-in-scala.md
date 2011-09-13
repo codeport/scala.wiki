@@ -4,3 +4,5 @@
 * [[4장 Classes and Objects]]
 * [[5장 Basic Types and Operations]]
 * [[6장 Functional Objects]]
+* [[7장 Built-in Control Structures]]
+* [[8장 Functions and Closures]]
