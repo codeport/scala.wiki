@@ -104,7 +104,26 @@ Outsider
 ### 6.7 Auxiliary constructors
 
 * primary constructor가 아닌 생성자는 auxiliary constructor라고 부른다.
+* auxiliary 생성자는 primary 생성자를 항상 호출해서 primary 생성자가 엔트리 포인트가 된다.
+* 오직 primary 생성자만 superclass 생성자를 호출할 수 있다.
 
+### 6.8 Private fields and methods
+
+### 6.9 Defining operators
+
+### 6.10 Identifiers in Scala
+
+* $도 identifier에 사용할 수 있지만 예약어이므로 사용하지 마라
+* 상수는 val과는 다르다. val은 변수다
+* 스칼라의 상수 관례는 첫글자를 대문자로 쓴 캐멀케이스이다.
+* 스칼라에서 기호로된 오퍼레이터는 자바의 identifier로 변환된다. :->는 $colon$minus$greater 가 된다.
+* 리터럴 identifier는 ``로 감쌀 수 있다.
+
+### 6.11 Method overloading
+
+### 6.12 Implicit conversions
+
+### 6.13 A word of caution
 
 ### 질문
 
