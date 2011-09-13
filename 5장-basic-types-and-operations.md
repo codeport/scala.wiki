@@ -91,3 +91,66 @@ logical-and 와 logical-or 는 자바와 동일하게 short-circuited. 어떻게
 ###5.9
 
 implicit conversion을 이용한 다양한 rich wrapper가 제공됨. 야호!
+
+Outsider
+--------
+### 5.1 Some basic types
+
+* Byte, Short, Int, Long, Char는 integral type이라고 부른다
+* integral type과 Float, Double를 numeric type이라고 부른다.
+* scala와 java.lang는 자동으로 모든 Scala코드에 임포트된다.
+
+### 5.2 Literals
+
+* 0x,0X로 시작하는 숫자는 16진수이다.
+* 0으로 시작하는 숫자는 8진수이다.
+* 0으로 시작하지 않는 숫자는 10진수이다.
+* integer 리터럴이 L이나 l로 끝나면 Long이다.
+* Floating point 리터럴은 숫자와 부가적으로 소수점, E, e가 포함된다.
+* F나 f로 끝나면 floating-point 리터럴이고 그렇지 않으면 Double인데 Double은 D나 d로 끝날 수 있다.
+* Character 리터럴은 따옴표안에 유니코드로 작성한다. \나 \u로 유니코드로 작성할 수 있다.
+* String 리터럴은 쌍따옴포로 문자열을 감싼다.
+* `""" """`처럼 따옴표 3개로 로우스트링을 만들 수 있다.
+    - stripMargin으로 공백문자를 제거할 수 있다.
+
+    """|text""".stripMargin
+
+* symbol 리터럴은 `ident처럼 작성한다. ident는 어떤 알파벳도 가능하다.
+* boolean 리터럴은 true와 false이다.
+
+### 5.3 Operators are methods
+
+* 오퍼레이터 노테이션으로 작성할때 아규먼트가 여러개이면 반드시 괄호로 감싸야 한다.
+    - s indexOf ('o', 5)
+* prefix나 postfix 오퍼레이터는 unary이고 연산자를 1개만 갖는다.
+    - 오퍼레이터 문자에 unary_가 앞에 붙는다.
+    - -2.0은 (2.0).unary_-가 된다.
+* postfix 오퍼레이터는 아규먼트가 없다
+
+### 5.4 Arithmetic operations
+
+### 5.5 Relational and logical opeerations
+
+### 5.6 Bitwise operations
+
+* bitwise-and(&), bitwise-or(|), bitwise-xor(^), bitwise complement operator(~)가 있다.
+* shift left(<<), shift right(>>), unsigned shift right(>>>)가 있다.
+
+### 5.7 Object equality
+
+* 동등 비교에 ==를 사용할 수 있다.
+    - 좌측인 null인지를 검사한다.
+    - null이 아니면 equals를 호출한다.
+    - 객체에서 자바에서 ==는 같은 참조인지를 비교하지만 스칼라에서는 참조비교를 위해서 eq를 제공한다.
+
+### 5.8 Operator precedence and associativity
+
+* 메서드 이름으로 우선순위를 갖는다.
+* :로 끝나면 right to left로 호출한다.
+
+### 5.9 Rich wrappers
+
+### 질문
+
+* bit는 잘 모르겠다 ㅠㅠ
+* 136p 모르겠음
