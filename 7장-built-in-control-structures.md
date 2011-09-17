@@ -1,0 +1,44 @@
+* 스칼라의 제어구문  
+if, while, for, try, match, function calls.
+
+###7.1 If expressions  
+* 일반적인 if문의 기능을 수행한다.  
+* if(*expression*) *result1* else *result2* 삼항연산처럼 표현할 수 있다.  
+* 위의 방식을 사용하면 코드가 짧아진다.  
+
+    * **val을 사용하면 좋아요!**  
+    * 자바의 final변수처럼 사용할 수 있다.  
+    * 등식추론에 더 도움이 된다. ["equational reasoning"](http://www.haskell.org/haskellwiki/Equational_reasoning_examples)  
+    * 읽기도 쉽고 리팩토링하기도 쉽다.  
+
+###7.2 While loops  
+* 일반적인 while문의 기능을 수행한다.  
+* do-while문도 있다.  
+* 반환형이 Unit이기 때문에 표현식이 아니라 루프라고 한다.  
+Unit타입이 반환하는 값는 unit value라고 하며 () 로 표기한다.  
+    * **자바와는 다르다.**  
+    * 자바의 void와는 다르게 함수의 값을 비교할 수 있다.  
+    * 대입식을 비교하는 구문으로 사용하면 루프를 쓰지 말아야 한다.  
+    (대입하면 스칼라에서는 결과가 unit value, ()라서 ""이 될 수 없다. > 무한루프로 빠진다. pg.118)  
+* while문 대신 함수형으로 재귀호출을 쓸 수 있다.  
+
+###7.3 For expressions  
+* 스칼라의 for문은 다양한 방법으로 사용할 수 있다.  
+* for(*generator*)  
+1. Iteration through collections  
+    * 콜렉션의 요소로 반복문을 수행한다.  
+    * 콜렉션에 직접 접근한다.  
+1. Filtering  
+    * for문 안에 if절을 넣어 필터링을 할 수 있다.  
+    * for문은 표현식.(타입을 가진 콜렉션이 결과값으로 나오기 때문)  
+1. Nested iteration  
+    * <- 절을 추가하여 중첩루프로 쓸 수 있다.  
+    * {}를 () 대신 쓸 수 있다.(;을 안써도 된다)  
+1. Mid-stream variable bindings  
+    * non-trivial이면 변수에 대입하여 사용할 수 있다.(변수는 val)   
+1. Producing a new collection  
+    * for *clauses* yield *body*  
+    * [yield](http://stackoverflow.com/questions/1052476/can-someone-explain-scalas-yield)  
+###7.4 Exception handling with try expressions   
+###7.5
+![옥토버](http://octodex.github.com/images/oktobercat.png)
