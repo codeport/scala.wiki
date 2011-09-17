@@ -33,12 +33,31 @@ Unit타입이 반환하는 값는 unit value라고 하며 () 로 표기한다.
     * for문은 표현식.(타입을 가진 콜렉션이 결과값으로 나오기 때문)  
 1. Nested iteration  
     * <- 절을 추가하여 중첩루프로 쓸 수 있다.  
-    * {}를 () 대신 쓸 수 있다.(;을 안써도 된다)  
+    * {}를 () 대신 쓸 수 있다.(;을 안써도 된다.)  
 1. Mid-stream variable bindings  
     * non-trivial이면 변수에 대입하여 사용할 수 있다.(변수는 val)   
 1. Producing a new collection  
-    * for *clauses* yield *body*  
-    * [yield](http://stackoverflow.com/questions/1052476/can-someone-explain-scalas-yield)  
+    * **for** *clauses* **yield** *body* 키워드의 위치에 주의.  
+    * [yield에 대한 토론](http://stackoverflow.com/questions/1052476/can-someone-explain-scalas-yield)  
+
 ###7.4 Exception handling with try expressions   
-###7.5
+* 예외를 던져 메소드를 종료시킬 수 있다.  
+1. Throwing exceptions  
+    * **throw new** *exception*
+    * throw는 반환타입을 가지는 표현식.
+    * 타입은 Nothing.  
+1. Catching exceptions  
+    * catch 절에서는 패턴매칭을 이용하여 exception을 처리한다.  
+1. The **finally** clause  
+    * 구문이 종료되는 것과 상관없이 항상 수행되어야 하는 코드를 처리한다.  
+1. Yielding a value  
+    * try-catch-finally도 값을 도출한다.  
+    * finally 절에서는 파일닫기와 같은 일(정리정돈?)을 해주는게 좋다.  
+
+###7.5 Match expressions  
+* switch문처럼 여러 대안을 선택할 수 있다.  
+* 
+###7.6 Living without break and continue  
+###7.7 Variable scope  
+###7.8 Refactoring imperative-style code  
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
