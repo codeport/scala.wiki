@@ -56,8 +56,23 @@ Unit타입이 반환하는 값는 unit value라고 하며 () 로 표기한다.
 
 ###7.5 Match expressions  
 * switch문처럼 여러 대안을 선택할 수 있다.  
-* 
+* _(underscore)는 와일드카드  
+* 자바의 switch문과는 다르다.  
+    1. 다양한 종류의 타입을 쓸 수 있다.  
+    1. break가 없다.  
+    1. 값이 도출된다.  
+
 ###7.6 Living without break and continue  
+* 스칼라에는 break와 continue가 빠져있다.  
+* scala.util.control패키지에 있는 Breaks클래스에서 break메소드를 제공한다.  
+* Breaks클래스는, breakable메소드에서 처리하는 예외를 던져서 break를 구현한다.  
+
 ###7.7 Variable scope  
+* 변수를 선언하면 변수는 scope를 가지며 일반적으로 {}로 표기된다.  
+* 같은 scope에서는 동일한 이름의 변수를 쓸 수 없다.(scope이 다르면 쓸 수 있다는 말~)  
+* 변수는 새 이름으로 의미있게!  
+
 ###7.8 Refactoring imperative-style code  
+* imperative 코드를 functional하게 바꿔보자.  
+
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
