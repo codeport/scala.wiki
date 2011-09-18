@@ -98,4 +98,23 @@ closure가 바라보는 free variable의 instance는 closure가 생성된 시점
 * repeated parameters : java의 var args와 동일한 의미. 넘겨진 arg는 Array 타입이 됨. Array 자체를 arg로 넘기면 compiler error가 나는데, 이 때엔 echo(arr: _*) 와 같은 형태를 취하면 됨. arr 를 쪼개서 넘기라는 뜻으로 해석하면 되나?
 
 * named arguments: argument의 이름을 지정해서 순서를 바꿀 수 있음. 별도의 정의는 필요없는 듯? `speed(dist = 100, time = 10)`
-* 
+* default parameter value: 기본값 지정 가능 `def a( x: Int = 10, y: Int ) = x + y`
+
+default parameter value는 인자가 1개일 때만 그냥 사용 가능하고, 다른 경우엔 named arguments 형태를 취해야 하는 듯?
+
+    scala> def a( x: Int = 10, y: Int ) = x + y
+    a: (x: Int, y: Int)Int
+    scala> a(3)
+    <console>:9: error: not enough arguments for method a: (x: Int, y: Int)Int.
+    Unspecified value parameter y.
+                   a(3)
+                   ^
+    scala> a(y=3)
+    res49: Int = 13
+
+###8.9
+
+tail recursion : 재귀함수의 마지막 호출 대상이 자기 자신일 경우. compiler가 tail recursion을 인지하여 최적화 수행.
+tail recursion의 경우엔 각 호출마다 새로운 stack이 쌓이지 않고, 단일 frame내에서 처리됨. 최적화를 끄고자 할 때는 `-g:notailcalls` 옵션을 scalac 나 scala에 줌 (굳이 이럴 필요가?)
+
+JVM 때문에 scala의 tail recursion도 제약을 받음. 무조건 자기 자신을 직접 호출하는 경우에만 최적화가 가능함. 
