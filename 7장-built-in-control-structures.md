@@ -131,6 +131,19 @@ java의 할당문은 할당된 값을 반환하지만, Scala의 할당문은 Uni
 scala의 for 문은 상당히 강력하다.
 
 * collection iteration
-** for ( file <- files ) : file <- files 문법을 generator라고 함. _질문: <- 는 그냥 외워야 하는 건지? 어떻게 이게 동작하는 걸까? 23장을 봐도 딱히 <- 의 동작 방식에 대해선 안나와 있는 듯 한데. _
+** for ( file <- files ) : file <- files 문법을 generator라고 함. _질문: <- 는 그냥 외워야 하는 건지? 어떻게 이게 동작하는 걸까? 23장을 봐도 딱히 <- 의 동작 방식에 대해선 안나와 있는 듯 한데._
+* filtering: if 문으로 filter를 추가. 필요한 만큼 쭉 if 를 붙이면 됨. && 로 덧붙이는 게 아님. _질문:  && 로 덧붙이는 것이랑 if 를 여러개 붙이는 것이랑 차이가 있을까?_ -> 별 차이 없는 듯 한데.
+* nested iteration: 여러 개의 generator     
+* mid-stream variable binding : 23장에선 definition이라고 명시했음. 각 iteration마다 대입될 값을 정의. val로 동작
+* producing new collection: yield를 사용. **주의**: body는 yield 다음에 나옴.
+
+for의 () 안에 들어갈 내용이 많아 ; 를 쓰기 거추장스럽다면 { } 로 묶자. 이렇게 하면 ; 를 쓰지 않아도 된다.
+
+     scala> val a = for( i <- 1 to 10 ; if i %2 == 0 ;  if i %3 == 0 ) yield i
+     a: scala.collection.immutable.IndexedSeq[Int] = Vector(6)
+     val a = for( i <- 1 to 10 ; if i %2 == 0 && i %3 == 0 ) yield i
+     a: scala.collection.immutable.IndexedSeq[Int] = Vector(6) 
+
+
 
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
