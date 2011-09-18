@@ -75,4 +75,62 @@ Unit타입이 반환하는 값는 unit value라고 하며 () 로 표기한다.
 ###7.8 Refactoring imperative-style code  
 * imperative 코드를 functional하게 바꿔보자.  
 
+
+*** 
+kingori
+
+###7.0
+
+Scala의 대부분의 제어 구문은 값을 반환함. <- functional language들이 이렇게 동작한다고 함.
+Java의 ternary operator인 ? 의 경우, Scala의 if 로 대체 가능함. 이는 if 나 else 블럭의 마지막 평가값이 return되기 때문으로 이해했음.
+이런 형태를 취함으로써 임시 변수의 필요성을 줄일 수 있다고 함. for, try, match 도 마찬가지로 값을 반환함.
+
+     int a = 1 > 10 ? 1 : 0; //java
+     val a:Int = if( 1 > 10 ) 1 else 0 //scala
+
+     scala> val k = try { val a = 1; }  
+     k: Unit = () 
+
+     scala> val a = 1 match { case 1 => 1; case 2 => 2; }
+     a: Int = 1
+
+###7.1
+
+if 구문이 return value를 갖는다는 점을 제외하면 java와 크게 다른 점은 없어 보임.
+
+_질문: 7.1 끝부분에 나오는 equational reasoning 이 무슨 말인지? side effect가 없는 표현식의 경우, 결과 값은 항상 원래의 표현식으로 대치할 수 있다고 이해했음_
+
+var보단 val을 권장하는 설명이 있음. java에서 final을 사용하라는 충고랑 같은 내용이라고 생각함.
+
+###7.2
+
+while도 다른 언어와 거의 비슷. do-while도 있음. while과 do-while은 **의미있는 값**을 반환하지 않으므로 expression이라는 표현 대신 loop이란 표현을 사용했음. Unit 값을 반환하기는 함. 
+
+    scala> val a = while( false) { }
+    a: Unit = ()
+
+java의 할당문은 할당된 값을 반환하지만, Scala의 할당문은 Unit 값을 반환함.
+
+    //java
+    public class A {
+        public static void main(String[] args)
+        {
+	    String a = null;
+	    System.out.println( a= "a");
+        }
+    }
+    
+    a //실행결과
+
+    //scala
+    scala> val a = { val b = 3; }
+    a: Unit = () 
+
+###7.3
+
+scala의 for 문은 상당히 강력하다.
+
+* collection iteration
+** for ( file <- files ) : file <- files 문법을 generator라고 함. _질문: <- 는 그냥 외워야 하는 건지? 어떻게 이게 동작하는 걸까? 23장을 봐도 딱히 <- 의 동작 방식에 대해선 안나와 있는 듯 한데. _
+
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
