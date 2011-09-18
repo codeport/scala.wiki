@@ -144,6 +144,52 @@ for의 () 안에 들어갈 내용이 많아 ; 를 쓰기 거추장스럽다면 {
      val a = for( i <- 1 to 10 ; if i %2 == 0 && i %3 == 0 ) yield i
      a: scala.collection.immutable.IndexedSeq[Int] = Vector(6) 
 
+###7.4
 
+* throw : throw도 result type이 있다. 어떤 타입도 될 수 있으며, 이 return 값을 사용할 수는 없다. 타입은 Nothing 임. --> 이건 126pg 에서 else 문에 throw가 들어가도 문법에 어긋나지 않음을 설명하기 위함이라고 봄. 
+* catch : catch는 pattern matching을 이용함. catch되지 않았다면 예외는 호출자에게 전달됨.
+* finally : 자바랑 다를 바 없는 듯. 9.4절에 나오는 loan pattern을 고려할 수 있다고 함.
+
+try, catch, finally 도 value를 반환함. (java랑 다름!) 다만 finally의 평가 결과는 무시됨. 따라서 finally에서 명시적으로 return을 하지 않는 이상 finally의 평가 값은 버려짐.
+
+###7.5
+
+match
+* default는 _
+* int, enum만 쓸 수 있는 java의 switch 보다 훨씬 강력
+* case 뒤에 break;를 붙일 필요 없음. 무조건 break.
+* match 표현식도 값을 반환함.
+
+    대상 match {
+      case 1 => expr1
+      case 2 => expr2 ...
+      case _ => default
+    }
+
+###7.6
+
+scala엔 break와 continue가 없음. boolean 타입의 필드를 사용하면 break, continue를 쓰지 않을 수 있음.
+그래도 break를 써야겠다면 scala.util.control.Breaks 의 break 메서드를 쓸 수 있음. 
+
+    breakable {
+       .... break
+    }
+
+###7.7
+
+scope - java와 유사. 단, 하위 scope에 상위 scope에 이미 선언된 변수를 선언할 수 있음(java에선 안됨).
+repl 에서 중복 선언이 가능한 것도 이런 특성에 기인함. repl에선 매 문장마다 nested scope를 만들기 때문이라 함
+
+    val a = 1;
+    {
+      val a = 2;
+      {
+        ...
+      }
+    }
+
+### 7.8 
+
+skip
 
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
