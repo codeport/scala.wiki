@@ -3,7 +3,7 @@ if, while, for, try, match, function calls.
 
 ###7.1 If expressions  
 * 일반적인 if문의 기능을 수행한다.  
-* if(*expression*) *result1* else *result2* 삼항연산처럼 표현할 수 있다.  
+* **if**(*expression*) *result1* **else** *result2* 삼항연산처럼 표현할 수 있다.  
 * 위의 방식을 사용하면 코드가 짧아진다.  
 
     * **val을 사용하면 좋아요!**  
