@@ -193,3 +193,111 @@ repl 에서 중복 선언이 가능한 것도 이런 특성에 기인함. repl�
 skip
 
 ![옥토버](http://octodex.github.com/images/oktobercat.png)
+
+
+----------------------------------
+
+Outsider
+
+* 스칼라의 대부분 제어문은 값이 된다. 이는 함수형 언어의 접근이다.
+
+### 7.1 If  expressions
+* val을 최대한 사용해라. 읽기 쉽고 리팩토링이 쉽게 만들어준다.
+
+### 7.2 While loops
+* `while`과 `do-while`을 loops라고 부르고 expression이 아니다. 결과로 값이 되지 않고 Unit이 된다.
+* unit value라고 부르고 ()로 작성한다. ()의 존재가 자바의 void와 다른 점이다.
+* 할당은 항상 결과가 unit value ()가 된다.
+
+### 7.3 For expressions
+* for문의 `for <- filesHere`를 genertator라고 부른다.
+* for문에는 Ranges 문법(`1 to 5`)을 사용할 수 있다.
+* 마지막 값을 빼려면 `1 until 5`를 사용한다.
+* for문은 결과값이 된다.
+* for문에 if문으로 필터를 사용할 수 있다.
+
+    for (item <- items if item > 0)
+      body
+
+* 필터는 여러개 사용할 수 있다.
+
+    for (
+      item <- items 
+      if item > 0
+      if item < 10
+    ) body
+
+* 중첩 for문을 위해서 <-문을 여러개 사용할 수 있다.
+
+    for (
+      item <- items 
+      if item > 0;
+      file <- files 
+      if file < 10
+    ) body
+
+* 제너레이터와 필터에 괄호대신 중괄호를 사용할 수 있는데 중괄호를 사용하면 세미콜론을 생략할 수 있다.
+* 순회시 각 값을 기억되지 않기 때문에 yield를 사용하면 기억할 수 있다.
+
+    for (
+      item <- items 
+      if item > 0
+    ) yield item
+
+* yield 문법은 다음과 갖다
+
+    for clauses yield body
+
+### 7.4 Exception handling with try expressions
+* 예외를 던지는 것은 자바와 동일하다.
+
+    throw new IllegalArgumentException
+
+* 스칼라에서는 `throw`도 결과값을 갖는다. 기술적으로는 `throw`는 `Nothing`타입이 된다.
+* catch문의 문법은 패턴매칭문을 동일하다.
+
+    try {}
+    catch {
+      case ex: FileNotFoundException =>
+      case ex: IOException =>
+    } finally {}
+
+* 예외가 던져졌을때 catch되지 않으면 finally에서 계산된 값도 버려진다. 그렇지 않으면 try나 catch문의 결과가 결과값이 된다.
+
+### 7.5 Match expressions
+* 매치문은 switch대신 쓸 수 있다.
+* 기본케이스는 언더스코어(_)를 쓴다.
+
+    a match {
+      case "a" => body
+      case "b" => body
+      case _ => body
+    }
+
+* break문이 없어도 다음 조건으로 넘어가지 않는다.
+* match문도 결과값이 된다.
+
+### 7.6 Living without break and continue
+* 스칼라에는 break와 continue가 없다. 
+* 모든 continue는 if문으로 break문은 boolean값으로 바꿀 수 있다.
+* `scala.util.control.Breaks`클래스에 break 메서드를 제공해서 breakble키워드로 된 블럭에서 사용할 수 있다.
+
+    import scala.util.control.Breaks._
+    breakable {
+      while (true) {
+        if () break
+      }
+    }
+
+### 7.7 Variable scope
+* 스칼리에서는 중첩된 범위에서는 같은 변수명을 정의할 수 있다.
+* 변수선언은 scope를 갖는다. 일반적으로 중괄호의 범위이다.
+* 외부의 변수와 같은 이름인 내부변수를 shadow라고 부른다.
+
+### 7.8 Refactoring imperative-style code
+
+### 질문
+* A second advantage to using a val instead of a var is that it better supports equational reasoning.(p 161)
+    * equational reasoning이 뭔가요?
+* Listing 7.9를 잘 이해못하겠습니다.
+* 171페이지의 Note부분
