@@ -118,3 +118,57 @@ tail recursion : 재귀함수의 마지막 호출 대상이 자기 자신일 경
 tail recursion의 경우엔 각 호출마다 새로운 stack이 쌓이지 않고, 단일 frame내에서 처리됨. 최적화를 끄고자 할 때는 `-g:notailcalls` 옵션을 scalac 나 scala에 줌 (굳이 이럴 필요가?)
 
 JVM 때문에 scala의 tail recursion도 제약을 받음. 무조건 자기 자신을 직접 호출하는 경우에만 최적화가 가능함. 
+
+
+------------------------
+Outsider
+
+### 8.1 Methods
+* 객체의 멤버함수를 메서드라고 부른다.
+
+### 8.2 Local functions
+* 프로그램은 여러개의 작은 함수로 나눌 수 있는데 대신 네임스페이스 문제가 생긴다.
+* 함수를 함수의 내부에 지역변수처럼 선언할 수 있다.
+
+### 8.3 First-class functions
+* 스칼라는 first-class 함수를 갖는다.
+* function literal은 클래스로 컴파일되고 런타인시에 function value가 된다.
+* function literal과 function value의 차이점은 소스코드로 존재하느냐 런타임시의 객체로 존재하느냐의 차이이다.
+
+### 8.4 Short forms of function literals
+* `someNumbers.filter((x) => x>0)`에서 x의 타입은 적어주지 않아도 된다. 이를 target typing이라고 부른다.
+* 타입이 추론된 파라미터는 괄호를 쓰지 않아도 된다. `someNumbers.filter(x => x>0)`
+
+### 8.5 Placeholder syntax
+* `_ > 0`은 `x => x > 0`과 같다.
+* `val f = _ + _`처럼 언더스코어를 여러개 써주려면 파라미터가 한번씩만 나와야 한다. 
+
+### 8.6 Partially applied functions
+* 전체 파라미터를 언더스코어(_)로 작성할 수 있다. `println(_)`보다는 `println _`가 낫다.
+    * 이 경우에언더스코어는 하나의 프라미터를 위한 플레이스홀더가 아니라 전체 파라미터 리스트를 위한 플레이스 홀더이다.
+* 이방법으로 언더스코어를 쓸때 partially applied function 작성한 것이다.
+* partially applied function는 전체 파라미터를 다 제공할 필요가 없다.
+
+
+### 8.7 Closures
+* `(x: Int) => x + more`에서 more를 free variable라고 부른고 x는 bound variable라고 부른다.
+* 함수리터럴에서 런타임시에 생성된 function value를 closure라고 부른다.
+* 클로저가 참조한 변수의 값이 바뀔경우 참조하는 클로저의 값도 변경된다.
+* 인스턴스가 실행될 때 클로저도 생성된다.
+
+### 8.8 Special function call forms
+* Repeated parameters
+    * 마지막 파라미터가 여러개일수 있다는 의미로 타입뒤에 *를 써준다. `def echo(args: String*) = body
+    * repeated parameter의 타입은 선언된 타입의 배열이 되지만 배열로 파라미터를 전달할 수는 없다. 배열로 전달하려면 `echo(arr: _*)`처럼 _*를 사용해야 한다.
+* Named arguments
+    * Named arguments는 순서에 상관없이 이름으로 파라미터를 전달할 수 있다. `method(a= 100, b = 10)`
+* 파라미터 기본값
+    * 함수 파라미터에 기본값을 지정해서 호출시 생략할 수 있다. `def a(b=10)` 보통 named arguments와 함께 쓰인다.
+
+### 8.9 Tail recursion
+* 꼬리재귀는 각 호출마사 새로운 스택프레임을 만들지 않고 하나의 프레임으로 실행된다.
+* 꼬리재귀 최적화를 하지 않으려면 `-g:notailcalls`옵션을 컴파일러에 사용한다.
+
+### 질문 
+* p. 196 박스 모르겠음.
+* p. 206의 limits of tail recursion 잘 모르겠음.
