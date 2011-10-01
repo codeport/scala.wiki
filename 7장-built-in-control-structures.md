@@ -1,15 +1,21 @@
-* 스칼라의 제어구문  
-if, while, for, try, match, function calls.
+* 스칼라의 제어구문(syntax)  
+if, while, for, try, match, function calls.  
 
 ###7.1 If expressions  
 * 일반적인 if문의 기능을 수행한다.  
-* **if**(*expression*) *result1* **else** *result2* 삼항연산처럼 표현할 수 있다.  
+* **if**(*expression*) *result1* **else** *result2* 삼항연산처럼 표현할 수 있다.(scala에는 삼항연산이 없음)  
 * 위의 방식을 사용하면 코드가 짧아진다.  
-
     * **val을 사용하면 좋아요!**  
     * 자바의 final변수처럼 사용할 수 있다.  
     * 등식추론에 더 도움이 된다. ["equational reasoning"](http://www.haskell.org/haskellwiki/Equational_reasoning_examples)  
-    * 읽기도 쉽고 리팩토링하기도 쉽다.  
+    * 읽기도 쉽고 리팩토링하기도 쉽다.
+
+  >Q)이런 결과도 있다. 왜 다를까?  
+  >scala> val a = if(true) true  
+  >a: AnyVal = true  
+  >
+  >scala> val a = if(true) true else false  
+  >a: Boolean = true
 
 ###7.2 While loops  
 * 일반적인 while문의 기능을 수행한다.  
