@@ -6,3 +6,5 @@
 * [[6장 Functional Objects]]
 * [[7장 Built-in Control Structures]]
 * [[8장 Functions and Closures]]
+* [[9장 Control Abstraction]]
+* [[10장 Composition and Inheritance]]
