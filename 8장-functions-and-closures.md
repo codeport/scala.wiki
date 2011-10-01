@@ -74,13 +74,13 @@ _ 가 전체 parameter list가 아닌 일부 parameter만 치환하게 할 수�
 
 ###8.7
 
-function literal의 variable 중
-* bound variable : 인자로 넘겨받은 variable
-* free variable : literal 자체에서 선언하지 않은 variable
+function literal의 variable 중  
+* bound variable : 인자로 넘겨받은 variable  
+* free variable : literal 자체에서 선언하지 않은 variable  
 
 이렇게 free variable이 포함된 function value를 closure라고 부름. 
-* free variable이 포함되지 않은 function literal은 closed term
-* free variable이 포함된 function literal은 open term
+* free variable이 포함되지 않은 function literal은 closed term  
+* free variable이 포함된 function literal은 open term  
 
 open term인 function literal이 free variable을 'capture'해서 만들어진 function value가 'closure'.
 
