@@ -66,6 +66,7 @@ Unit타입이 반환하는 값는 unit value라고 하며 () 로 표기한다.
 * 스칼라에는 break와 continue가 빠져있다.  
 * scala.util.control패키지에 있는 Breaks클래스에서 break메소드를 제공한다.  
 * Breaks클래스는, breakable메소드에서 처리하는 예외를 던져서 break를 구현한다.  
+* [Breaks](http://daily-scala.blogspot.com/2010/04/breaks.html)  
 
 ###7.7 Variable scope  
 * 변수를 선언하면 변수는 scope를 가지며 일반적으로 {}로 표기된다.  
