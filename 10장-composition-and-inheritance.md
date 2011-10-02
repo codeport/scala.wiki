@@ -121,3 +121,25 @@ override를 강제함으로써 fragile base class 문제를 일으키는 acciden
 polymorphism에서 메서드 호출과 표현식은 동적 바인딩 됨. 즉, runtime에 어떤 클래스의 기능이 호출될 지 결정됨. 
 
 ### 10.10
+
+java와 마찬가지로 override를 막기 위해선 member에 final을 명시함. class, method에 명시할 수 있음. 
+
+### 10.11
+
+fragile base class 문제를 겪지 않으려면 inheritance보다는 composition을 사용하자. 
+
+### 10.12
+
+scala의 array는 scala.Seq 의 인스턴스로 변환됨. 이 클래스는 sequence-like 자료구조를 표현함. 
+
+for 문 안에서 tuple을 다룰 때
+
+    for( (line1, line2) <- Array(1,2,3) zip Array("a","b") ) yield line1 + line2
+
+### 10.13
+
+factory method를 만드는 일반적인 방법: companion object를 이용. 
+
+### 10.14, 15, 16
+
+skip
