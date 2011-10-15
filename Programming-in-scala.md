@@ -8,3 +8,5 @@
 * [[8장 Functions and Closures]]
 * [[9장 Control Abstraction]]
 * [[10장 Composition and Inheritance]]
+* [[11장 Scala's Hierarchy]]
+* [[12장 Traits]]
