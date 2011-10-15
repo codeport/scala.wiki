@@ -1,0 +1,50 @@
+## 11.0
+### kingori
+* 모든 클래스는 Any 라는 클래스를 상속함 (자바의 Object와 같이) - common superclass
+* 자바엔 없는 밑바닥 클래스도 있음 (Null, Nothing) - common subclass
+
+## 11.1 Scala's class hierarchy
+
+### kingori
+* Any
+    * == : equals와 동일하게 동치비교. java의 경우 primitive일 경우엔 ==, object일 경우엔 equals() 에 대응. cf. !=
+      * **== 과 != 는 final**: subclass가 override할 경우 사용하는 사람이 혼란스러울 수 있어 이를 방지함
+    * `##`: hashcode. **wrapper class들의 hashcode는 자바와 달리 값이 같으면 동일함** 
+```scala
+scala> ( 3L.## ) == (3.##)
+res14: Boolean = true
+```
+* AnyVal: scala의 build-in value class의 부모. 
+   * Byte, Short, Char, Int, Long, Float, Double, Boolean, **Unit** <- Unit도 여기 껴주는구나!
+      * 이들 value class끼리는 상속 관계를 가지지 않음
+   * *new로 instance를 생성하지 못함.*
+   * _질문 : 그럼 사용자는 AnyVal의 subclass를 만들 수 없나? AnyVal은 그냥 사용만 해야 하는지?_
+* AnyRef: reference class의 base class. 실질적인 자바의 Object 역할을 함.
+   * Scala에서도 자바의 Object를 쓸 수 있지만 일관성을 위해 Scala 쓸 것!
+
+## 11.2 How primitives are implemented
+
+### kingori
+
+* java에선 개발자가 boxing 을 신경 많이 써야 하나, scala에선 좀 덜 써도 됨
+```scala
+    def isEqual(x: Any, y: Any ) = x == y /primitive던 아니던 일관성 있게 사용 가능
+cf) java
+    boolean isEqual(Integer x, Integer y ) { return x.equals(y);}
+    boolean isEqual(int x, int y ) { return x == y;}
+```
+* AnyRef는 동일비교(refernece 일치)를 위한 별도의 `eq`도 제공. java의 ==에 해당함.
+
+## 11.3 Bottom types
+
+### kingori
+
+java엔 없는 개념. 뭔 class가 오던 난 그놈의 자식이여!
+
+* Null : null에 해당하는 타입. value type(즉 AnyVal의 subclass)엔 해당하지 않음
+* Nothing: 모든 type(Null 포함)의 subtype. value를 갖지 않는 type. abnormal termination signal 등의 특수한 용도로 사용함.
+```scala
+def error(message: String): Nothing = throw new RuntimeException(message)
+```
+
+## 11.4 Conclusion
