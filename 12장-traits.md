@@ -36,9 +36,81 @@ a: TTT = CCC@17e5fde
 ### kingori
 
 thin interface(method수가 적은 interface) vs. rich interface(method수가 많은 interface)
+
 * rich i/f는 다수의 method를 제공하므로 사용하는 측이 편함
 * thin i/f는 구현할 메서드 수가 적어 구현이 편함
 ==> java는 thin i/f를 선호하는 경향이 있음. (많은 method를 구현하기 힘드니깐) 반면 scala의 trait를 이용하면 rich i/f 사용하기도 용이함.
     * 직접 구현해야 하는 abstract method와(thin i/f)와 함께 이 메서드들을 사용하는 다양한 method를 제공 (rich i/f)
 
-## 12.3 
+## 12.3 Example: Rectangular objects
+
+###kingori
+
+skip
+
+## 12.4 The Ordered trait
+
+###kingori
+
+trait `Ordered` : >, <, <=, >= 를 제공하는 trait. compare() 를 구현해야 함.
+   
+* 주의: equals 는 알아서 구현해야!
+```scala
+class A(val n: Int) extends Ordered[A] {  def compare(that: A) = this.n - that.n; 
+override def equals(that: Any):Boolean = { that match { case thatA: A => this.n == thatA.n; case _ => false } } }
+```
+
+## 12.5 Traits as stackable modifications
+
+* trait의 주요 용도
+  * turning a thin interface into a rich one
+  * providing stackable modifications to classes
+* stackable modification - method를 abstract override로 선언
+```scala
+trait Doubling extends IntQueue { // 이 trait를 extends하려는 class는 IntQueue를 extends해야 함
+ abstract override def put(x: Int) { super.put(2 * x ) } // 남들이 먼저 구현을 제공하면 그 다음에 (마지막에) 호출됨
+}    
+```
+  * **mixin 선언 순서는 중요!** : 순서는 다음 절에 나오지만 대충 앞에 나오는 mixin 부터 적용됨
+```scala
+abstract class Value { def value():Int  }
+class ValueImpl(value:Int) extends Value { override def value():Int = value }
+trait Add extends Value {  abstract override def value():Int = super.value() + 3 }
+trait Mult extends Value {  abstract override def value():Int = super.value() *2 }
+
+scala> val a = new ValueImpl(3) with Add with Mult
+a: ValueImpl with Add with Mult = $anon$1@e904c4
+
+scala> a.value //  ( 3 + 3 ) * 2
+res38: Int = 12
+
+scala> val b = new ValueImpl(3) with Mult with Add
+b: ValueImpl with Mult with Add = $anon$1@110de08
+
+scala> b.value // (3 * 2) + 3
+res39: Int = 9
+```
+
+## 12.6 Why not multiple inheritance?
+
+trait는 다중상속과 유사하지만 차이점도 있음
+
+* **super** : 다중상속에서 super.method() 의 method()는 대상이 바로 결정이 되지만, trait에선 class와 trait들의 **linearization**을 거쳐 대상이 결정됨. 따라서 stackable modification이 가능함.
+  * 다중상속에서 super를 만나면 어떤 method를 호출해야 하는 지 애매한 문제를 linealization으로 해결
+* linearization: classs, 상속 class, trait들을 줄 세운 다음, super 호출이 이뤄지면 메서드들을 줄줄이 쌓아둠.
+  * linearization 순서 자체는 복잡함. 그냥 대충 먼저 언급된 type부터 쌓인다고 알아둬도 큰 무리 없음. 
+  * class는 superclass, trait보다 먼저 나옴
+```scala
+class Animal { def bark() = println("bark") }
+trait Furry extends Animal { abstract override def bark()  { println("furry");super.bark()}} 
+trait HasLegs extends Animal { abstract override  def bark()  { println("hasLegs");super.bark()} }
+trait FourLegged extends HasLegs { abstract override  def bark() { println("fourLegged");super.bark()} }
+class Cat extends Animal with Furry with FourLegged { override def bark() { println("meaw!");super.bark()}}
+
+scala> new Cat().bark()
+meaw!
+fourLegged
+hasLegs
+furry
+bark
+```
