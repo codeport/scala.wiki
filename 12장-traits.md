@@ -114,3 +114,8 @@ hasLegs
 furry
 bark
 ```
+
+## 12.7 To trait, or not to trait?
+
+### kingori
+TBD
