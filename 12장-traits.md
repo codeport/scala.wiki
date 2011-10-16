@@ -83,7 +83,7 @@ trait Mult extends Value {  abstract override def value():Int = { println("mult"
 scala> val a = new ValueImpl(3) with Add with Mult
 a: ValueImpl with Add with Mult = $anon$1@e904c4
 
-scala> a.value //  ( 3 + 3 ) * 2 
+scala> a.value //  ( 3 + 3 ) * 2  : a -> Mult -> Add -> ValueImpl
 mult
 add
 valueimpl
@@ -92,7 +92,7 @@ res90: Int = 12
 scala> val b = new ValueImpl(3) with Mult with Add
 b: ValueImpl with Mult with Add = $anon$1@110de08
 
-scala> b.value // (3 * 2) + 3
+scala> b.value // (3 * 2) + 3 : b -> Add -> Mult -> ValueImpl
 add
 mult
 valueimpl
@@ -116,29 +116,27 @@ trait Furry extends Animal { abstract override def cry()  { println("furry");sup
 trait HasLegs extends Animal { abstract override  def cry()  { println("hasLegs");super.cry()} }
 trait FourLegged extends HasLegs { abstract override  def cry() { println("fourLegged");super.cry()} }
 class Doggy extends Animal { override def cry() { println("wuff!");}}
-class DetailDoggy extends Doggy with Furry with FourLegged
+class DetailDoggy extends Doggy with Furry with FourLegged { override def cry() { println("detail");super.cry()}}
 
-scala> new DetailDoggy ().cry() // FourLegged -> HasLegs -> Furry -> Doggy
+scala> new DetailDoggy ().cry() // DetailDoggy -> FourLegged -> HasLegs -> Furry -> Doggy
+detail
 fourLegged
 hasLegs
 furry
 wuff!
 ```
-* 아... abstract override def 쉽지 않다. trait와 대상 class가 같은 abstract class를 extends해야만 제대로 동작하는 듯. 위의 class를 조금 잘 못 만지면 전혀 다른 결과가... 아래는 abstract class가 아니라 concrete class를 사용했을 경우.
+* **abstract override 쌓는 순서 고민을 잘 해야 할 듯. 그냥 앞 결과를 뒤로 보낸다고 생각하면 될 듯?** A -> B -> C 라면
+  * 실행 순서는 A -> B -> C. 실행되면서 stack에 쌓이고 super를 class하면 다음 녀석이 호출. super를 호출 안하면?
 ```scala
-class Animal { def bark() = println("bark") }
-trait Furry extends Animal { abstract override def bark()  { println("furry");super.bark()}} 
-trait HasLegs extends Animal { abstract override  def bark()  { println("hasLegs");super.bark()} }
-trait FourLegged extends HasLegs { abstract override  def bark() { println("fourLegged");super.bark()} }
-class Cat extends Animal with Furry with FourLegged { override def bark() { println("meaw!");super.bark()}}
+abstract class A { def a():Unit }
+trait B extends A { abstract override def a():Unit = { println("a") } }
+class C extends A { override def a():Unit = { println("c") } }
+class D extends C with B
 
-scala> new Cat().bark() // Cat -> FourLegged -> HasLegs -> Furry -> Animal
-meaw!
-fourLegged
-hasLegs
-furry
-bark
+scala> new D().a  // D-> B -> C -> A. B에서 a 찍고 super 호출 안하니 그냥 끝내버림. **조심하자**
+a
 ```
+
 ## 12.7 To trait, or not to trait?
 
 
