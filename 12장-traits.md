@@ -62,6 +62,8 @@ override def equals(that: Any):Boolean = { that match { case thatA: A => this.n 
 
 ## 12.5 Traits as stackable modifications
 
+### kingori
+
 * trait의 주요 용도
   * turning a thin interface into a rich one
   * providing stackable modifications to classes
@@ -92,6 +94,8 @@ res39: Int = 9
 ```
 
 ## 12.6 Why not multiple inheritance?
+
+### kingori
 
 trait는 다중상속과 유사하지만 차이점도 있음
 
