@@ -126,7 +126,7 @@ furry
 wuff!
 ```
 * **abstract override 쌓는 순서 고민을 잘 해야 할 듯. 그냥 앞 결과를 뒤로 보낸다고 생각하면 될 듯?** A -> B -> C 라면
-  * 실행 순서는 A -> B -> C. 실행되면서 stack에 쌓이고 super를 class하면 다음 녀석이 호출. super를 호출 안하면?
+  * 실행 순서는 A -> B -> C. 실행되면서 stack에 쌓이고 super를 호출하면 다음 녀석이 호출. super를 호출 안하면?
 ```scala
 abstract class A { def a():Unit }
 trait B extends A { abstract override def a():Unit = { println("a") } }
@@ -139,7 +139,20 @@ a
 
 ## 12.7 To trait, or not to trait?
 
+### kingori
 
+trait와 abstract class, concrete class 를 선택하는 가이드.
+
+* concrete class: 행위를 재사용하지 않을 경우, 성능이 중요한 경우
+* trait: 서로 관련성 없는 class 사이에서 재사용되어야 하는 경우
+* abstract class
+  * java code에서 재사용해야 할 경우. 참고: abstract member만 가진 trait는 java의 interface로 생성됨
+  * compile된 형태로 배포할 경우. trait가 수정될 경우엔 이 trait를 상속하는 모든 class가 다시 compile되어야 하므로. *근데 이게 무슨 소리지?* If outside clients will only call into the behavior, instead of inheriting from it, then using a trait is fine.
+
+딱히 위 경우로 판단하기 어렵다면 trait!
+
+## 12.8 Conclusion
 
 ### kingori
-TBD
+
+skip
