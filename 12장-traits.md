@@ -76,21 +76,27 @@ trait Doubling extends IntQueue { // 이 trait를 extends하려는 class는 IntQ
   * **mixin 선언 순서는 중요!** : 순서는 다음 절에 나오지만 대충 앞에 나오는 mixin 부터 적용됨
 ```scala
 abstract class Value { def value():Int  }
-class ValueImpl(value:Int) extends Value { override def value():Int = value }
-trait Add extends Value {  abstract override def value():Int = super.value() + 3 }
-trait Mult extends Value {  abstract override def value():Int = super.value() *2 }
+class ValueImpl(vall:Int) extends Value { override def value():Int = { println("valueimpl");vall } }
+trait Add extends Value {  abstract override def value():Int = { println("add");super.value() + 3} }
+trait Mult extends Value {  abstract override def value():Int = { println("mult");super.value() *2} }
 
 scala> val a = new ValueImpl(3) with Add with Mult
 a: ValueImpl with Add with Mult = $anon$1@e904c4
 
-scala> a.value //  ( 3 + 3 ) * 2
-res38: Int = 12
+scala> a.value //  ( 3 + 3 ) * 2 
+mult
+add
+valueimpl
+res90: Int = 12
 
 scala> val b = new ValueImpl(3) with Mult with Add
 b: ValueImpl with Mult with Add = $anon$1@110de08
 
 scala> b.value // (3 * 2) + 3
-res39: Int = 9
+add
+mult
+valueimpl
+res91: Int = 9
 ```
 
 ## 12.6 Why not multiple inheritance?
@@ -105,21 +111,37 @@ trait는 다중상속과 유사하지만 차이점도 있음
   * linearization 순서 자체는 복잡함. 그냥 대충 먼저 언급된 type부터 쌓인다고 알아둬도 큰 무리 없음. 
   * class는 superclass, trait보다 먼저 나옴
 ```scala
+abstract class Animal { def cry():Unit }
+trait Furry extends Animal { abstract override def cry()  { println("furry");super.cry()}} 
+trait HasLegs extends Animal { abstract override  def cry()  { println("hasLegs");super.cry()} }
+trait FourLegged extends HasLegs { abstract override  def cry() { println("fourLegged");super.cry()} }
+class Doggy extends Animal { override def cry() { println("wuff!");}}
+class DetailDoggy extends Doggy with Furry with FourLegged
+
+scala> new DetailDoggy ().cry() // FourLegged -> HasLegs -> Furry -> Doggy
+fourLegged
+hasLegs
+furry
+wuff!
+```
+* 아... abstract override def 쉽지 않다. trait와 대상 class가 같은 abstract class를 extends해야만 제대로 동작하는 듯. 위의 class를 조금 잘 못 만지면 전혀 다른 결과가... 아래는 abstract class가 아니라 concrete class를 사용했을 경우.
+```scala
 class Animal { def bark() = println("bark") }
 trait Furry extends Animal { abstract override def bark()  { println("furry");super.bark()}} 
 trait HasLegs extends Animal { abstract override  def bark()  { println("hasLegs");super.bark()} }
 trait FourLegged extends HasLegs { abstract override  def bark() { println("fourLegged");super.bark()} }
 class Cat extends Animal with Furry with FourLegged { override def bark() { println("meaw!");super.bark()}}
 
-scala> new Cat().bark()
+scala> new Cat().bark() // Cat -> FourLegged -> HasLegs -> Furry -> Animal
 meaw!
 fourLegged
 hasLegs
 furry
 bark
 ```
-
 ## 12.7 To trait, or not to trait?
+
+
 
 ### kingori
 TBD
