@@ -126,7 +126,7 @@ furry
 wuff!
 ```
 * **abstract override 쌓는 순서 고민을 잘 해야 할 듯. 그냥 앞 결과를 뒤로 보낸다고 생각하면 될 듯?** A -> B -> C 라면
-  * 실행 순서는 A -> B -> C. 실행되면서 stack에 쌓이고 super를 호출하면 다음 녀석이 호출. super를 호출 안하면?
+  * 실행 순서는 A-> B-> C . 실행되면서 stack에 쌓이고 super를 호출하면 다음 녀석이 호출. super를 호출 안하면?
 ```scala
 abstract class A { def a():Unit }
 trait B extends A { abstract override def a():Unit = { println("a") } }
