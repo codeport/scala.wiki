@@ -20,4 +20,5 @@
 
 Season 3
 ----------------
-[[Programming in Scala]]
+- [[Programming in Scala]] (2nd Edition)
+    - 2011/10/15 기준 10장까지 진행함
