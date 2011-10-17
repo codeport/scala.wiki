@@ -20,6 +20,6 @@
 
 Season 3
 ----------------
-- [[Programming in Scala]] (2nd Edition)
+- [[Programming in Scala]] 정리 링크 (2nd Edition)
     - 2011/10/15: 10장까지 진행함
     - 2011/10/29: 11,12장 진행 예정
