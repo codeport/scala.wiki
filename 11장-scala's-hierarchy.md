@@ -50,4 +50,8 @@ java엔 없는 개념. 뭔 class가 오던 난 그놈의 자식이여!
 def error(message: String): Nothing = throw new RuntimeException(message)
 ```
 
+### nephilim
+
+* Bottom Type은 다음과 같이 Scala의 예외 처리에 활용된다.
+
 ## 11.4 Conclusion
