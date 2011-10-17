@@ -3,6 +3,9 @@
 * 모든 클래스는 Any 라는 클래스를 상속함 (자바의 Object와 같이) - common superclass
 * 자바엔 없는 밑바닥 클래스도 있음 (Null, Nothing) - common subclass
 
+### nephilim
+* 일단 merge 시 충돌을 야기하여 오리대마왕님의 독주를 견제.
+
 ## 11.1 Scala's class hierarchy
 
 ### kingori
