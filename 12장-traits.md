@@ -118,6 +118,11 @@ valueimpl
 res91: Int = 9
 ```
 
+### nephilim
+* trait은 클래스보다 세부적인 단위로 모듈화하여 재사용하는 것을 가능하게 함
+* stackable modifications - modification은 결국 오버라이딩(abstract override)에 의해 이루어짐
+
+
 ## 12.6 Why not multiple inheritance?
 
 ### kingori
