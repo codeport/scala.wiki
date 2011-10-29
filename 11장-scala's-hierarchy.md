@@ -61,6 +61,12 @@ def error(message: String): Nothing = throw new RuntimeException(message)
 
 ### nephilim
 
-* Bottom Type은 다음과 같이 Scala의 예외 처리에 활용된다.
+* Bottom Type은 다음과 같이 Scala의 예외 처리에 활용된다.(위 error 메서드 참고)
+```scala
+def divide(x:Int, y:Int):Int = {
+  if ( y != 0) x/y
+  else error("0으로 나눌 수 없습니다")
+}
+```
 
 ## 11.4 Conclusion
