@@ -51,6 +51,16 @@ thin interface(method수가 적은 interface) vs. rich interface(method수가 �
 ==> java는 thin i/f를 선호하는 경향이 있음. (많은 method를 구현하기 힘드니깐) 반면 scala의 trait를 이용하면 rich i/f 사용하기도 용이함.
     * 직접 구현해야 하는 abstract method와(thin i/f)와 함께 이 메서드들을 사용하는 다양한 method를 제공 (rich i/f)
 
+### nephilim
+
+* 정리는 kingori(짱)님이 잘해주심
+* thin interface - implement 시점에는 부담이 될 수 있음. 
+
+      > 개인적으로 method 개수가 아니라, **인터페이스에 포함될 수 있는 재사용 가능한 정보의 종류와 양**의 문제로 보여짐.
+      > thin/rich로 나누어 접근한 다음 구현이 포함될 수 있는 trait로 rich interface에게 기울였다는 말은 반만 맞다고 봄.
+      > 책에도 나와 있는 간단한 예로, Ordered와 같은 thin interface에서도 불필요한 반복 구현을 막아줄 수 있다. 
+      > 기능이 분화할 수록 rich > thin interface로의 전개를 보이는 경향도 있다.
+
 ## 12.3 Example: Rectangular objects
 
 ###kingori
