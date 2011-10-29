@@ -15,7 +15,7 @@
 
 참고 자료
 --------
-
+- [이전 스터디 정리 자료@BitBucket](https://bitbucket.org/nephilim/scalastudy/wiki/Home)
 - [[SBT시작하기]]
     - 조금 더 정리할 필요가 있어 보입니다. (당장은 아니구) 틈틈히 정리해볼께요
 
