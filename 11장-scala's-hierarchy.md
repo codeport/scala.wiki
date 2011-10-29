@@ -65,7 +65,7 @@ def error(message: String): Nothing = throw new RuntimeException(message)
 ```scala
 def divide(x:Int, y:Int):Int = {
   if ( y != 0) x/y
-  else error("0으로 나눌 수 없습니다")
+  else error("Divide By Zero!")
 }
 ```
 
