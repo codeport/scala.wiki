@@ -121,7 +121,7 @@ res91: Int = 9
 ### nephilim
 * trait은 클래스보다 세부적인 단위로 모듈화하여 재사용하는 것을 가능하게 함
 * stackable modifications - modification은 결국 오버라이딩(abstract override)에 의해 이루어짐
-
+* 앞에서 뒤로 적용된다고 외우면 편하기는 한데, 사실 kingori님의 주석처럼 a -> Multi -> Add -> ValueImpl의 구조라는 걸 이해해야 함
 
 ## 12.6 Why not multiple inheritance?
 
@@ -161,6 +161,8 @@ scala> new D().a  // D-> B -> C -> A. B에서 a 찍고 super 호출 안하니 �
 a
 ```
 
+### nephilim
+
 ## 12.7 To trait, or not to trait?
 
 ### kingori
@@ -174,6 +176,9 @@ trait와 abstract class, concrete class 를 선택하는 가이드.
   * compile된 형태로 배포할 경우. trait가 수정될 경우엔 이 trait를 상속하는 모든 class가 다시 compile되어야 하므로. *근데 이게 무슨 소리지?* If outside clients will only call into the behavior, instead of inheriting from it, then using a trait is fine.
 
 딱히 위 경우로 판단하기 어렵다면 trait!
+
+### nephilim
+ * 어이쿠 머리야~
 
 ## 12.8 Conclusion
 
