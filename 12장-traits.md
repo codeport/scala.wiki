@@ -9,7 +9,7 @@
 
 * trait 선언엔 keyword `trait` 사용.
 * class가 trait를 mix-in할 땐 `extends`(superclass가 없는 경우), `with`(superclass를 가진 경우)
-   * 여러 trait를 mix-in할 경우엔 with A with B with C ...
+   * 여러 trait를 mix-in할 경우엔 extends A with B with C ...
 ```scala
 class A {}
 class B extends A with T1 with T2 { }   
@@ -33,6 +33,12 @@ a: TTT = CCC@17e5fde
 * java의 interface와달리 field, state를 가질 수 있다.
    * class parameter는 가질 수 없음 : java로 따지면 인자 없는 생성자만 가능함
    * class의 super는 statically bound, trait의 super는 dynamically bound
+
+### nephilim
+* trait를 사용할 때는 extends TraitA with TraitB with TraitC로 알고 있는데, 아래 인용구의 의미는?
+     
+    > `extends`(superclass가 없는 경우), `with`(superclass를 가진 경우) 
+
 
 ## 12.2 Thin versus rich interfaces
 
