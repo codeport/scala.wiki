@@ -10,3 +10,5 @@
 * [[10장 Composition and Inheritance]]
 * [[11장 Scala's Hierarchy]]
 * [[12장 Traits]]
+* [[13장 Packages and Imports]]
+* [[14장 Assertions and Unit Testing]]
