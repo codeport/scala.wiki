@@ -121,7 +121,7 @@ res91: Int = 9
 ### nephilim
 * trait은 클래스보다 세부적인 단위로 모듈화하여 재사용하는 것을 가능하게 함
 * stackable modifications - modification은 결국 오버라이딩(abstract override)에 의해 이루어짐
-* 앞에서 뒤로 적용된다고 외우면 편하기는 한데, 사실 kingori님의 주석처럼 a -> Multi -> Add -> ValueImpl의 구조라는 걸 이해해야 함
+* 앞에서 뒤로 적용된다고 외우면 편하기는 한데, 사실 kingori님의 주석처럼 a -> Multi -> Add -> ValueImpl의 구조에 virtual method invocation이 더해졌다는 걸 이해해야 함
 
 ## 12.6 Why not multiple inheritance?
 
@@ -162,6 +162,9 @@ a
 ```
 
 ### nephilim
+
+* Linearization은 Tree를 그리고 살펴보면, 직관적으로 이해가 됩니다. 
+  모든 가지를 먼 곳에서부터 페인트 칠한다고 생각해 보면...
 
 ## 12.7 To trait, or not to trait?
 
