@@ -13,7 +13,7 @@ one way to minimize coupling is to write in a modular style.
 
 * scala도 자바와 마찬가지로 package 구조를 가짐. 자바와 동일하게 `package` 키워드 사용함.
 * c#과 유사하게 `packaging` 이라는 문법도 제공함.
-
+```scala
     package a {
        package b {
            class A
@@ -22,6 +22,7 @@ one way to minimize coupling is to write in a modular style.
            }
        }
     }
+```
 
 ## 13.2 Concise access to related code
 
@@ -40,25 +41,79 @@ one way to minimize coupling is to write in a modular style.
 
 ### kingori
 
-java에서 * 만 _ 로 바꾼 듯 하지만, static import가 따로 구분이 없음
-
-    import a  //single type import
-    import a._  // on-demand import . 아~ *가 scala에선 identifier라서 그렇다는군. 아항!
+* java에서 * 만 _ 로 바꾼 듯 하지만, static import가 따로 구분이 없음
+```scala
+    import C1  //single type import
+    import a._  // on-demand import. in scala, * is also identifier.
     import a.C1._ //static import
-
-VB의 with와 비슷한 용도의 import도 가능함. List 13.8
-
+```
+* VB의 with와 비슷한 용도의 import도 가능함. List 13.8
+```scala
     def showFruit(fruit:Fruit) {
       import fruit._
       println(name) // println(fruit.name)
     }
+```
+* scala의 import는 java의 import보다 유연함
+    * 코드 아무데나 출현 가능
+    * 패키지 import 가능
+```scala
+import java.util.regex //package import
+class A {  val a = regex.Pattern.compile("a*b"); } //don't need to write java.util.regex 
+```
+    * select 해서 import 가능, rename도 가능
+```scala
+import Fruits.{Apple=>McIntosh, Orange}
+```
+```scala
+import Fruits.{Apple=>McIntosh,_} // rename member
+```
+```scala
+import Fruits.{Pear=>_,_} // all member excludes Pear
+```
 
-scala의 import는 java의 import보다 유연함
- * 
 ## 13.4 Implicit imports
+
+###kingori
+
+* 기본적으로 import 되는 패키지: java.lang._, scla._, Predef._
+  * Predef object는 type, method, implicit conversion 등을 담고 있음
+* 동일 클래스라면 scala가 java.lang에 우선함. ex) scala.StringBuilder > java.lang.StringBuilder
 
 ## 13.5 Access modifiers
 
+###kingori
+
+* `private`과 `protected`만 있음. 아무것도 안 쓰면 public. java와 다른 점이 있음! (좀 더 제약적임)
+* private
+   * java에선 enclosing class는 enclosed class의 private member에 접근 가능하지만 scala는 안됨. Listing 13.10
+   * 물론 enclosed class는 enclosing의 private member에 접근 가능함
+* protected 
+   * protected member는 subclass만 접근 가능함. java에선 같은 package에선 노출이 되어 있었음.
+* modifier에도 qualifier를 붙일 수 있다. private[X], protected[X] : X 내부에선 public, X 외부에선 private/protected
+   * 이를 이용해 java의 package private, package protected를 흉내낼 수 있다.
+   * private[this] 도 가능!
+* class와 companion object는 동일한 접근 권한을 가짐.
+   * companion object의 protected member는 의미 없음: singleton object는 하위 클래스를 가질 수 없으므로
+
 ## 13.6 Package objects
 
+###kingori
+
+* package object라는 것도 있군. action script엔 package function이 있었던 것으로 기억...
+   * package 당 하나만 가질 수 있음
+```scala
+package object aaa {
+   def bbb() { println("b");}
+}
+```
+   * package-wide type alias, implicit conversion
+   * package level의 utility class (like Arrays ?)
+   * `scala` 패키지도 package object를 갖고 있음
+   * package.class로 컴파일 됨. 따라서 일관성을 위해 소스 파일도 가급적 package.scala에 저장하는 것을 권장.
+
 ## 13.7 Conclusion
+
+###kingori
+
+skip
