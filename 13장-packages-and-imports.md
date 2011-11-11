@@ -56,6 +56,58 @@ Listing 13.2 - Long form of a simple package declaration.
   * curly brace packaging syntax를 쓸 경우 packaging 외부에서 접근 가능한 대상은 그냥 접근 가능함
 * nesting package에서 top level package를 참조할 땐 `_root_` 를 사용함. Listing 13.6 참고. *난 그냥 안쓸래~*
 
+### daclouds
+
+* class 와 package 의 축약된 접근법
+```scala
+    package a {
+        package b {
+            class B {
+                // No need to say a.b.B2
+                val b2 = new B2
+            }
+            class B2
+        }
+        class A {
+            // No need to say a.b.B
+            val b = new b.B
+        }
+        package c {
+            class C {
+                // No need to say a.A
+                def d() { new A }
+            }
+        }
+    }
+```
+Listing 13.4 - Concise access to classes and packages
+
+* 숨겨진 패키지 명에 접근
+```scala
+    // In file b.scala
+    package b {
+        class B
+    }
+
+    // In file a.scala
+    package a {
+        package b {
+            package c {
+                class C
+            }
+            class B {
+                val c = new c.C
+                val a = new a.b.A
+                val b = new _root_.b.B
+            }
+        }
+        package b {
+            class B
+        }
+    }
+```
+Listing 13.6 - Access hidden package names.
+
 ## 13.3 Imports
 
 ### kingori
