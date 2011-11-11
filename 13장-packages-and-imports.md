@@ -24,6 +24,25 @@ one way to minimize coupling is to write in a modular style.
     }
 ```
 
+### daclouds
+
+* 파일 내의 모든 코드를 맨 윗 줄에 적힌 패키지 안에 넣는 방법
+```scala
+    package a.b
+    class A
+```
+Listing 13.1 - Placing the contents of an entire file into a package.
+
+* C# namespaces과 유사한 방법
+```scala
+    package a.b {
+        class A
+    }
+```
+Listing 13.2 - Long form of a simple package declaration.
+
+13.2에서 보여주는 패키징 방법은 13.1의 코드와 같은 효과를 냄.
+
 ## 13.2 Concise access to related code
 
 ### kingori
