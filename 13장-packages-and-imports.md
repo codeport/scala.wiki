@@ -7,6 +7,9 @@ one way to minimize coupling is to write in a modular style.
 * inside of module: implementation
 * outside of module: interface
 
+## nephilim
+
+* [Scalable Component Abstraction](http://lamp.epfl.ch/~odersky/papers/ScalableComponent.pdf)
 ## 13.1 Putting code in packages
 
 ### kingori
