@@ -183,6 +183,9 @@ package object aaa {
    * `scala` 패키지도 package object를 갖고 있음
    * package.class로 컴파일 됨. 따라서 일관성을 위해 소스 파일도 가급적 package.scala에 저장하는 것을 권장.
 
+### nephilim
+   * pakage object 는 Scala 2.8에서 도임
+   * [Package Object 소개 문서 by Martin Ordersky](http://www.scala-lang.org/docu/files/packageobjects/packageobjects.html)
 ## 13.7 Conclusion
 
 ###kingori
