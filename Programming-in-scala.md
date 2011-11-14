@@ -12,3 +12,4 @@
 * [[12장 Traits]]
 * [[13장 Packages and Imports]]
 * [[14장 Assertions and Unit Testing]]
+* [[15장 Case Classes and Pattern Matching]]
