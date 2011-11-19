@@ -1,5 +1,8 @@
 패턴매칭할 클래스에 **case**키워드를 사용한다.  
-## 15.1 A simple example  
+## 15.1 A simple example
+
+### zeide
+
 간단한 예제로 알아보자.
 ```
 scala> abstract class Expr
