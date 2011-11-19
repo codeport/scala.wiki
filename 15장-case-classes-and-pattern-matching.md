@@ -135,12 +135,82 @@ expr match {
 }
 ```
 
-
-
 ## 15.3 Pattern guards  
+
+###kingori
+pattern matching에 guard(즉 matching 조건 제약)을 붙일 수 있다.
+```scala
+def simplifyAdd(e: Expr) = e match {
+  case BinOp("+", x, y) if x == y => BinOp("*", x, Number(2))
+case _ => e
+}
+
+// match only positive integers
+case n: Int if 0 < n => ...
+// match only strings starting with the letter ‘a’
+case s: String if s(0) == 'a' => ...
+```
+
 ## 15.4 Pattern overlaps  
+###kingori
+
+matching될 case의 순서에 주의할 것. 순서가 맞지 않을 경우 unreachble code 에러가 발생. 끝.
+```scala
+scala> def simplifyBad(expr: Expr): Expr = expr match {
+  case UnOp(op, e) => UnOp(op, simplifyBad(e))
+  case UnOp("", UnOp("",e)) => e
+}
+<console>:18: error: unreachable code
+case UnOp("", UnOp("", e)) => e
+                              ˆ 
+```
+
 ## 15.5 Sealed classes  
+
+###kingori
+* sealed classes: default로 할 만한 동작이 없거나, 모든 case를 제대로 cover했는 지 확인하고자 할 때 사용.
+  * case class의 상위 class에 _sealed_ 지시자를 명시함. __질문__ : 예시로 나온 형태 이외의 sealed 활용 형태엔 무엇이 있을까?
+  * 같은 파일 이외의 위치에선 subclass를 허용하지 않음.
+```scala
+sealed abstract class Expr
+case class Var(name: String) extends Expr
+case class Number(num: Double) extends Expr
+case class UnOp(operator: String, arg: Expr) extends Expr
+case class BinOp(operator: String, left: Expr, right: Expr) extends Expr
+
+def describe(e: Expr): String = e match {
+case Number(_) => "a number"
+case Var(_) => "a variable"
+}
+==> 
+warning: match is not exhaustive!
+missing combination UnOp
+missing combination BinOp
+```
+
 ## 15.6 The Option type  
+
+###kingori
+
+* scala는 어떤 값의 여부를 위해 Option과 Some, None 타입을 제공함. Some, None은 Option의 하위 클래스임.
+```scala
+scala> val capitals = Map("France" > "Paris", "Japan" > "Tokyo")
+scala> capitals get "France"
+res23: Option[java.lang.String] = Some(Paris)
+scala> capitals get "North Pole"
+res24: Option[java.lang.String] = None
+scala> def show(x: Option[String]) = x match {
+  case Some(s) => s
+  case None => "?"
+}
+scala> show(capitals get "Japan")
+res25: String = Tokyo
+scala> show(capitals get "France")
+res26: String = Paris
+scala> show(capitals get "North Pole")
+res27: String = ?
+```
+
 ## 15.7 Patterns everywhere  
 ## 15.8 A larger example  
 ## 15.9 Conclusion  
