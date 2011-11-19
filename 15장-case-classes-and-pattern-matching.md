@@ -248,6 +248,7 @@ val second: PartialFunction[List[Int],Int] = {
 case x :: y :: _ => y
 }
 ```
+
 ## 15.8 A larger example  
 ## 15.9 Conclusion  
 extractor는 chapter.26에서 만날 수 있습니다.  
