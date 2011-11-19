@@ -127,6 +127,15 @@ scala> def isIntIntMap(x: Any) = x match {  //does not work as expected
 warning: there were unchecked warnings; rerun with unchecked for details
 isIntIntMap: (x: Any)Boolean
 ```
+* 변수 binding: 골뱅이로 pattern 일부를 변수에 binding 가능함. (아... 슬슬 머리에 스팀이...)
+```scala
+expr match {
+   case UnOp("abs", e @ UnOp("abs", _)) => e
+   case _ =>
+}
+```
+
+
 
 ## 15.3 Pattern guards  
 ## 15.4 Pattern overlaps  
