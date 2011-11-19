@@ -107,10 +107,25 @@ expr match {
    * typed pattern: 타입에 매칭
 ```scala
 def generalSize(x: Any) = x match {
-  case s: String => s.length
+  case s: String => s.length //matches every non-null(!) instance of String. caution: as type of x is Any and type of s is String, you should use s to access member of String.
   case m: Map[_, _] => m.size
   case _ => 1
 }
+
+cf) poor java style. yuck!
+if (x.isInstanceOf[String]) {
+  val s = x.asInstanceOf[String]
+  s.length
+} else ...
+```
+     * 자바의 generic과 마찬가지로 type erasing이 존재함. 따라서 collection 내부의 type matching 등은 불가능함. 단, array는 예외임.
+```scala
+scala> def isIntIntMap(x: Any) = x match {  //does not work as expected
+  case m: Map[Int, Int] => true
+  case _ => false
+}
+warning: there were unchecked warnings; rerun with unchecked for details
+isIntIntMap: (x: Any)Boolean
 ```
 
 ## 15.3 Pattern guards  
