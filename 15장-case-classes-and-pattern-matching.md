@@ -26,7 +26,93 @@ defined class BinOp
 *    copy 메소드를 사용할 수 있다.  
 *    패턴매칭을 지원한다.
 
+### kingori ###
+
+* pattern matching
+    * _selector_ __match__ { _alternatives_ }
+    * switch와 다른 점
+       * match도 expression이다. 즉, 값을 반환한다.
+       * 명시적으로 break; 를 해야 하는 switch와 달리 match를 찾은 이후엔 계속 matching을 시도하지 않는다.
+       * 어떤 패턴에도 매칭되지 않으면 MatchError 예외를 던진다. 예외를 피하려면 `case _ =>` 를 명시하는 방법을 써야 한다.
+
 ## 15.2 Kinds of patterns  
+
+### kingori ###
+
+* 패턴 유형
+   * wildcard pattern: `case _ =>` . 아무거나 다 대응됨. java switch의 default와 비슷.
+   * constant pattern: 특정 값. 리터럴/ val / 싱글턴 객체 사용 가능함.
+```scala
+def describe(x: Any) = x match {
+    case 5 => "five"
+    case true => "truth"
+    case "hello" => "hi!"
+    case Nil => "the empty list"
+    case _ => "something else"
+}
+```
+   * variable pattern: 아무 객체에나 매칭. _와 달리 매칭된 variable을 활용할 수 있음
+```scala
+expr match {
+  case 0 => "zero"
+  case somethingElse => "not zero: "+ somethingElse
+}
+```
+     * variable pattern과 constant를 구분하기 위해 소문자로 시작하는 이름은 pattern variable, 나머지는 상수로 취급.
+        * 소문자 상수를 어쩔 수 없이 써야한다면? (그러나 이런 짓 하지 말자)
+            * prefix with qualifier ex) Math.pi
+            * back tick 사용 ex) \`pi\`
+```scala
+import math.{E,Pi}
+val pi = math.Pi
+E match {
+  case Pi => "strange math? Pi = "+ Pi //상수 매칭
+  case _ => "OK"
+}
+res0: java.lang.String = OK
+
+E match {
+  case pi => "strange math? Pi = "+ pi //변수 매칭
+  //case _ => "OK" //syntax error: unreachable code
+}
+res1: java.lang.String = strange math? Pi = 2.718281828459045
+```
+   * constructor pattern: 생성자명(_patterns_)
+      * pattern 안에 pattern을 쓸 수 있음: scala는 deep match를 지원함.
+```scala
+expr match {
+  case BinOp("+", e, Number(0)) => println("a deep match")
+  case _ =>
+}
+```
+   * sequence pattern: List나 Array 류의 sequence type에 매칭.
+```scala
+expr match {
+  case List(0, _, _) => println("found it")
+  case _ =>
+}
+
+expr match {
+  case List(0, _*) => println("found it")
+  case _ =>
+}
+```
+   * tuple pattern: tuple에 매칭.
+```scala
+expr match {
+  case (a, b, c) => println("matched "+ a + b + c)
+  case _ =>
+}
+```
+   * typed pattern: 타입에 매칭
+```scala
+def generalSize(x: Any) = x match {
+  case s: String => s.length
+  case m: Map[_, _] => m.size
+  case _ => 1
+}
+```
+
 ## 15.3 Pattern guards  
 ## 15.4 Pattern overlaps  
 ## 15.5 Sealed classes  
