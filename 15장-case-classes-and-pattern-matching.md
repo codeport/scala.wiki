@@ -211,7 +211,43 @@ scala> show(capitals get "North Pole")
 res27: String = ?
 ```
 
-## 15.7 Patterns everywhere  
+## 15.7 Patterns everywhere
+
+###kingori
+
+* 변수 선언에 사용 : __이게 왜 이렇게 되는 거지?__
+```scala
+scala> val myTuple = (123, "abc")
+myTuple: (Int, java.lang.String) = (123,abc)
+scala> val (number, string) = myTuple
+number: Int = 123
+string: java.lang.String = abc
+```
+* partial function에 사용: 그냥 `_ match` 를 생략할 수 있다고 이해해도 되는 것인지? 여기서 얘기하는 partial function이 뭔지? 앞에서 언급되었던 partially applied function 을 얘기하는 것은 아닌 듯 한데.
+```scala
+val withDefault: Option[Int] => Int = {
+case Some(x) => x
+case None => 0
+}
+//same with this?
+val withDefault: Option[Int] => Int = _ match {
+case Some(x) => x
+case None => 0
+}
+```
+```scala
+val second: List[Int] => Int = {
+case x :: y :: _ => y
+}
+scala> second(List())
+scala.MatchError: List()
+at $anonfun$1.apply(<console>:17)
+at $anonfun$1.apply(<console>:17)
+
+val second: PartialFunction[List[Int],Int] = {
+case x :: y :: _ => y
+}
+```
 ## 15.8 A larger example  
 ## 15.9 Conclusion  
 extractor는 chapter.26에서 만날 수 있습니다.  
