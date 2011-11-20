@@ -223,7 +223,8 @@ scala> val (number, string) = myTuple
 number: Int = 123
 string: java.lang.String = abc
 ```
-* partial function에 사용: 그냥 `_ match` 를 생략할 수 있다고 이해해도 되는 것인지? 여기서 얘기하는 partial function이 뭔지? 앞에서 언급되었던 partially applied function 을 얘기하는 것은 아닌 듯 한데.
+* partial function에 사용
+   * case를 이용하면 마치 여러 개의 entry point를 가지며, 각 entry point마다 parameter 개수가 다른 function을 사용하는 기분이 듦 (문법적으로는 그냥 `_ match` 가 생략된 형태로 보이는데 맞는지?)
 ```scala
 val withDefault: Option[Int] => Int = {
 case Some(x) => x
@@ -235,6 +236,9 @@ case Some(x) => x
 case None => 0
 }
 ```
+   * `List[Int] => Int` 의 형태는 모든 경우에 해당함. 일부 경우에만 실행되어야 하는 function을 위해선 `PartialFunction` 타입을 이용해야 함.
+     * _isDefinedAt : function의 적용 가능 여부
+     * apply : function 실행
 ```scala
 val second: List[Int] => Int = {
 case x :: y :: _ => y
@@ -247,8 +251,28 @@ at $anonfun$1.apply(<console>:17)
 val second: PartialFunction[List[Int],Int] = {
 case x :: y :: _ => y
 }
+
+new PartialFunction[List[Int], Int] {
+  def apply(xs: List[Int]) = xs match {
+    case x :: y :: _ => y
+  }
+
+  def isDefinedAt(xs: List[Int]) = xs match {
+    case x :: y :: _ => true
+    case _ => false
+  }
+}
 ```
 
-## 15.8 A larger example  
-## 15.9 Conclusion  
+## 15.8 A larger example
+
+###kingori
+
+멋진 예재. skip.
+
+## 15.9 Conclusion
+
+###zeide  
+
 extractor는 chapter.26에서 만날 수 있습니다.  
+
