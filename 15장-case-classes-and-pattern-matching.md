@@ -37,6 +37,9 @@ defined class BinOp
 
 ## 15.2 Kinds of patterns  
 
+### zeide  
+**@nephilim**님이 정리하신 [지난 스터디 패턴매칭 자료](https://bytebucket.org/nephilim/scalastudy/wiki/summary/ch09_pattern_matching.html)  
+(*빛바구니 아이디가 필요합니다.)
 ### kingori ###
 
 * 패턴 유형
