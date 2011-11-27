@@ -20,7 +20,7 @@ defined class BinOp
 
 **_case classes_** modifier가 주는 문법적 편리함  
 
-*    클래스명으로 팩토리메소드 추가할 수 있다.  
+*    클래스명으로 팩토리메소드 추가된다.  
 *    case 클래스의 파라미터 리스트에 있는 인자들은 모두 val  
 *    toString, hashCode, equals 메소드의 "natural"구현 사용할 수 있다.  
 *    copy 메소드를 사용할 수 있다.  
