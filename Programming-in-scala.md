@@ -13,3 +13,5 @@
 * [[13장 Packages and Imports]]
 * [[14장 Assertions and Unit Testing]]
 * [[15장 Case Classes and Pattern Matching]]
+* [[16장 Working with Lists]]
+* [[17장 Collections]]
