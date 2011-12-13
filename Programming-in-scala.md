@@ -15,3 +15,5 @@
 * [[15장 Case Classes and Pattern Matching]]
 * [[16장 Working with Lists]]
 * [[17장 Collections]]
+* [[18장 Stateful Objects]]
+* [[19장 Type Parameterization]]
