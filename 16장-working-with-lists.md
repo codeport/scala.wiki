@@ -1,5 +1,3 @@
-# Chapter 16
-# Working with Lists
 ## 16.1 List literals
 ### daclouds
 
