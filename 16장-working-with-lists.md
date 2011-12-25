@@ -49,7 +49,32 @@ List는 array와 유사하지만 중요한 **두 가지 다른 점**이 있다.
 * List 클래스에 메소드로 정의되어 있다.  
 
 ## 16.5 List patterns  
+###kingori
+* 패턴 매칭에 사용하는 List pattern
+   * `List(a,b,c)` : 정확한 element의 개수를 알고 있을 때
+   * `a :: b :: rest` : element 개수가 2 이상일 때 
+   * 참고. `::` 와 같은 infix method가 pattern에 사용될 경우, `::(op1, op2)` 의 constructor pattern으로 해석함.
+        * `::` 의 경우엔 `scala.::` class가 해당됨
+
 ## 16.6 First-order methods on class List  
+###kingori
+* first-order method: 어떤 function도 인자로 받지 않는 메서드
+* 이번 절에선 몇 가지 유용한 메서드를 설명함~
+    * `:::` : list 끼리 merge. cf) `::` 는 list에 element 추가
+    * `length` : 리스트의 길이. length는 상대적으로 비싼 operation이니 막 쓰지 말 것.
+    * `init`: 마지막 항목만 뺀 리스트, 'last': 마지막 항목. cf) `head`: 처음 항목, `tail`: 처음 항목만 뺀 리스트
+         * empty list에선 exception 발생
+         * O(n) operation. 따라서 가급적 head / tail 구조를 지향할 것.
+    * `reverse`: 순서 뒤집기. 
+    * `drop` : 앞 항목들 버리기, `take` : 앞 항목들 취하기, `splitAt` : 특정 위치에서 분리하기
+         `xs spliatAt n` 의 결과는 `(xs take n, xs drop n)`과 같음
+    * `apply` : 특정 위치의 항목 취하기. `xs apply 2 == xs(2)`
+    * `indices` : 유효한 index의 range 를 반환
+    * `flatten` : list of list 를 list로.
+    * `zip` : 두 list를 tuple로 묵은 list로 반홤. 매칭되지 못한 element 는 버림. `zipWithIndex` : index와 함께 `zip`함. `xs.indeces zip xs` 와 동일.
+    * `unzip` : tuple 의 list를 두 개의 list로 반환.
+    * `toString` : list를 string으로 표현. `mkString` : prefix, separator, postfix 를 지정할 수 있음. 결과를 StringBuffer에 집어넣는 `addString`도 있음.
+    * `toArray` : List를 Array로, `copyToArray` : List의 내용을 Array의 특정 위치 이후에 집어넣기, `iterator` : iterator 얻기.
 ## 16.7 Higher-order methods on class List  
 ## 16.8 Methods of the List object  
 ## 16.9 Processing multiple lists together  
