@@ -75,6 +75,7 @@ List는 array와 유사하지만 중요한 **두 가지 다른 점**이 있다.
     * `unzip` : tuple 의 list를 두 개의 list로 반환.
     * `toString` : list를 string으로 표현. `mkString` : prefix, separator, postfix 를 지정할 수 있음. 결과를 StringBuffer에 집어넣는 `addString`도 있음.
     * `toArray` : List를 Array로, `copyToArray` : List의 내용을 Array의 특정 위치 이후에 집어넣기, `iterator` : iterator 얻기.
+
 ## 16.7 Higher-order methods on class List  
 ## 16.8 Methods of the List object  
 ## 16.9 Processing multiple lists together  
