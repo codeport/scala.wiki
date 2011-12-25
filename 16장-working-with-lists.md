@@ -77,6 +77,40 @@ List는 array와 유사하지만 중요한 **두 가지 다른 점**이 있다.
     * `toArray` : List를 Array로, `copyToArray` : List의 내용을 Array의 특정 위치 이후에 집어넣기, `iterator` : iterator 얻기.
 
 ## 16.7 Higher-order methods on class List  
+###kingori
+* higher order function : 다른 function을 인자로 취하는 function
+* map 틱한 메서드
+   * `map` : List의 각 element에 op를 실행한 List를 반환
+   * `flatMap` : `map` 한 결과로 만들어진 List of List를 List로 flatten 함
+   * `foreach` : procedure를 받고, 결과도 Unit. 
+* filtering
+   * `filter` : T => Boolean function 을 받아 결과가 true인 항목만을 포함한 list를 반환
+       * `partition`: T => Boolean function 을 받아 결과가 true인 항목의 list와 false인 항목의 list의 tuple을 반환함.
+   * `find` : 조건을 만족하는 첫 번째 element를 반환. 반환 타입은 `Option`.
+   * `takeWhile` ,  `dropWhile` : 조건을 만족하는 동안 취함, 조건을 만족하는 동안 버림
+       * `span` : `takeWhile` 과 `dropWhile` 의 tuple을 반환
+   * `forall` : 모든 항목이 조건을 만족하는지, `exists` : 조건을 만족하는 항목이 있는지 반환 (Boolean)
+* folding
+   * `/:` : fold left. List의 왼쪽 항목부터 차례로 진행. (z /: xs ) (op) 의 형태를 취함.
+       * z: 초기값, xs: List, op: binary operation
+```scala
+(z /: List(a,b,c))(op) == op(op(op(z,a),b),c)
+```
+   * `:\` : fold right. List의 오른쪽 항목부터 차례로 진행. (xs :\ z) (op) 의 형태를 취함.
+   * 동일한 작업이라면 fold right가 효율적이다.
+* `sortWith` : 소팅. 정렬을 위한 function 을 인자로 받음.
+
 ## 16.8 Methods of the List object  
+###kingori
+
+굳이 정리할 필요가? 그냥 scaladoc을 봐도 될 듯.
+
 ## 16.9 Processing multiple lists together  
-## 16.10 Understanding Scala’s type inference algorithm  
+###kingori
+
+zip, map 등을 사용하면 여러 복잡한 일을 처리할 수 있다~
+
+## 16.10 Understanding Scala’s type inference algorithm
+###kingori
+
+내용은 길지만 우리가 알아야 할 것: non-functional 인자와 function 인자를 함께 받는 다형성 메서드를 설계할 경우, 가급적 function 인자를 뒤에 둘 것. 그래야 non-functional 인자로 부터 타입 추론을 미리 수행하여 function 인자를 축약된 형태로 사용할 수 있다.
