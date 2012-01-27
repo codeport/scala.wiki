@@ -2,7 +2,7 @@
 시퀀스 타입은 정렬된 데이터를 보여준다.  
 
 + Lists  
-    - 리스트의 head에서 아이템을 추가/삭제하는 것은 빠르다. -> pattern matching works well [Chapter 15]
+    - 리스트의 head에서 아이템을 추가/삭제하는 것은 빠르다. -> pattern matching works well [[Chapter 15](https://github.com/codeport/scala/wiki/15%EC%9E%A5-case-classes-and-pattern-matching)]
     - 불변성 -> 정확하고, 효율적인 알고리즘을 개발할 때 (리스트의 복사본을 만들 필요가 없기 때문에)
     - 임의의 인덱스에 있는 아이템에 접근은 빠르지 않다. (인덱스에 접근하기 위해 리스트를 연속적으로 반복해야 하기 때문에)
 * [Arrays](http://www.scala-lang.org/docu/files/collections-api/collections_38.html)  
