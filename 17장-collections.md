@@ -118,3 +118,10 @@ collection(1)으로 collection(2)을 초기화하고 싶을 때: collection(1)�
     f: (java.lang.String, Int, List[Int]) = (String,123,List(1, 2, 3))
 ```
 * 쓰기 쉽다.  
+
+### nephilim
+#### 참고자료
+* Scala Collection 기초 
+  - [Scala Collection 맛보기](http://www.scala-lang.org/api/current/scala/collection/package.html)
+* Scala Collection 정리 문서 
+  - [The Scala 2.8 Collections API](http://www.scala-lang.org/docu/files/collections-api/collections.html) by Martin Ordersky, Lex Spoon
