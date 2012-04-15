@@ -5,7 +5,7 @@
 
 - parameterless method & val
 	- def, val의 override 관계 정리
-	- parameterless method는 side effect가 없다고 가정한다.
+	- 대게 parameterless method는 side effect가 없다고 기대한다.
     - 참고: Intellij Scala Plugin 업데이트 내용 中
 
         > String.length, String.hashCode, String.trim has no side effects, 
