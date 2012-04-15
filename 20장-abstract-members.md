@@ -7,8 +7,9 @@
 	- def, val의 override 관계 정리
 	- parameterless method는 side effect가 없다고 가정한다.
     - 참고: Intellij Scala Plugin 업데이트 내용 中
-	> String.length, String.hashCode, String.trim has no side effects, 
-	> so it’s always completing without unnecessary, annoying parentheses.
+
+        > String.length, String.hashCode, String.trim has no side effects, 
+        > so it’s always completing without unnecessary, annoying parentheses.
 
 - trait의 초기화
 	- class A extends aTrait 
