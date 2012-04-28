@@ -57,3 +57,21 @@ and to add additional higher-order functions to Array values.
 + 두가지 유형이 있다.
     - 새 클래스를 기존 클래스 계층에 사르르...
     - DSLs 사용을 제공
+
+## 21.5 Implicit parameters
+
++ argument리스트에 위치
+* 파라미터 각각에 적용되는게 아니라 리스트 전체에 적용
+* 흔한 타입말고 레어한 타입을 implicit로 설정
+
+## 21.6 View bounds
+
++ 파라미터의 이름문제로부터 해방, 메소드 헤더를 짧게 만들어준다.
+* view bound(<%) 를 사용하면 upper bound(<:) 더 많은 타입을 사용할 수 있다.
+
+## 21.7 When multiple conversions apply
+
+
+## 21.8 Debugging implicits
+
++ scalac -Xprint:typer 사용하여 타입을 체크할 수 있다.
