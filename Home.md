@@ -34,3 +34,8 @@ Season 4
     - 2012/01/14: 16장 진행 [커피쉬](http://me2.do/xRuYad)
     - 2012/01/28: 17장 진행 [LG CNS](http://me2.do/5D0wAf)
     - 2012/02/11: Quiz [#1 #2](https://groups.google.com/forum/?fromgroups#!topic/scala-korea/nKNIomn4O4k), scala-korea 홈페이지 개발에 대한 토론
+    - 2012/03/10: 18장 진행 
+    - 2012/04/01: 19장 진행 
+    - 2012/04/14: 20장 진행 
+    - 2012/04/28: 21장 진행 
+    - 2012/05/13: 22장 진행 (예정)
