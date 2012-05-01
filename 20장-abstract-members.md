@@ -5,11 +5,11 @@
 
 - parameterless method & val
 	- def, val의 override 관계 정리
-	- 대게 parameterless method는 side effect가 없다고 기대한다.
+	- parameterless method는 side effect가 없다고 가정한다.
     - 참고: Intellij Scala Plugin 업데이트 내용 中
-
-        > String.length, String.hashCode, String.trim has no side effects, 
-        > so it’s always completing without unnecessary, annoying parentheses.
+    
+		> String.length, String.hashCode, String.trim has no side effects, 
+		> so it’s always completing without unnecessary, annoying parentheses.
 
 - trait의 초기화
 	- class A extends aTrait 
@@ -49,7 +49,20 @@
 ## Enumerations
 
 - 다른 언어와는 달리 Scala 에서는 라이브러리로 제공됨
-- Path-dependent Type을 응용함 
+
+		object MyEnum extends Enumeration {
+		  val One = Value
+		  val Two = Value
+		}
+
+	- Value는 inner class의 instance를 반환
+	- `MyEnum.One.id == 0`
+- 인자로 전달할 경우 
+
+		class LevelInfo ( val enumArg:MyEnum.Value) {
+	    	//...
+	    }
+
+- Value는 Path-dependent Type임
 - 실습 제안 
-     - 동서남북에 기타 내용(각도)을 같이 포함하는 enumeration을 만들어 보자
-	
+     - **동서남북에 기타 내용(각도)을 같이 포함하는 enumeration을 만들어 보자**: 이건 누가 할까?
