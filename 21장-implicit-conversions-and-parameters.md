@@ -71,6 +71,7 @@ implicit def는 다음과 같은 규칙을 갖는다
 - 부가적인 인자를 parameter list에 모아 논 curry함수를 생각해 보자.
 	- 예: someMethod(require1,require2)(optional1,optional2)
 	- 맨 뒤 파라미터 리스트만 가능한가? (아마도 **누군가가 정리해 주겠지**)
+        - (complier가 implicit을 사용하면 마지막 파라미터로 인식하는 것 같습니다.)
 
 - 책 내용 요약 
  	- argument리스트에 위치
