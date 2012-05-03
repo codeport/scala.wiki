@@ -96,6 +96,7 @@ implicit def는 다음과 같은 규칙을 갖는다
 	  }
 
 - 나머지는 **누군가가 정리해 주겠지**
+- [implicit에 관해 stackoverflow에 올라온 질문](http://stackoverflow.com/questions/4465948/what-are-scala-context-and-view-bounds?answertab=votes#tab-top)
 
 ## 여러 개의 변환이 적용될 때
 
