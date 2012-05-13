@@ -22,3 +22,4 @@
 * [[22장 Implementing List]]
     - [MultiMap Spec](https://gist.github.com/2683856)
     - [Team B](https://gist.github.com/2686541)
+    - [Team B-2](https://gist.github.com/2686529)
