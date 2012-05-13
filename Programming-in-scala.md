@@ -21,5 +21,6 @@
 * [[21장 Implicit Conversions and Parameters]]
 * [[22장 Implementing List]]
     - [MultiMap Spec](https://gist.github.com/2683856)
+    - [Team A](https://gist.github.com/2686592)
     - [Team B](https://gist.github.com/2686541)
     - [Team B-2](https://gist.github.com/2686529)
