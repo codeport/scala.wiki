@@ -49,3 +49,15 @@ List생성자
 
 ### 22.3 The List class in practice
 
+- 22.2 식의 재귀를 사용하면 스택오버플로우 문제가 있다. > List 클래스 구현에서는 재귀를 피하고 루프에서 ListBuffer를 사용한다.
+- 여기서 구현한 함수(Listing 22.6)는 var로 파라미터를 받는다. > modify, 접근제한자가 private 이라 package접근만 허용
+- [ListBuffer](https://github.com/scala/scala/blob/v2.9.2/src/library/scala/collection/mutable/ListBuffer.scala#L1) 의 private field    
+    - private var start: List[A] = Nil 버퍼에 저장된 리스트의 모든 엘리먼트를 포인트
+    - private var last0: ::[A] = _ 리스트의 마지막 :: 셀을 포인트
+    - private var exported: Boolean = false toList를 사용하여 리스트로 바뀐 버퍼
+- 리스트버퍼 구현에서 복사는, 리스트버퍼를 리스트로 변환해서 확장할 때만 필요
+- 리스트버퍼를 사용하는 대부분의 경우는 요소를 증가시킨 후에 toList를 마지막으로 작업, 복사가 필요없다.
+
+### 22.4 Functional on the outside
+
+- 외부에서는 순수 함수형이나 내부적으로는 imperative 구현
