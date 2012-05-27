@@ -1,4 +1,3 @@
-
 # EXIF(Exchangeable image file format) 추출하기
 
 > Scala를 이용해 다수의 이미지 파일에서 메타데이터를 추출해 보자. 
@@ -73,6 +72,14 @@
     - [Sample Site][exif-sample] 를 참고해서 결정하면 된다.
 
 4. 원하는 정보 추출 부분을 generator로 refactoring
+    - extract metadata를 이용한 정보 추출의 예시(GPS)
+                
+            def extractGpsPos(metadata:Metadata):(String,String) = {
+                import scala.collection.JavaConversions._
+                val directory = metadata.getDirectory(classOf[GpsDirectory])
+                val descriptor = new GpsDescriptor(directory)
+                (descriptor.getGpsLatitudeDescription, descriptor.getGpsLongitudeDescription)
+            }
     - map 만들기 
         1. 직접 작성하기 혹은
         2. 만만한 collection을 상속
