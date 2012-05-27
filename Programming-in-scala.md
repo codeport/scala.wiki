@@ -25,3 +25,4 @@
         - [Team B](https://gist.github.com/2686541)
         - [Team B-2](https://gist.github.com/2686529)
 * [[23장 For Expressions Revisited]]
+    - 코딩 배틀: [[Exif-Extractor]]
