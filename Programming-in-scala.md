@@ -27,6 +27,7 @@
         - [Team B-2](https://gist.github.com/2686529)
 * [[23장 For Expressions Revisited]] (2012-05-27)
     - 코딩 배틀: [[Exif-Extractor]]
+        - [daori](https://github.com/codeport/scala/tree/master/s4/Exif-Extractor)
         - ** 결과 올려 주세용 **
 * [[24장 The Scala Collections API]]
 * 25장 The Architecture of Scala Collections
