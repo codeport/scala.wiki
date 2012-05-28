@@ -21,10 +21,11 @@
 * [[21장 Implicit Conversions and Parameters]]
 * [[22장 Implementing List]]
     - 코딩 배틀 Spec: [LasMultiMap](https://gist.github.com/2683856)
+        - 2012-05-13 
         - [Team A](https://gist.github.com/2686592)
         - [Team B](https://gist.github.com/2686541)
         - [Team B-2](https://gist.github.com/2686529)
-* [[23장 For Expressions Revisited]]
+* [[23장 For Expressions Revisited]] (2012-05-27)
     - 코딩 배틀: [[Exif-Extractor]]
+        - ** 결과 올려 주세용 **
 * [[24장 The Scala Collections API]]
-    - 코딩 배틀: 
