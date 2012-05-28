@@ -13,7 +13,7 @@
 * [[13장 Packages and Imports]]
 * [[14장 Assertions and Unit Testing]]
 * [[15장 Case Classes and Pattern Matching]]
-* [[16장 Working with Lists]]
+* [[16장 Working with Lists]] (2012-01-16)
 * [[17장 Collections]]
 * [[18장 Stateful Objects]]
 * [[19장 Type Parameterization]]
@@ -29,3 +29,14 @@
     - 코딩 배틀: [[Exif-Extractor]]
         - ** 결과 올려 주세용 **
 * [[24장 The Scala Collections API]]
+* 25장 The Architecture of Scala Collections
+* 26장 Extractors 
+* 27장 Annotations 
+* 28장 Working with XML 
+* 29장 Modular Programming Using Objects 
+* 30장 Object Equality 
+* 31장 Combining Scala and Java 
+* 32장 Actors and Concurrency 
+* 33장 Combinator Parsing 
+* 34장 GUI Programming 
+* 35장 The SCells Spreadsheet 
