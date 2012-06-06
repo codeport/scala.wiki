@@ -1,4 +1,3 @@
-
 # 사용자 tag 분석
 
 >  제공된 사용자의 북마크 정보 중 tag를 분석하여 유의미한 정보를 
@@ -44,7 +43,7 @@
 
 * pis 24장의 다음 자료구조를 미리 실습해오면 더할 나위 없이 좋다
     1. Hash Trie
-    2. Red-Black Trees
+    2. [Red-Black Trees](http://ko.wikipedia.org/wiki/%EB%A0%88%EB%93%9C-%EB%B8%94%EB%9E%99_%ED%8A%B8%EB%A6%AC)
     3. Bit Set
     4. Array Sequence
     5. Array Stack
