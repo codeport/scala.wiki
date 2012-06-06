@@ -44,7 +44,7 @@
 * pis 24장의 다음 자료구조를 미리 실습해오면 더할 나위 없이 좋다
     1. Hash Trie
     2. [Red-Black Trees](http://ko.wikipedia.org/wiki/%EB%A0%88%EB%93%9C-%EB%B8%94%EB%9E%99_%ED%8A%B8%EB%A6%AC)
-    3. Bit Set
+    3. [Bit Set](http://stackoverflow.com/questions/3140806/bitset-memory-usage-in-scala)
     4. Array Sequence
     5. Array Stack
 
