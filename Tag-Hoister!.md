@@ -39,15 +39,31 @@
                 }
             }
 
+## 분석 목표
+
+> **내용이 유사한** 서로 다른 URL을 추출한다.
+ 
+* 유사도는 가칭 `not the same but similar(이하, NSBS)`라는 알고리즘을 사용한다.
+    - `NBNS`는 다음과 같은 방법으로 구할 수 있다.
+        1. **공통 태그가 2개 이상인 사이트의 URL들은 서로 유사**하다고 가정한다.
+        2. 단, URL이 완전히 동일한 경우는 not the same 조건에 의해 제외한다.
+            - 문제를 간단히 하기 위해 URL 문자열이 완전히 일치하면 동일 사이트로 간주
+
+* 전체 북마크를 분석한 결과 태그의 종류는 URL 개수에 비해 현저히 낮은 비율을 갖는 것으로 확인됐다.
+
 ## 자료구조
 
 * pis 24장의 다음 자료구조를 미리 실습해오면 더할 나위 없이 좋다
     1. Hash Trie
-    2. [Red-Black Trees](http://ko.wikipedia.org/wiki/%EB%A0%88%EB%93%9C-%EB%B8%94%EB%9E%99_%ED%8A%B8%EB%A6%AC)
-    3. [Bit Set](http://stackoverflow.com/questions/3140806/bitset-memory-usage-in-scala)
+    2. Red-Black Trees
+    3. Bit Set
     4. Array Sequence
     5. Array Stack
 
+## 사이트에서 Tag 수집 
+
+* [stackapps]
 
 [scala-project-template]: https://github.com/nephilim/Scala-Project-Template
 [spt-usage]:https://github.com/nephilim/Scala-Project-Template#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0
+[stackapps]:http://stackapps.com/apps/oauth/register
