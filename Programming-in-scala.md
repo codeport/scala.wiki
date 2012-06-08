@@ -30,7 +30,7 @@
         - [daori](https://github.com/codeport/scala/tree/master/s4/Exif-Extractor)
         - ** 결과 올려 주세용 **
 * [[24장 The Scala Collections API]]
-    - 코딩 배틀: [[Tag-Analysis]] (준비 안내)
+    - 코딩 배틀: [[Tag-Hoister!]] (준비 안내)
         
 * 25장 The Architecture of Scala Collections
 * 26장 Extractors 
