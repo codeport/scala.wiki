@@ -60,6 +60,16 @@
     4. Array Sequence
     5. Array Stack
 
+## JSON 자료 
+
+* 다음 JSON중 하나를 골라서 다운로드한다.
+    - [type1](https://github.com/downloads/codeport/scala/diigo-bookmark.1000.type1.json)
+    - [type2](https://github.com/downloads/codeport/scala/diigo-bookmark.1000.type2.json)
+* 참고
+    - bookmark의 사용자는 nephilim, kingori 두 명이다.
+    - JSON 자료의 형식을 바꿔도 된다. 앞뒤에 [,]를 추가한다던가. json객체 사이의 ,를 없애는 등의 변경이 가능하다.
+    - 실제 bookmark 정보를 사용했으므로 reality가 더해진 만큼 추출 결과는 그리 훌륭하지 못할 수도 있다
+
 ## 사이트에서 Tag 수집 
 
 * [stackapps]
