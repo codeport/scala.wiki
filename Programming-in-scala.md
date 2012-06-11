@@ -19,9 +19,8 @@
 * [[19장 Type Parameterization]]
 * [[20장 Abstract Members]]
 * [[21장 Implicit Conversions and Parameters]]
-* [[22장 Implementing List]]
+* [[22장 Implementing List]] (2012-05-13)
     - 코딩 배틀 Spec: [LasMultiMap](https://gist.github.com/2683856)
-        - 2012-05-13 
         - [Team A](https://gist.github.com/2686592)
         - [Team B](https://gist.github.com/2686541)
         - [Team B-2](https://gist.github.com/2686529)
