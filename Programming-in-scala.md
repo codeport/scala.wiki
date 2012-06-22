@@ -33,6 +33,7 @@
          - [zeider](https://github.com/codeport/scala/commit/ff5b1cbfd3212c821792573477ecbeb0ca9fd566) 
         
 * [[25장 The Architecture of Scala Collections]]
+    - 코딩 배틀: [[autometeus]] (준비 안내)
 * [[26장 Extractors]]
 * 27장 Annotations 
 * 28장 Working with XML 
