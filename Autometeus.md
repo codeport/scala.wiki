@@ -51,3 +51,7 @@ future of the human race.',
 * [peter-norvigs-spelling-corrector-in-scala](http://theyougen.blogspot.kr/2009/12/peter-norvigs-spelling-corrector-in.html)
 * [detecting misspelled words](http://stackoverflow.com/questions/698196/detecting-misspelled-words)
 * [Levenshtein distance](http://en.wikipedia.org/wiki/Levenshtein_distance)
+
+### Gits
+
+* anarcher: https://github.com/anarcher/AttackOnTitan
