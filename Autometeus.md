@@ -47,4 +47,5 @@ future of the human race.',
  'imdbVotes': 'N/A'}]
 </pre>
 
-[peter-norvigs-spelling-corrector-in-scala](http://theyougen.blogspot.kr/2009/12/peter-norvigs-spelling-corrector-in.html)
+### 참고
+* [peter-norvigs-spelling-corrector-in-scala](http://theyougen.blogspot.kr/2009/12/peter-norvigs-spelling-corrector-in.html)
