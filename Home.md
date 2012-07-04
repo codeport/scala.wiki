@@ -7,27 +7,6 @@
 스터디 일정 
 ----------
 
-- S02 - [[스칼라 입문 스터디 (SBE Study)]] (종료됨)
-- <strike>[[Lift 스터디]] (2011/03~ 예정)</strike>
-- <strike>[[Season03 Exploring Scala Libs]]</strike>
-- Season 03
-    - [S03E00-킥오프 회의](https://github.com/codeport/scala/wiki/s03e00-kickoff)
-
-참고 자료
---------
-- [이전 스터디 정리 자료@BitBucket](https://bitbucket.org/nephilim/scalastudy/wiki/Home)
-    - Bitbucket ID가 필요합니다.
-- [[SBT시작하기]]
-    - 조금 더 정리할 필요가 있어 보입니다. (당장은 아니구) 틈틈히 정리해볼께요
-
-Season 3
-----------------
-- [[Programming in Scala]] 정리 링크 (2nd Edition)
-    - 2011/10/15: 10장까지 진행
-    - 2011/10/29: 11,12장 진행  
-    - 2011/11/12: 13,14장 진행
-    - 2011/11/27: 15장 진행 
-
 Season 4
 ----------------
 - [[Programming in Scala]] 정리 링크 (2nd Edition)
@@ -41,4 +20,32 @@ Season 4
     - 2012/05/13: 22장 진행
         - Implementing List를 미리 익히고, Guava의 [Multimap](http://goo.gl/A5pO9)구현 대결(?)
     - 2012/05/27: 23장 진행
+        - 코딩 배틀: [[Exif-Extractor]]
     - 2012/06/10: 24장 진행
+        - 코딩 배틀: [[Tag-Hoister!]]
+    - 2012/06/24: 25장 진행
+        - 코딩 배틀: [[autometeus]]
+    - 2012/07/08: 25장 계속
+        - 코딩 배틀: [[autometeus]]
+
+Season 3
+----------------
+- [[Programming in Scala]] 정리 링크 (2nd Edition)
+    - 2011/10/15: 10장까지 진행
+    - 2011/10/29: 11,12장 진행  
+    - 2011/11/12: 13,14장 진행
+    - 2011/11/27: 15장 진행 
+
+Season 2 - [[스칼라 입문 스터디 (SBE Study)]] (종료됨)
+----------------
+- <strike>[[Lift 스터디]] (2011/03~ 예정)</strike>
+- <strike>[[Season03 Exploring Scala Libs]]</strike>
+- Season 03
+    - [S03E00-킥오프 회의](https://github.com/codeport/scala/wiki/s03e00-kickoff)
+
+참고 자료
+--------
+- [이전 스터디 정리 자료@BitBucket](https://bitbucket.org/nephilim/scalastudy/wiki/Home)
+    - Bitbucket ID가 필요합니다.
+- [[SBT시작하기]]
+    - 조금 더 정리할 필요가 있어 보입니다. (당장은 아니구) 틈틈히 정리해볼께요
