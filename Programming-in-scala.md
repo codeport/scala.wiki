@@ -30,10 +30,12 @@
         - [zeider](https://github.com/codeport/scala/tree/master/s4/Exif-Extractor/zeider)
 * [[24장 The Scala Collections API]]
     - 코딩 배틀: [[Tag-Hoister!]] (준비 안내)
-         - [zeider](https://github.com/codeport/scala/commit/ff5b1cbfd3212c821792573477ecbeb0ca9fd566) 
+        - [zeider](https://github.com/codeport/scala/commit/ff5b1cbfd3212c821792573477ecbeb0ca9fd566)
+        - [daori](https://github.com/codeport/scala/tree/master/s4/TagHoister)
         
 * [[25장 The Architecture of Scala Collections]]
     - 코딩 배틀: [[autometeus]] (준비 안내)
+        - [daclouds](https://github.com/daclouds/Autometeus)
 * [[26장 Extractors]]
 * 27장 Annotations 
 * 28장 Working with XML 
