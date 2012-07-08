@@ -27,7 +27,7 @@ Season 4
         - 코딩 배틀: [[autometeus]]
     - 2012/07/08: 25장 계속
         - 코딩 배틀: [[autometeus]]
-
+        - [Udacity 알고리즘 강의(Social Network를 테마로 진행)](http://www.udacity.com/view#Course/cs215/CourseRev/1)
 Season 3
 ----------------
 - [[Programming in Scala]] 정리 링크 (2nd Edition)
