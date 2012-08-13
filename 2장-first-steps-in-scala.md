@@ -36,7 +36,7 @@
 #### Step 5. Loop with while; decide with if
 
 * Scala에서 들여쓰기는 스페이스 2칸이 권장된다
-* Java의 `++i`나 `i++`는 스클라에선 동작하지 않는다
+* Java의 `++i`나 `i++`는 스칼라에선 동작하지 않는다
 * 세미콜론은 옵션이다
 
 #### Step 6. Iterate with foreach and for
