@@ -37,7 +37,7 @@
     - 코딩 배틀: [[autometeus]] (준비 안내)
         - [daclouds](https://github.com/daclouds/Autometeus)
 * [[26장 Extractors]]
-* 27장 Annotations 
+* [[27장 Annotations]]
 * 28장 Working with XML 
 * 29장 Modular Programming Using Objects 
 * 30장 Object Equality 
