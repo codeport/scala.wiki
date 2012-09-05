@@ -38,7 +38,7 @@
         - [daclouds](https://github.com/daclouds/Autometeus)
 * [[26장 Extractors]]
 * [[27장 Annotations]]
-* 28장 Working with XML 
+* [[28장 Working with XML]]
 * 29장 Modular Programming Using Objects 
 * 30장 Object Equality 
 * 31장 Combining Scala and Java 
