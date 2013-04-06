@@ -11,6 +11,8 @@ Season 5
 ----------------
 
 - [[2013 03 PiS 스터디 진행 논의]]
+- [스터디 진행관련 페이지](https://sites.google.com/site/pisstudy2013/)
+- [[스터디 개요]]
 
 Season 4
 ----------------
