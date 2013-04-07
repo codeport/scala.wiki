@@ -18,7 +18,7 @@
 * 스칼라는 객체지향 언어이다
     - 모든 값은 객체고 모든 오퍼레이션은 메서드 호출이다.
 * 스칼라는 함수형 언어이다
-    - 함수는 first-class 값이다 : pass할수 있고 return할 수 있고 store할 수 있다.
+    - 함수는 [first-class](http://en.wikipedia.org/wiki/First-class_citizen) 값이다 : pass할수 있고 return할 수 있고 store할 수 있다.
     - 값을 변경하기 보다는 인풋값을 받아서 아웃풋값을 돌려주는 프로그램의 오퍼레이션이다.
     - 그래서 side effect가 없다.
 * 투명참조(referentially transparent) : 프로그램의 의미에 영향없이 어떤 인풋값에 대한 메서드 호출은 그 결과로 교체될 수 있다.
