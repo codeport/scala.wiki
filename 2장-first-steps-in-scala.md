@@ -60,8 +60,42 @@
 
 #### Step 4. Write some Scala scripts
 
-* spets 배열의 첫 값은 steps(0)임(steps[0]이 아님)
-* 주석은 // 나 /* */임
+스칼라는 일련의 문장(statements)을 나열하여 스크립트 파일형태로 구성할 수 있고 이를 순차적으로 실행할 수 있다. `scala filename.scala`와 같은 형태로 실행할 수 있으며 커맨드라인 인자를 받을 수 있다.
+
+```scala
+println("Hello World")
+```
+
+형태로 작성할 수 있고, arguments를 활용하고 싶을 때
+
+```scala
+println("Hello, " + args(0))
+```
+와 같이 작성할 수 있다. 자바와 조금 다른 점은 배열을 접근할 때 대괄호(square brackets)를 사용하지 않는다는 점이다.
+
+스크립트 또한 스칼라에서 제공하는 주석을 포함할 수 있고, `//`와 `/* */`를 사용할 수 있다.
+
+**Linux/Unix 셀 스크립트처럼 사용하는 방법**
+
+```scala
+#!/bin/sh
+exec scala "$0" "$@"
+!#
+println("Hello, " + args(0))
+```
+와 같이 사용할 수 있다. 여기서 `$0`은 파일명을 의미하고, `$@` 커맨드라인 인자 전체를 의미한다. 잊지말고 실행권한을 주도록한다.
+
+**윈도우**
+
+```scala
+::#!
+@echo off
+call scala %0 %*
+goto :eof
+::!#
+println("Hello, " + args(0))
+```
+와 같이 사용하면 된다.
 
 #### Step 5. Loop with while; decide with if
 
