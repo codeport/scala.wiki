@@ -1,12 +1,3 @@
-### drypot님의 한글 번역
-
-* [Scala Interpreter](http://drypot.com/post/184)
-* [Variables](http://drypot.com/post/185)
-* [Function](http://drypot.com/post/186)
-* [Script](http://drypot.com/post/187)
-* [while, if](http://drypot.com/post/188)
-* [foreach, for](http://drypot.com/post/189)
-
 #### Step 1. Learn to use the Scala interpreter
 
 스칼라에서 제공하는 인터프리터를 이용해 표현식을 써서 evaluate 할 수 있고 결과를 바로 확인할 수 있는 인터렉티브 쉘(shell)을 제공한다. 프롬프트에 scala 명령을 통해 바로 사용할 수 있다. 첫 스텝에서는 단순한 `1 + 2`와 같은 수식을 통해 인터프리터의 특징을 보자.
@@ -74,3 +65,19 @@
     > In the interpreter, however, you can define a new val with a name that was already used before. - p71
 
 * Lion업데이트 뒤인지 2.9부터인지 REPL이 겁나 느린 느낌인데 저만 그런가요?(오랜만에 해서 그런가.. ㅡㅡ;;)
+
+
+
+
+
+
+
+
+### drypot님의 한글 번역
+
+* [Scala Interpreter](http://drypot.com/post/184)
+* [Variables](http://drypot.com/post/185)
+* [Function](http://drypot.com/post/186)
+* [Script](http://drypot.com/post/187)
+* [while, if](http://drypot.com/post/188)
+* [foreach, for](http://drypot.com/post/189)
