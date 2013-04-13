@@ -114,7 +114,7 @@ while (i < 10) {
 * `i++` 또는 `++i` 형태는 사용할 수 없다. `i+=1` 또는 `i=i+1` 등으로 대체해서 사용해야한다.
 * 세미콜론은 옵션이다.
 
-```
+```scala
 var i = 0
 while (i < 10) {
   if (i % 2 == 1)
@@ -140,8 +140,13 @@ args.foreach(arg => println(arg))
 ```
 와 같이 타입 추론이 가능한 경우에는 타입을 생략할 수 있다. 하나의 파라메터를 가지는 경우엔 괄호를 생략할 수 있지만 두개 이상의 파라메터를 가진 function literal을 원하는 경우에는 괄호를 생략할 수 없다. 예를들어 `(x, y) => println(x, y)` 와 같이 괄호를 사용해야한다. `args.foreach`의 경우에 function literal이 한개의 인자를 가진 하나의 문(statement)일 때는 이름과 인자 등을 `args.foreach(println)`와 같이 생략할 수 있다.
 
+스칼라에서 `for`를 제공하고, `for` `(`arg `<-` args`)` `{ `body` }` 처럼 사용할 수 있다. 이번장에서 설명하는 `for`는 굉장히 단순한 구조이다. 이 구문을 분석하면,
 
+* `for`로 시작하며, 괄호로 둘러쌓인 `left` `<-` `right` 형태로 구성된다.
+* `right`는 예제에서 설명하는 args 배열과 유사한 것이 들어간다.
+* `left`는 `val` 변수 이름이 들어간다. (`val` 변수라고 하기엔 좀 뭐하지만...)
 
+겉보기에는 각 이터레이션이 돌면서 `left`가 바뀌니 `var`로 판단될 수는 있겠으나 실제로는 그렇지 않다. 당연히 `body`에서 `left`는 `var` 변수가 아니므로 재할당이 불가능하다. `body` scope에서 사용될 수 있는 `val` 변수가 매 이터레이션에서 생성되고 `body`가 실행되는 구조이다.
 
 * Imperative style
     - 한번에 하나의 imperative 커맨드
@@ -149,10 +154,6 @@ args.foreach(arg => println(arg))
     - 다른 함수들 사이에 mutate state를 공유한다
 * Functional style
     - function은 fist-class이다
-* 함수리터럴이 하나의 아규먼트를 가지는 한문장으로 이루어졌을때는 이름과 아규먼트를 생략가능하다
-    - `args.foreach(println)`
-    - 이걸 **partially applied function**라고 부른다
-* `for (arg <- args)`에서 arg는 val이다
 
 ### 질문
 
