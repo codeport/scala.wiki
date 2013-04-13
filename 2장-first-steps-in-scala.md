@@ -131,6 +131,8 @@ while (i < 10) {
 
 #### Step 6. Iterate with foreach and for
 
+`imperative programming`을 설명하기엔 좀 버겁지만, 보통 `자바`, `C++`와 `C`에서 보통 사용하는 스타일이고, `declative/functional programming`과는 대조적인 방법이다. 스칼라 또한 `imperative style`하게 프로그램을 작성할 수 있지만 스칼라를 배우는 목표와는 멀어진다. **imperative programming에대해서는 아는 것도 시간도 부족해서 생략합니다.**
+
 스칼라에서는 매우 간단하게 인자로 high-order function으로 넘길 수 있도록 anonymous function(function literal)을 제공한다. (물론 그 용도만 있는 것은 아니다.) 자바에서는 없는 개념이고 anonymous class는 있다. 8버전 부터 anonymous function(lambda)를 제공한다. (스칼라의 anonymous function은 자바의 anonymous class를 이용한 방법이다.)
 
 function literal는 (`parameter name`: `parameter type`[, `parameter name`: `parameter type`]) `=>` `function body` 으로 선언할 수 있다. 물론 인자가 없는 경우는 `()` `=>` `function body` 으로 선언도 가능하다.
@@ -147,6 +149,9 @@ args.foreach(arg => println(arg))
 * `left`는 `val` 변수 이름이 들어간다. (`val` 변수라고 하기엔 좀 뭐하지만...)
 
 겉보기에는 각 이터레이션이 돌면서 `left`가 바뀌니 `var`로 판단될 수는 있겠으나 실제로는 그렇지 않다. 당연히 `body`에서 `left`는 `var` 변수가 아니므로 재할당이 불가능하다. `body` scope에서 사용될 수 있는 `val` 변수가 매 이터레이션에서 생성되고 `body`가 실행되는 구조이다.
+
+
+
 
 * Imperative style
     - 한번에 하나의 imperative 커맨드
