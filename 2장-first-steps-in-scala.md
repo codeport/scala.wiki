@@ -9,7 +9,7 @@
 
 #### Step 1. Learn to use the Scala interpreter
 
-스칼라에서 제공하는 인터프리터를 이용해 표현식을 써서 evaluate 할 수 있고 결과를 바로 확인할 수 있는 인터렉티브 쉘(shell)을 제공한다. 프롬프트에 scala 명령을 통해 바로 사용할 수 있다.
+스칼라에서 제공하는 인터프리터를 이용해 표현식을 써서 evaluate 할 수 있고 결과를 바로 확인할 수 있는 인터렉티브 쉘(shell)을 제공한다. 프롬프트에 scala 명령을 통해 바로 사용할 수 있다. 첫 스텝에서는 단순한 `1 + 2`와 같은 수식을 통해 인터프리터의 특징을 보자.
 
 * Java의 primitive 타입은 `scala package`의 클래스에 대응된다
 * 스칼라코드를 Java bytecode로 컴파일할 때 primitive type의 성능이점을 얻을 수 있다면 Java의 primitive type를 사용한다
