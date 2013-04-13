@@ -131,6 +131,18 @@ while (i < 10) {
 
 #### Step 6. Iterate with foreach and for
 
+스칼라에서는 매우 간단하게 인자로 high-order function으로 넘길 수 있도록 anonymous function(function literal)을 제공한다. (물론 그 용도만 있는 것은 아니다.) 자바에서는 없는 개념이고 anonymous class는 있다. 8버전 부터 anonymous function(lambda)를 제공한다. (스칼라의 anonymous function은 자바의 anonymous class를 이용한 방법이다.)
+
+function literal는 (`parameter name`: `parameter type`[, `parameter name`: `parameter type`]) `=>` `function body` 으로 선언할 수 있다. 물론 인자가 없는 경우는 `()` `=>` `function body` 으로 선언도 가능하다.
+
+```scala
+args.foreach(arg => println(arg))
+```
+와 같이 타입 추론이 가능한 경우에는 타입을 생략할 수 있다. 하나의 파라메터를 가지는 경우엔 괄호를 생략할 수 있지만 두개 이상의 파라메터를 가진 function literal을 원하는 경우에는 괄호를 생략할 수 없다. 예를들어 `(x, y) => println(x, y)` 와 같이 괄호를 사용해야한다. `args.foreach`의 경우에 function literal이 한개의 인자를 가진 하나의 문(statement)일 때는 이름과 인자 등을 `args.foreach(println)`와 같이 생략할 수 있다.
+
+
+
+
 * Imperative style
     - 한번에 하나의 imperative 커맨드
     - loop로 이터레이트한다
