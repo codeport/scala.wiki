@@ -11,6 +11,13 @@
 
 스칼라에서 제공하는 인터프리터를 이용해 표현식을 써서 evaluate 할 수 있고 결과를 바로 확인할 수 있는 인터렉티브 쉘(shell)을 제공한다. 프롬프트에 scala 명령을 통해 바로 사용할 수 있다. 첫 스텝에서는 단순한 `1 + 2`와 같은 수식을 통해 인터프리터의 특징을 보자.
 
+`scala> 1 + 1` 입력하면 인터프리터는 `res0: Int = 2` 를 출력한다. 인터프리터 출력은 다음 정보를 포함한다.
+
+* 연산된 결과를 가르키는 이름 (여기서 이름은 자동으로 생성되는 resN 이거나 사용자가 직접 작성한 이름이다.) 여기서는 수식만 적었으므로 res0 이라는 이름으로 표현되었다.
+* 콜론과 표현식의 결과 타입이 따라 붙는다. `1 + 1`의 결과의 타입은 Int이다.
+* 등호 (=)
+* 표현식을 통해 evaluate된 결과 (2)
+
 * Java의 primitive 타입은 `scala package`의 클래스에 대응된다
 * 스칼라코드를 Java bytecode로 컴파일할 때 primitive type의 성능이점을 얻을 수 있다면 Java의 primitive type를 사용한다
 
@@ -61,4 +68,3 @@
     > In the interpreter, however, you can define a new val with a name that was already used before. - p71
 
 * Lion업데이트 뒤인지 2.9부터인지 REPL이 겁나 느린 느낌인데 저만 그런가요?(오랜만에 해서 그런가.. ㅡㅡ;;)
-
