@@ -18,10 +18,7 @@
 * **등호 (=)**
 * **표현식을 통해 evaluate된 결과**
 
-* 이 예제에서 Int는 scala.Int
-* Java의 primitive 타입은 `scala package`의 클래스에 대응된다
-* 스칼라코드를 Java bytecode로 컴파일할 때 primitive type의 성능이점을 얻을 수 있다면 Java의 primitive type를 사용한다
-* 스칼라 인터프리터가 자동으로 생성된 resX는 활용이 가능하다. 이전 예제에서 2를 담고 있는 `res0`을 이용해 `res0 + 100`와 같은 표현식을 사용할 수 있다.
+예제에서 Int는 scala.Int를 의미하고, 자바의 primitive 타입은 `scala package`의 클래스에 대응된다. 사용자가 작성한 스칼라 코드가 자바 bytecodes로 컴파일할 때 primitive 타입의 성능이점을 얻을 수 있다면 자바의 primitive type를 사용한다. 또한 스칼라 인터프리터가 자동으로 생성된 resX는 인터프리터에서 활용이 가능하다. 예제에서 2를 담고 있는 `res0`을 이용해 `res0 + 100`와 같은 표현식을 사용할 수 있다.
 
 #### Step 2. Define some variables
 
