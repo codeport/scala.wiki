@@ -161,7 +161,6 @@ args.foreach(arg => println(arg))
 
     > In the interpreter, however, you can define a new val with a name that was already used before. - p71
 
-* Lion업데이트 뒤인지 2.9부터인지 REPL이 겁나 느린 느낌인데 저만 그런가요?(오랜만에 해서 그런가.. ㅡㅡ;;)
 
 
 
