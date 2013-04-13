@@ -21,9 +21,6 @@
 
 `val msg: String = "Hey you!"` 와 같이 타입을 지정할 수 있으며, 변수명에 콜론과 함께 타입을 지정하면 된다. `val` 이므로 재할당은 되지 않고 할당했을 경우 에러가 발생한다. 재할당을 하고 싶은 경우는 `var msg = "hello"`와 같이 `var`를 사용하며, 재할당은 `msg = "World"`와 같이 할 수 있다. 스칼라 인터프리터는 표현식 작성을 통해서도 결과를 알 수 있지만, `println` 메서드를 통해서도 결과를 출력할 수 있다. 자바에서 System.out.println 와 유사하다.
 
-
-
-
 * REPL에서 엔터를 2번입력하면 명령이 종료된다
 
 #### Step 3. Define some functions
