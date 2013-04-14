@@ -1,15 +1,3 @@
-### drypot님의 한글 번역
-
-
-**아래 링크 전부 깨진듯 합니다.** 
-
-* [Parameterize Arrays With Types](http://drypot.com/post/190)
-* [List](http://drypot.com/post/191)
-* [Tuple](http://drypot.com/post/192)
-* [Set, Map](http://drypot.com/post/193)
-* [Functional Style](http://drypot.com/post/194)
-* [File Reading](http://drypot.com/post/195)
-
 ### Step 7. Parameterize arrays with types
 
 * new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다.
@@ -73,3 +61,14 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 
 ----
 
+### drypot님의 한글 번역
+
+
+**아래 링크 전부 깨진듯 합니다.** 
+
+* [Parameterize Arrays With Types](http://drypot.com/post/190)
+* [List](http://drypot.com/post/191)
+* [Tuple](http://drypot.com/post/192)
+* [Set, Map](http://drypot.com/post/193)
+* [Functional Style](http://drypot.com/post/194)
+* [File Reading](http://drypot.com/post/195)
