@@ -10,7 +10,7 @@
 ### Step 7. Parameterize arrays with types
 
 * new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다.
-* `0 to 1`은 `(0).to(2)`이다. 이 문법은 명시적인 리시버가 있을때만 가능하다.
+* `0 to 2`은 `(0).to(2)`이다. 이 문법은 명시적인 리시버가 있을때만 가능하다.
 * 하나 이상의 값을 감싸는 괄호를 변수에 적용했을때 해당 변수의 apply 메서드를 호출한다.  
 ex)greetStrings(i)가 greetStrings.apply(i)가 된다.  
 이와 유사하게 값을 할당할 때, greetStrings(0) = "hello" 는 greetStrings.update(0, "hello") 가 된다.
