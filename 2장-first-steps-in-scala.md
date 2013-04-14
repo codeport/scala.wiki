@@ -21,8 +21,6 @@
 
 `val msg: String = "Hey you!"` 와 같이 타입을 지정할 수 있으며, 변수명에 콜론과 함께 타입을 지정하면 된다. `val` 이므로 재할당은 되지 않고 할당했을 경우 에러가 발생한다. 재할당을 하고 싶은 경우는 `var msg = "hello"`와 같이 `var`를 사용하며, 재할당은 `msg = "World"`와 같이 할 수 있다. 스칼라 인터프리터는 표현식 작성을 통해서도 결과를 알 수 있지만, `println` 메서드를 통해서도 결과를 출력할 수 있다. 자바에서 System.out.println 와 유사하다.
 
-* REPL에서 엔터를 2번입력하면 명령이 종료된다
-
 #### Step 3. Define some functions
 
 기본적으로 함수의 선언은 def로 시작하고, 함수명 그리고 파라메터로 구성된다. 파라메터는 괄호로 둘러쌓이며 각 파라메터는 쉼표로 구분된다. 파라메터의 경우는 타입을 추론할 수 없어서 각 파라메터의 타입을 콜론과 함께 지정해야한다. 함수의 body는 일반적으로 0개 또는 하나 이상의 구문을 포함하고 중괄호로 둘러쌓아서 선언한다. 선언한 함수가 결과 타입을 가지는 경우는 등호(=)를 함수의 body와 엮어줄 필요가 있다. 컴파일러 또는 인터프리터는 함수의 파라메터와는 다르게 함수의 결과 타입은 (일부 경우 제외)추론이 가능하다. 사용자는 직접 결과 타입을 `def functionName(..): Type = function body` 와 같이 파라메터와 함수 body와 엮은 등호(=) 사이에 변수 선언과 같이 타입을 콜론과 함께 지정할 수 있다.
@@ -55,8 +53,6 @@
 * 재귀(recursive) 함수의 경우는 결과 타입을 반드시 명시해야 한다.
 * Unit타입은 자바의 void 타입과 유사하다.
 * 함수가 한문장이면 중괄호가 제거가능하다.
-
-* REPL을 종료할때는 `:quit`나 `:q`를 입력한다
 
 #### Step 4. Write some Scala scripts
 
@@ -151,19 +147,8 @@ args.foreach(arg => println(arg))
 겉보기에는 각 이터레이션이 돌면서 `left`가 바뀌니 `var`로 판단될 수는 있겠으나 실제로는 그렇지 않다. 당연히 `body`에서 `left`는 `var` 변수가 아니므로 재할당이 불가능하다. `body` scope에서 사용될 수 있는 `val` 변수가 매 이터레이션에서 생성되고 `body`가 실행되는 구조이다.
 
 
-
-
-* Imperative style
-    - 한번에 하나의 imperative 커맨드
-    - loop로 이터레이트한다
-    - 다른 함수들 사이에 mutate state를 공유한다
-* Functional style
-    - function은 fist-class이다
-
 ### 질문
-
 * REPL말고 코드에서도 재정의는 가능한거 아닌가요?
-
     > In the interpreter, however, you can define a new val with a name that was already used before. - p71
 
 
@@ -175,6 +160,7 @@ args.foreach(arg => println(arg))
 
 
 ### drypot님의 한글 번역
+현재는 접속되지 않는 링크.
 
 * [Scala Interpreter](http://drypot.com/post/184)
 * [Variables](http://drypot.com/post/185)
