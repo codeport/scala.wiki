@@ -1,7 +1,7 @@
 ### drypot님의 한글 번역
 
 
-## 아래 링크 전부 깨진듯 합니다. 
+**아래 링크 전부 깨진듯 합니다.** 
 
 * [Parameterize Arrays With Types](http://drypot.com/post/190)
 * [List](http://drypot.com/post/191)
@@ -13,8 +13,7 @@
 ### Step 7. Parameterize arrays with types
 
 * new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다.
-* 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다.
-** ex) val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷 
+* 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다. ex) val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷 
 * `0 to 2`은 `(0).to(2)`이다. 이 문법은 명시적인 리시버 가 있을때만 가능하다.
 * 하나 이상의 값을 감싸는 괄호를 변수에 적용했을때 해당 변수의 apply 메서드를 호출한다.  
 ex)greetStrings(i)가 greetStrings.apply(i)가 된다.  
@@ -30,7 +29,7 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 * Scala의 List는 항상 불변(immutable)하다.
 * `:::`는 리스트를 이어붙힌다.(concat)
 * `::`는 cons라고 읽으며 리스트의 앞에 새로운 엘리먼트를 추가한 새로운 리스트를 리턴한다.
-    - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고): Nil에 엘리먼트가 추가되는거 아닌가요?    
+    - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고)-> Nil에 엘리먼트가 추가되는거 아닌가요?    
 * 콜론으로 끝나는 메서드는 right operand(우측 결합)이다.
     - `1::two`는 `two.::(1)`이다.
 
