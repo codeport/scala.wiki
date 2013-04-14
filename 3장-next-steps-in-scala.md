@@ -1,5 +1,8 @@
 ### drypot님의 한글 번역
 
+
+## 아래 링크 전부 깨진듯 합니다. 
+
 * [Parameterize Arrays With Types](http://drypot.com/post/190)
 * [List](http://drypot.com/post/191)
 * [Tuple](http://drypot.com/post/192)
