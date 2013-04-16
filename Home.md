@@ -14,6 +14,8 @@ Season 5
 - <strike>[스터디 진행관련 페이지](https://sites.google.com/site/pisstudy2013/)</strike> (더이상 사용안함)
 - [[스터디 개요]]
 - [출석(예정)부](https://docs.google.com/spreadsheet/ccc?key=0AiQtP-jdEgindDFicERDb3N6WWJRNlZBOW5RaG10c0E&usp=sharing) <- 스터디 출석여부를 표시해 주세요.
+- [[Programming in Scala]] 정리 링크 (2nd Edition)
+- [[Euler 프로젝트 실습]]
 
 Season 4
 ----------------
