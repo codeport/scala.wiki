@@ -11,8 +11,9 @@ Season 5
 ----------------
 
 - [[2013 03 PiS 스터디 진행 논의]]
-- [스터디 진행관련 페이지](https://sites.google.com/site/pisstudy2013/)
+- <strike>[스터디 진행관련 페이지](https://sites.google.com/site/pisstudy2013/)</strike> (더이상 사용안함)
 - [[스터디 개요]]
+- [출석(예정)부](https://docs.google.com/spreadsheet/ccc?key=0AiQtP-jdEgindDFicERDb3N6WWJRNlZBOW5RaG10c0E&usp=sharing) <- 스터디 출석여부를 표시해 주세요.
 
 Season 4
 ----------------
