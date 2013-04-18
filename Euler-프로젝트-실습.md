@@ -10,4 +10,4 @@
 * 윤정부: [1](https://gist.github.com/yunjungbu/5404768) , [2](https://gist.github.com/yunjungbu/5404778)
 * 현대원: [1](https://gist.github.com/dimdim2/5405196) , [2](https://gist.github.com/dimdim2/5405217)
 * 김정우: [1](https://gist.github.com/miracle0k/da7bc27a8034f973561d)
-* 이승우: [1](https://gist.github.com/asbubam/5409442) , 
+* 이승우: [1](https://gist.github.com/asbubam/5409442) , [2](https://gist.github.com/asbubam/5414698)
