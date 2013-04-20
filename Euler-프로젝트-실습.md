@@ -3,7 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 4/21 (문제 1,2)
-* [변정훈]()
+* 변정훈: [1](https://gist.github.com/outsideris/5425670), [2](https://gist.github.com/outsideris/5425790)
 * 안세원: [1](https://gist.github.com/kingori/5397117) , [2](https://gist.github.com/kingori/5397395)
 * 석종일: [1](https://gist.github.com/daclouds/a5678aa4a0bd41aff07d) , [2](https://gist.github.com/daclouds/db0789c2d90dedf3483b)
 * 최병훈: [1](https://gist.github.com/mbc9news/5404272) , [2](https://gist.github.com/mbc9news/5404731)
