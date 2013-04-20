@@ -11,3 +11,4 @@
 * 현대원: [1](https://gist.github.com/dimdim2/5405196) , [2](https://gist.github.com/dimdim2/5405217)
 * 김정우: [1](https://gist.github.com/miracle0k/da7bc27a8034f973561d) , [2](https://gist.github.com/miracle0k/c87fa2f1b7bf2a65a83e)
 * 이승우: [1](https://gist.github.com/asbubam/5409442) , [2](https://gist.github.com/asbubam/5414698)
+* 신명수: [1](https://gist.github.com/anarcher/066fb9cfb7dd19af493b) , [2](https://gist.github.com/anarcher/04168f40ac6ccdfb5d6b)
