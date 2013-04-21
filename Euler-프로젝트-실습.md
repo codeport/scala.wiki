@@ -3,7 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 4/21 (문제 1,2)
-* 변정훈: [1](https://gist.github.com/outsideris/5425670), [2](https://gist.github.com/outsideris/5425790)
+* 변정훈: [1](https://gist.github.com/outsideris/5425670) , [2](https://gist.github.com/outsideris/5425790)
 * 안세원: [1](https://gist.github.com/kingori/5397117) , [2](https://gist.github.com/kingori/5397395)
 * 석종일: [1](https://gist.github.com/daclouds/a5678aa4a0bd41aff07d) , [2](https://gist.github.com/daclouds/db0789c2d90dedf3483b)
 * 최병훈: [1](https://gist.github.com/mbc9news/5404272) , [2](https://gist.github.com/mbc9news/5404731)
@@ -12,4 +12,4 @@
 * 김정우: [1](https://gist.github.com/miracle0k/da7bc27a8034f973561d) , [2](https://gist.github.com/miracle0k/c87fa2f1b7bf2a65a83e)
 * 이승우: [1](https://gist.github.com/asbubam/5409442) , [2](https://gist.github.com/asbubam/5414698)
 * 신명수: [1](https://gist.github.com/anarcher/066fb9cfb7dd19af493b) , [2](https://gist.github.com/anarcher/04168f40ac6ccdfb5d6b)
-* 김대근: [1](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p1), [2](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p2)
+* 김대근: [1](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p1) , [2](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p2)
