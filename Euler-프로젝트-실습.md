@@ -15,4 +15,4 @@
 * 김대근: [github](https://github.com/dgkim84/project-euler) [1](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p1/Main.scala) , [2](https://github.com/dgkim84/project-euler/tree/master/src/main/scala/geekple/euler/p2/Main.scala)
 * 이동욱: [1](https://gist.github.com/nephilim/5428120), [2](https://gist.github.com/nephilim/5428154)
 * 강혜미: [1](https://gist.github.com/Ham-e/e7d62ac4646532cd6507), [2](https://gist.github.com/Ham-e/5428184)
-* 이경건: [1](https://gist.github.com/hwiorn/5428243), [2](https://gist.github.com/hwiorn/5428246)
+* 이경건: [1](https://gist.github.com/hwiorn/5428243), [2](https://gist.github.com/hwiorn/5428252)
