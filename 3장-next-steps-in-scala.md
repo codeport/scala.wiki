@@ -1,7 +1,9 @@
 ### Step 7. Parameterize arrays with types
 
 * new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다.
-* 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다. ex) val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷 
+* 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다. 
+`val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷` 여기서 타입은 `Array[String](3)` 이 아닌 `Array[String]` 이다.
+* 자바와 달리 배열에 대한 접근은 [] 가 아닌 () 이다.
 * `0 to 2`은 `(0).to(2)`이다. 이 문법은 명시적인 리시버 가 있을때만 가능하다.
 * 하나 이상의 값을 감싸는 괄호를 변수에 적용했을때 해당 변수의 apply 메서드를 호출한다.  
 ex)greetStrings(i)가 greetStrings.apply(i)가 된다.  
