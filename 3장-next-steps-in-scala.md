@@ -69,11 +69,11 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 ### drypot님의 한글 번역
 
 
-**아래 링크 전부 깨진듯 합니다.** 
+**아래 링크 전부 깨진듯 합니다.** => 링크 갱신했습니다. :)
 
-* [Parameterize Arrays With Types](http://drypot.com/post/190)
-* [List](http://drypot.com/post/191)
-* [Tuple](http://drypot.com/post/192)
-* [Set, Map](http://drypot.com/post/193)
-* [Functional Style](http://drypot.com/post/194)
-* [File Reading](http://drypot.com/post/195)
+* [Parameterize Arrays With Types](http://drypot.tumblr.com/post/11311608925/first-steps-parameterize-arrays-with-types)
+* [List](http://drypot.tumblr.com/post/11311703965/first-steps-list)
+* [Tuple](http://drypot.tumblr.com/post/11311725995/first-steps-tuple)
+* [Set, Map](http://drypot.tumblr.com/post/11311843795/first-steps-set-map)
+* [Functional Style](http://drypot.tumblr.com/post/11311860780/first-steps-functional-style)
+* [File Reading](http://drypot.tumblr.com/post/11311894579/first-steps-file-reading)
