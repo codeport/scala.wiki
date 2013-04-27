@@ -1,6 +1,6 @@
 ### Step 7. Parameterize arrays with types
 
-* new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다. val arr = List(1,2,3) 경우는 List.apply가 Factory method로 만들어져 있어서 new가 없다.
+* new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다. val list = List(1,2,3) 경우는 List.apply가 Factory method로 만들어져 있어서 new가 없다.
 * 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다. 
 `val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷` 여기서 타입은 `Array[String](3)` 이 아닌 `Array[String]` 이다.
 * 자바와 달리 배열에 대한 접근은 [] 가 아닌 () 이다.
