@@ -41,22 +41,56 @@ Console println 10 // (O)
     - 튜플은 불변하다.
     - 다른 종류의 타입을 함께 담을 수 있다.
     - 이론 상 제한 없이 Tuple 객체를 만들 수 있지만, 현재의 스칼라는 Tuple22(22개)까지 지원한다.
-    - 튜플의 엘리먼트에 접근할 때는 tuple._1과 같이 접근한다.
+    - 튜플의 엘리먼트에 접근할 때는 `tuple._1`과 같이 접근한다.
         - tuple(n)은 항상 같은 타입을 반환해야 하기 때문에 이런 접근법을 사용한다.
     - 튜플의 인덱스는 1부터 시작한다. 이는 다른 전통적 함수형 언어들(Haskell, SML 등)과 같은 접근법이다. 
 
+```
+val pair = (99, "Luftballons")
+println(pair._1) // 99
+println(pair._2) // Luftballons
+```
+
 ### Step 10. Use sets and maps
 
-* mutable set은 += 메서드가 있고 immutable set은 없다.
+#### Set
+
+* 스칼라 set의 클래스 계층(`trait`는 자바의 인터페이스와 유사하다)
+    - scala.collection.Set &lt;&lt;trait&gt;&gt;
+        - scala.collection.immutable.Set &lt;&lt;trait&gt;&gt;
+            - scala.collection.immutable.HashSet
+        - scala.collection.mutable.Set &lt;&lt;trait&gt;&gt;
+            - scala.collection.mutable.HashSet
 * mutable set은 재할당될 필요가 없으므로 변수가 val이 될 수 있고 immutable set은 재할당이 되어야 하므로(+=를 사용해서) 반드시 변수가 var가 되어야 한다.
     - immutable : obj = obj + "string"
     - mutable : obj.+=("string")
 * Map은 기본적으로 immutable이다.(no import)
+* mutable set에는 `+=` 메서드가 있지만 immutable set에는 `+=` 메서드가 없다.
+* mutable set을 사용하려면 `import`해야 한다.
+```
+import scala.collection.mutable.Set
+val movieSet = Set("Hitch", "Poltergeist")
+movieSet += "Shrek"
+```
+
+#### Map
+
+* 스칼라 map의 클래스 계층
+    - scala.collection.Map &lt;&lt;trait&gt;&gt;
+        - scala.collection.immutable.Map &lt;&lt;trait&gt;&gt;
+            - scala.collection.immutable.HashMap
+        - scala.collection.mutable.Map &lt;&lt;trait&gt;&gt;
+            - scala.collection.mutable.HashMap
+* 기본값은 immutable map이고 mutable map을 사용하려면 import해야 한다.
+```
+val romanNumeral = Map(1 -> "I", 2 -> "II", 3 -> "III", 4 -> "IV", 5 -> "V") // scala.collection.immutable.Map[Int,String]
+println(romanNumeral(4)) // IV
+```
 
 ### Step 11. Learn to recognize the functional style
 
 * 펑셔널 프로그래밍을 배우면 더 나은 프로그래머가 될 수 있다.
-* var가 있으면 imperative style이고 val만 있으면 functional style이라고 할 수 있다.
+* `var`가 있으면 imperative style이고 `val`만 있으면 functional style이라고 할 수 있다.
 * 평셔널 코드가 더 깔끔하고 간결하다.
 * 리턴타입이 Unit이면 사이드이펙트가 있다는 의미이다.
 * 사이드 이펙트를 최소화 하면 테스트가 쉬운 이점도 있다.
@@ -64,6 +98,51 @@ Console println 10 // (O)
     - val, immutable 객체, 사이드이펙트 없는 메서드 선호
     - 그 다음 필요할 때 var, mutable 객체, 사이드이펙트있는 메서드 사용
     - 절차형, 함수형 어느 한쪽이 나쁜게 아니다. 모두를 사용할 수 있다면 두가지 툴을 가지게 된 것이다. 
+```scala
+// imperative style
+def printArgs(args: Array[String]): Unit = {
+  var i = 0
+  while (i < args.length) {
+    println(args(i))
+    i += 1
+  }
+}
+// functional style
+def printArgs(args: Array[String]): Unit = {
+  for (arg <- args)
+    println(arg)
+}
+// functional style
+def printArgs(args: Array[String]): Unit = {
+  args.foreach(println)
+}
+```
+
+### Step 12. Read lines from a file
+
+* 파일을 읽어서 각 라인의 글자수를 각 라인앞에 출력해 주는 예제
+```scala
+// countchar.scala
+import scala.io.Source
+
+if (args.length > 0) {
+  for (line <- Source.fromFile(args(0)).getLines())
+    println(line.length + " " + line)
+}
+else
+  Console.err.println("Please enter filename")
+```
+```shell
+$ scala countchar.scala countchar.scala
+22 import scala.io.Source
+0
+22 if (args.length > 0) {
+51   for (line <- Source.fromFile(args(0)).getLines())
+37     println(line.length + " " + line)
+1 }
+5 else
+46   Console.err.println("Please enter filename")
+```
 
 ### 질문
 
