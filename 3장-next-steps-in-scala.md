@@ -25,7 +25,7 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
     - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고)-> Nil에 엘리먼트가 추가되는거 아닌가요?    
 * 콜론으로 끝나는 메서드는 right operand(우측 결합)이다. 언어 설계의 실수가 아니다.
     - `1::two`는 `two.::(1)`이다.
-
+** 배열의 끝에 추가하면 배열 크기만큼 선형시간이 걸린다. 반대로 Scala의 경우, 상수시간만큼만 소비. 굳이 쓰고 싶다면, ListBuffer
 ### Step 9. Use tuples
 
 * tuple은 유용한 컨테이너 객체이다.
