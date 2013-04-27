@@ -98,7 +98,7 @@ println(romanNumeral(4)) // IV
     - val, immutable 객체, 사이드이펙트 없는 메서드 선호
     - 그 다음 필요할 때 var, mutable 객체, 사이드이펙트있는 메서드 사용
     - 절차형, 함수형 어느 한쪽이 나쁜게 아니다. 모두를 사용할 수 있다면 두가지 툴을 가지게 된 것이다. 
-```
+```scala
 // imperative style
 def printArgs(args: Array[String]): Unit = {
   var i = 0
@@ -121,7 +121,8 @@ def printArgs(args: Array[String]): Unit = {
 ### Step 12. Read lines from a file
 
 * 파일을 읽어서 각 라인의 글자수를 각 라인앞에 출력해 주는 예제
-```
+
+```scala
 // countchar.scala
 import scala.io.Source
 
@@ -132,6 +133,7 @@ if (args.length > 0) {
 else
   Console.err.println("Please enter filename")
 ```
+
 ```shell
 $ scala countchar.scala countchar.scala
 22 import scala.io.Source
@@ -142,6 +144,32 @@ $ scala countchar.scala countchar.scala
 1 }
 5 else
 46   Console.err.println("Please enter filename")
+```
+
+```scala
+
+```
+```
+import scala.io.Source
+
+def widthOfLength(s: String) = s.length.toString.length
+
+if (args.length > 0) {
+  val lines = Source.fromFile(args(0)).getLines().toList
+
+  val longestLine = lines.reduceLeft(
+    (a, b) => if (a.length > b.length) a else b
+  )
+  val maxWidth = widthOfLength(longestLine)
+
+  for (line <- lines) {
+    val numSpaces = maxWidth - widthOfLength(line)
+    val padding = " " * numSpaces
+    println(padding + line.length + " | " + line)
+  }
+}
+else
+  Console.err.println("Please enter filename")
 ```
 
 ### 질문
