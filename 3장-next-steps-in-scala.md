@@ -1,16 +1,24 @@
 ### Step 7. Parameterize arrays with types
 
-* new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다. val list = List(1,2,3) 경우는 List.apply가 Factory method로 만들어져 있어서 new가 없다.
+* new를 사용해서 오브젝트나 클래스 인스턴스를 생성한다.
+    - `val list = List(1,2,3)` 경우는 `List.apply`가 `Factory method`로 만들어져 있어서 `new`가 없다.
 * 클래스 인스턴스를 생성할 경우에 type parameter와 함께 생성 할 수 잇다. 
-`val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷` 여기서 타입은 `Array[String](3)` 이 아닌 `Array[String]` 이다.
+    - `val lang = new Array[String](3) // String type에 Array를 생성, 자바에 generic과 비슷` 여기서 타입은 `Array[String](3)` 이 아닌 `Array[String]` 이다.
 * 자바와 달리 배열에 대한 접근은 [] 가 아닌 () 이다.
+```
+val greetStrings = new Array[String](3)
+greetStrings(0) = "Hello"
+```
+* 변수를 `val`로 정의했을 때 변수는 재할당할 수 있지만 참조하고 있는 객체는 변경될 수 있다.
 * `0 to 2` 이라고 호출하면 실제로는 `(0).to(2)` 가 실행된다. 
 이 문법(괄호와 . 의 생략)은 명시적인 리시버가 있을때만 가능하다.
-`println 10 // (X)`
-`Console println 10 // (O)`
+```
+println 10 // (X)
+Console println 10 // (O)
+```
 * 하나 이상의 값을 감싸는 괄호를 변수에 적용했을때 해당 변수의 apply 메서드를 호출한다.  
-ex)greetStrings(i)가 greetStrings.apply(i)가 된다.  
-이와 유사하게 값을 할당할 때, greetStrings(0) = "hello" 는 greetStrings.update(0, "hello") 가 된다.
+    - ex) `greetStrings(i)`가 `greetStrings.apply(i)`가 된다.  
+    - 이와 유사하게 값을 할당할 때, `greetStrings(0) = "hello"` 는 `greetStrings.update(0, "hello")` 가 된다.
 
 ### Step 8. Use lists
 
@@ -19,11 +27,11 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
     - 이렇게 하면, 덜 복잡해져 믿을 수 있고 또한 재사용할 수 있다.
     - 컴파일 타임에 타입 오류 체크를 통해 로직 에러를 확인 할 수 있다.
     - 객체를 불변하게 만드는 것을 통해 이 함수형 언어의 철학을 반영할 수 있다.
-* Scala의 List는 항상 불변(immutable)하다.
+* Scala의 List(`scala.List`)는 항상 불변(immutable)하다.(Java의 `java.util.List` 타입과는 다르다.)
 * `:::`는 리스트를 이어붙힌다.(concat)
 * `::`는 cons라고 읽으며 리스트의 앞에 새로운 엘리먼트를 추가한 새로운 리스트를 리턴한다.
-    - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고)-> Nil에 엘리먼트가 추가되는거 아닌가요?    
-* 콜론으로 끝나는 메서드는 right operand(우측 결합)이다. 언어 설계의 실수가 아니다.
+    - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고)-> Nil에 엘리먼트가 추가되는거 아닌가요? -> Nil에 엘리먼트가 추가되는것 맞습니다.    
+* 콜론으로 끝나0는 메서드는 right operand(우측 결합)이다. 언어 설계의 실수가 아니다.
     - `1::two`는 `two.::(1)`이다.
     - 배열의 끝에 추가하면 배열 크기만큼 선형시간이 걸린다. 반대로 Scala의 경우, 상수시간만큼만 소비. 굳이 쓰고 싶다면, ListBuffer
 
