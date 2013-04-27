@@ -61,7 +61,7 @@ println(pair._2) // Luftballons
 
 #### Set
 
-* 스칼라 set의 클래스 계층(`trait`는 자바의 인터페이스와 유사하다)
+* 스칼라 Set의 클래스 계층(`trait`는 자바의 인터페이스와 유사하다)
     - scala.collection.Set &lt;&lt;trait&gt;&gt;
         - scala.collection.immutable.Set &lt;&lt;trait&gt;&gt;
             - scala.collection.immutable.HashSet
@@ -95,7 +95,7 @@ println(romanNumeral(4)) // IV
 
 ### Step 11. Learn to recognize the functional style
 
-* 펑셔널 프로그래밍을 배우면 더 나은 프로그래머가 될 수 있다.
+* 함수형 프로그래밍을 배우면 더 나은 프로그래머가 될 수 있다.
 * `var`가 있으면 imperative style이고 `val`만 있으면 functional style이라고 할 수 있다.
 * 평셔널 코드가 더 깔끔하고 간결하다.
 * 리턴타입이 Unit이면 사이드이펙트가 있다는 의미이다.
