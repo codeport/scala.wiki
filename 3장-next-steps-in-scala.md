@@ -23,7 +23,7 @@ ex)greetStrings(i)가 greetStrings.apply(i)가 된다.
 * `:::`는 리스트를 이어붙힌다.(concat)
 * `::`는 cons라고 읽으며 리스트의 앞에 새로운 엘리먼트를 추가한 새로운 리스트를 리턴한다.
     - cons로 리스트를 생성하면 마지막에 Nil을 추가한다.(이유는 아래를 참고)-> Nil에 엘리먼트가 추가되는거 아닌가요?    
-* 콜론으로 끝나는 메서드는 right operand(우측 결합)이다.
+* 콜론으로 끝나는 메서드는 right operand(우측 결합)이다. 언어 설계의 실수가 아니다.
     - `1::two`는 `two.::(1)`이다.
 
 ### Step 9. Use tuples
