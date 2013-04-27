@@ -147,9 +147,6 @@ $ scala countchar.scala countchar.scala
 ```
 
 ```scala
-
-```
-```
 import scala.io.Source
 
 def widthOfLength(s: String) = s.length.toString.length
