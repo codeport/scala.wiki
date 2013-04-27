@@ -55,8 +55,10 @@ println(pair._2) // Luftballons
 ```
 
 ### Step 10. Use sets and maps
-스칼라는 functional style과 imperative style의 장점을 취할 수 있게 도와주는게 목적. <br />
+
+스칼라는 functional style과 imperative style의 장점을 취할 수 있게 도와준다. 
 컬렉션 라이브러리의 mutable collection과 immutable collection에 차이가 생겼다.
+
 #### Set
 
 * 스칼라 set의 클래스 계층(`trait`는 자바의 인터페이스와 유사하다)
