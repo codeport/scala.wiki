@@ -91,9 +91,9 @@ println(romanNumeral(4)) // IV
 ### Step 11. Learn to recognize the functional style
 
 * 함수형 프로그래밍을 배우면 더 나은 프로그래머가 될 수 있다.
-* `var`가 있으면 imperative style이고 `val`만 있으면 functional style이라고 할 수 있다.
+* `var`가 있으면 십중팔구는 imperative style이라 볼 수 있으며, `val`만 있으면 십중팔구는 functional style이라고 할 수 있다.
 * 평셔널 코드가 더 깔끔하고 간결하다.
-* 리턴타입이 Unit이면 사이드이펙트가 있다는 의미이다.
+* 함수의 리턴타입이 Unit이면 사이드이펙트가 존재한다는 신호이다.
 * 사이드 이펙트를 최소화 하면 테스트가 쉬운 이점도 있다.
 * 스칼라 프로그래머의 자세
     - val, immutable 객체, 사이드이펙트 없는 메서드 선호
@@ -118,6 +118,7 @@ def printArgs(args: Array[String]): Unit = {
   args.foreach(println)
 }
 ```
+만일에 imperative style이 더 좋은 상황을 맞이하게 된다면, imperative style를 사용해라.
 
 ### Step 12. Read lines from a file
 
