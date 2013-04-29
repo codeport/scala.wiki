@@ -61,7 +61,7 @@ println(pair._2) // Luftballons
 
 #### Set
 * 스칼라 Set의 클래스 계층(`trait`는 자바의 인터페이스와 유사하다)
-![Set 계층 구조](https://dl.dropboxusercontent.com/u/12966704/1.png)
+![Set 계층 구조](https://dl.dropboxusercontent.com/u/12966704/static/scala_pis2nd/1.png)
 * mutable set은 재할당될 필요가 없으므로 변수가 val이 될 수 있고 immutable set은 재할당이 되어야 하므로(+=를 사용해서) 반드시 변수가 var가 되어야 한다.
     - immutable : obj = obj + "string"
     - mutable : obj.+=("string")
