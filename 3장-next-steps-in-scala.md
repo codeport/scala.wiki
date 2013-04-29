@@ -182,10 +182,6 @@ else
 ----
 
 ### drypot님의 한글 번역
-
-
-**아래 링크 전부 깨진듯 합니다.** => 링크 갱신했습니다. :)
-
 * [Parameterize Arrays With Types](http://drypot.tumblr.com/post/11311608925/first-steps-parameterize-arrays-with-types)
 * [List](http://drypot.tumblr.com/post/11311703965/first-steps-list)
 * [Tuple](http://drypot.tumblr.com/post/11311725995/first-steps-tuple)
