@@ -18,4 +18,4 @@
 * 이경건: [1](https://gist.github.com/hwiorn/5428243), [2](https://gist.github.com/hwiorn/5428252)
 * 이진석: [1](https://github.com/allieus/dojo_scala/blob/master/euler/Problem1.scala), [2](https://github.com/allieus/dojo_scala/blob/master/euler/Problem2.scala)
 
-## 4/28 (문제 3,4)
+## 5/5 (문제 3,4)
