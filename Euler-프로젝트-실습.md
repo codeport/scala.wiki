@@ -20,3 +20,5 @@
 
 ## 5/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
+* 최정열: [3]
+(https://github.com/myeesan/Euler-Project/blob/master/src/Problem_03.scala)
