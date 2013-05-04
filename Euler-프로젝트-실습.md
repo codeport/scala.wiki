@@ -2,6 +2,13 @@
 * [자바로 되어 있는 프로그램](http://nayuki.eigenstate.org/page/project-euler-solutions)을 스칼라로 포팅합니다.(직접 푸셔도 됩니다.)
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
+## 5/5 (문제 3,4)
+* 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
+* 최정열: [3]
+(https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala)
+* 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
+* 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca)
+
 ## 4/21 (문제 1,2)
 * 변정훈: [1](https://gist.github.com/outsideris/5425670) , [2](https://gist.github.com/outsideris/5425790)
 * 안세원: [1](https://gist.github.com/kingori/5397117) , [2](https://gist.github.com/kingori/5397395)
@@ -17,9 +24,3 @@
 * 강혜미: [1](https://gist.github.com/Ham-e/e7d62ac4646532cd6507), [2](https://gist.github.com/Ham-e/5428184)
 * 이경건: [1](https://gist.github.com/hwiorn/5428243), [2](https://gist.github.com/hwiorn/5428252)
 * 이진석: [1](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem1.scala), [2](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem2.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
-
-## 5/5 (문제 3,4)
-* 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
-* 최정열: [3]
-(https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala)
-* 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
