@@ -22,3 +22,4 @@
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
 * 최정열: [3]
 (https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala)
+* 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
