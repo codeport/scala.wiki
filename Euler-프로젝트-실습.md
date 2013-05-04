@@ -10,6 +10,7 @@
 * 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca)
 * 안세원: [3](https://gist.github.com/kingori/5428538), [4](https://gist.github.com/kingori/5428608)
 * 최병훈: [3](https://gist.github.com/mbc9news/5517541)
+* 정용식: [3](https://gist.github.com/sunphiz/5517674), [4](https://gist.github.com/sunphiz/5517809)
 
 
 ## 4/21 (문제 1,2)
