@@ -9,7 +9,7 @@
 * 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
 * 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca)
 * 안세원: [3](https://gist.github.com/kingori/5428538), [4](https://gist.github.com/kingori/5428608)
-* 최병훈: [3](https://gist.github.com/mbc9news/5517541)
+* 최병훈: [3](https://gist.github.com/mbc9news/5517541), [4](https://gist.github.com/mbc9news/5519075)
 * 정용식: [3](https://gist.github.com/sunphiz/5517674), [4](https://gist.github.com/sunphiz/5517809)
 * 이승우: [3](https://gist.github.com/asbubam/5518222), [4](https://gist.github.com/asbubam/5518267)
 * 이경건: [3](https://gist.github.com/hwiorn/5518685), [4](https://gist.github.com/hwiorn/5518690)
