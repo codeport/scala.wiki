@@ -7,7 +7,7 @@
 * 최정열: [3]
 (https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala), [4](https://github.com/myeesan/Euler-Project/blob/0b0c55e28a2acb53b63d82cf1bd458088993d5f4/src/Problem_04.scala)
 * 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
-* 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca)
+* 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca), [4](https://gist.github.com/miracle0k/a27307a9484e9642abd4)
 * 안세원: [3](https://gist.github.com/kingori/5428538), [4](https://gist.github.com/kingori/5428608)
 * 최병훈: [3](https://gist.github.com/mbc9news/5517541), [4](https://gist.github.com/mbc9news/5519075)
 * 정용식: [3](https://gist.github.com/sunphiz/5517674), [4](https://gist.github.com/sunphiz/5517809)
