@@ -1,9 +1,9 @@
 ### drypot님의 한글 번역
 
-* [Class](http://drypot.com/post/196)
-* [Semicolon Inference](http://drypot.com/post/197)
-* [Singleton](http://drypot.com/post/198)
-* [Application](http://drypot.com/post/199)
+* [Class](http://drypot.tumblr.com/post/11311929454/classes-and-objects-class)
+* [Semicolon Inference](http://drypot.tumblr.com/post/11311970291/classes-and-objects-semicolon-inference)
+* [Singleton](http://drypot.tumblr.com/post/11311988697/classes-and-objects-singleton)
+* [Application](http://drypot.tumblr.com/post/11312011260/classes-and-objects-application)
 
 ### Class, fields, and methods
 
@@ -63,4 +63,3 @@
 - *질문*: 67pg. 마지막 줄의 내용이 뭐지? type A에선 extends하지 않고 object A가 맘대로 triat를 mixin하거나, 다른 클래스를 extends할 수 있단 소린가?
 - procedure style: function을 정의할 때 = 없이 { } 로만 감싸는 형태.
 - procedure: a method that is executed only for its side effects.
-
