@@ -6,7 +6,11 @@
 * [Application](http://drypot.tumblr.com/post/11312011260/classes-and-objects-application)
 
 ### Class, fields, and methods
-
+```scala
+class ChecksumAccumulator {
+    // class definition goes here
+}
+```
 * private로 멤버변수를 선언하려면 앞에 private라고 쓴다
 * 기본 접근레벨은 public이다
 * 메서드 파라미터는 val이다
