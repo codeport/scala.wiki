@@ -19,7 +19,7 @@ class ChecksumAccumulator {
 * 사이드 이펙트가 있을 수 있는 메서드는 Unit 리턴타입 이용해 표현할 수 있다. =를 제거하고 바디를 중괄호로 감싸는 것도 같은 의미다.
     - def a() : Unit = "Unit? String?"
     - def b() { "Unit? String?" }
-    = def c() = { "Unit? String?" }
+    - def c() = { "Unit? String?" }
 
 ### Semicolon inference
 
