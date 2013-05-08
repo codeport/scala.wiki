@@ -34,7 +34,7 @@ class ChecksumAccumulator {
 ### Singleton objects
 
 * 싱글톤오브젝트가 클래스와 같은 이름일 때 이것을 클래스의 companion object라고 부르고 두 클래스는 같은 소스파일에 있어야 한다
-* companion object의 클래스는 companion class라고 부른고 두 클래스는 서로 private에 접근할 수 있다
+* object와 같은 이름을 가진 클래스는 companion class라고 부르고, 서로간 private member에 접근할 수 있다.
 * 싱글톤오브젝트는 static 메서드들읠 담고 있을 뿐만 아니라 first-class 오브젝트이다
 * 클래스와 싱글톤오브젝트의 차이점은 싱글톤오브젝트는 파라미터를 받을수 없다(new로 생성할수 없다.)
 * companion class와 같은 이름이 아닌 싱글톤 오브젝트를 standalone object라고 부른다
