@@ -40,7 +40,7 @@ class ChecksumAccumulator {
 
 ### A Scala application
 
-* 스칼라는 Predef 싱글톰 오브젝트의 멤버로 `java.lang`와 `scala`를 import한다
+* 스칼라는 묵시적으로 `java.lang`와 `scala`를 import한다. 그 중에 scala.Predef는 println이나 assert같은 유용한 메소드를 가지고 있다.
 * 스칼라에서는 파일명을 맘대로 할 수 있지만 찾기 쉽도록 클래스와 같은 파일명을 권한다
 * 스크립트는 결과 표현식으로 끝나야 한다
 * scalac로 파일을 컴파일 할 수 있다
