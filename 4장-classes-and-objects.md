@@ -10,6 +10,9 @@
 class ChecksumAccumulator {
     // class definition goes here
 }
+
+val acc = new ChecksumAccumulator
+val csa = new ChecksumAccumulator
 ```
 * private로 멤버변수를 선언하려면 앞에 private라고 쓴다
 * 기본 접근레벨은 public이다
