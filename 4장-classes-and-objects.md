@@ -6,9 +6,10 @@
 * [Application](http://drypot.tumblr.com/post/11312011260/classes-and-objects-application)
 
 ### Class, fields, and methods
+Class를 선억하고, Object를 만드는 방법
 ```scala
 class ChecksumAccumulator {
-    // class definition goes here
+    var sum = 0
 }
 
 val acc = new ChecksumAccumulator
@@ -17,6 +18,9 @@ val csa = new ChecksumAccumulator
 // Won’t compile, because acc is a val
 acc = new ChecksumAccumulator
 ```
+acc에 할당된 object는 변하지 않지만, 내부의 sum은 변경 될 수 있다. 
+robustness한 object는 자기 자신의 상태를 보증해줘야 한다.
+
 * private로 멤버변수를 선언하려면 앞에 private라고 쓴다
 * 기본 접근레벨은 public이다
 * 메서드 파라미터는 val이다
