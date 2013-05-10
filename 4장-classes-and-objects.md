@@ -18,9 +18,6 @@ val csa = new ChecksumAccumulator
 // Won’t compile, because acc is a val
 acc = new ChecksumAccumulator
 ```
-acc에 할당된 object는 변하지 않지만, 내부의 sum은 변경 될 수 있다. 
-robustness한 object는 자기 자신의 상태를 보증해줘야 한다.
-
 * private로 멤버변수를 선언하려면 앞에 private라고 쓴다
 * 기본 접근레벨은 public이다
 * 메서드 파라미터는 val이다
