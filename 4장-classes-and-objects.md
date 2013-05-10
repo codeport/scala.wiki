@@ -7,6 +7,7 @@
 
 ### Class, fields, and methods
 * Class를 선언하고, Object를 만드는 방법
+
 ```scala
 class ChecksumAccumulator {
   var sum = 0
@@ -23,6 +24,7 @@ acc = new ChecksumAccumulator
 * 기본 접근레벨은 public이다
 * 메서드 파라미터는 val이다
 * return문이 없으면 마지막 값이 리턴된다(return문을 쓰지 않는 것과 여러곳에서 return하지 않는 것을 권한다.)
+
 ```scala
 class ChecksumAccumulator {
   private var sum = 0
@@ -43,6 +45,7 @@ def add(b: Byte): Unit = {
 ```
 
 * 메서드가 하나의 표현식만 있으면 중괄호를 없앨수 있고 def부터 한줄로 쓸 수 있다
+
 ```scala
 class ChecksumAccumulator {
   private var sum = 0
@@ -52,6 +55,7 @@ class ChecksumAccumulator {
 ```
 
 * 사이드 이펙트가 있을 수 있는 메서드는 Unit 리턴타입 이용해 표현할 수 있다. =를 제거하고 바디를 중괄호로 감싸는 것도 같은 의미다.
+
 ```scala
 scala> def f(): Unit = "this String gets lost"
 f: ()Unit
