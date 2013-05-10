@@ -79,7 +79,29 @@ res0: java.lang.String = this String gets returned!
 
 ### Singleton objects
 
-* 싱글톤오브젝트가 클래스와 같은 이름일 때 이것을 클래스의 companion object라고 부르고 두 클래스는 같은 소스파일에 있어야 한다. object와 같은 이름을 가진 클래스는 companion class라고 부르고, 서로간 private member에 접근할 수 있다.
+* 스칼라에서 클래스는 static 맴버를 가질 수 없다.
+  * 대신에 싱글톤 오브젝트(singleton objects)를 제공하며, 오브젝트 정의시 class 키워드 대신에 object를 사용한다.
+
+```scala
+// In file ChecksumAccumulator.scala
+import scala.collection.mutable.Map
+object ChecksumAccumulator {
+  private val cache = Map[String, Int]()
+  def calculate(s: String): Int =
+    if (cache.contains(s))
+      cache(s)
+    else {
+      val acc = new ChecksumAccumulator
+      for (c <- s)
+        acc.add(c.toByte)
+      val cs = acc.checksum()
+      cache += (s -> cs)
+      cs
+  }
+}
+```
+
+* 싱글톤오브젝트가 클래스와 같은 이름일 때 이것을 클래스의 companion object라고 부르며, 클래스와 companion object는 같은 소스파일에 있어야 한다. object와 같은 이름을 가진 클래스는 companion class라고 부르고, 서로간 private member에 접근할 수 있다.
 * 싱글톤오브젝트는 Java에서 사용하는 것처럼 static 메서드들을 담을 수 있을 뿐 아니라, first-class 오브젝트이다.
 * 싱글톤 오브젝트는 instantiate할 수 없기 때문에 파라미터를 전달할 수 없다.
 * companion class와 같은 이름이 아닌 싱글톤 오브젝트를 standalone object라고 부른다.
