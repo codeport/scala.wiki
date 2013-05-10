@@ -6,6 +6,7 @@
 * [Application](http://drypot.tumblr.com/post/11312011260/classes-and-objects-application)
 
 ### Class, fields, and methods
+* Class를 선언하고, Object를 만드는 방법
 ```scala
 class ChecksumAccumulator {
   var sum = 0
@@ -17,8 +18,11 @@ val csa = new ChecksumAccumulator
 // Won’t compile, because acc is a val
 acc = new ChecksumAccumulator
 ```
-* Class를 선언하고, Object를 만드는 방법
 
+* private로 멤버변수를 선언하려면 앞에 private라고 쓴다
+* 기본 접근레벨은 public이다
+* 메서드 파라미터는 val이다
+* return문이 없으면 마지막 값이 리턴된다(return문을 쓰지 않는 것과 여러곳에서 return하지 않는 것을 권한다.)
 ```scala
 class ChecksumAccumulator {
   private var sum = 0
@@ -37,11 +41,8 @@ def add(b: Byte): Unit = {
   sum += b
 }
 ```
-* private로 멤버변수를 선언하려면 앞에 private라고 쓴다
-* 기본 접근레벨은 public이다
-* 메서드 파라미터는 val이다
-* return문이 없으면 마지막 값이 리턴된다(return문을 쓰지 않는 것과 여러곳에서 return하지 않는 것을 권한다.)
 
+* 메서드가 하나의 표현식만 있으면 중괄호를 없앨수 있고 def부터 한줄로 쓸 수 있다
 ```scala
 class ChecksumAccumulator {
   private var sum = 0
@@ -49,11 +50,18 @@ class ChecksumAccumulator {
   def checksum(): Int = ~(sum & 0xFF) + 1
 }
 ```
-* 메서드가 하나의 표현식만 있으면 중괄호를 없앨수 있고 def부터 한줄로 쓸 수 있다
+
 * 사이드 이펙트가 있을 수 있는 메서드는 Unit 리턴타입 이용해 표현할 수 있다. =를 제거하고 바디를 중괄호로 감싸는 것도 같은 의미다.
-    - def a() : Unit = "Unit? String?"
-    - def b() { "Unit? String?" }
-    - def c() = { "Unit? String?" }
+```scala
+scala> def f(): Unit = "this String gets lost"
+f: ()Unit
+scala> def g() { "this String gets lost too" }
+g: ()Unit
+scala> def h() = { "this String gets returned!" }
+h: ()java.lang.String
+scala> h
+res0: java.lang.String = this String gets returned!
+```
 
 ### Semicolon inference
 
