@@ -139,10 +139,29 @@ companion class와 같은 이름이 아닌 싱글톤 오브젝트를 standalone 
 
 * 스칼라는 `scala.Application` 트레이트를 제공한다(extends Application)
 * `extends Application`하면 main메서드를 작성할 필요 없이 중괄호안에 바디를 적으면 자동으로 메인메서드가 된다
+```scala
+object Hello {
+  def main(args: Array[String]): Unit = {
+    println("Hello, world!")
+  }
+}
+// 대신 다음과 같이 사용할 수 있다
+object Hello extends Application {
+  println("Hello, world!")
+}
+```
 * 대신 단점이 있다
     - 커맨드라인의 아규먼트를 넘길 수 없다
     - JVM 쓰레드모델의 제한때문에 멀티쓰레드 프로그램이면 명시적인 main을 사용해야 한다
     - 몇몇 JVM에서는 옵티마이징을 하지 않는다
+* 2.9부터는 `Application`트레이트가 deprecated되고 `App` 트레이트가 추가됨.
+    - 지연초기화 되어서 메인메서드의 일부로 바디를 실행해서 쓰레드세이프하지 않고 VM에 최적화되지 않는 문제가 해결됨.
+    - args를 통해서 커맨드라인 아규먼트를 받을 수 있다.
+```scala
+object Echo extends App {
+  println("Echo" + (args mkString " "))
+}
+```
 
 ### 질문
 
