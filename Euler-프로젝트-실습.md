@@ -2,6 +2,8 @@
 * [자바로 되어 있는 프로그램](http://nayuki.eigenstate.org/page/project-euler-solutions)을 스칼라로 포팅합니다.(직접 푸셔도 됩니다.)
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
+## 5/19 (문제 5,6)
+
 ## 5/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
 * 최정열: [3]
