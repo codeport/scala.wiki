@@ -119,7 +119,7 @@ ChecksumAccumulator.calculate("Every value is an object.")
 * first-class 오브젝트이다.
 * 싱글턴 오브젝트는 수퍼클래스를 확장하고 trait를 믹스인할 수 있다.
 
-클래스와 신글톤 오브젝트의 차이점
+클래스와 싱글톤 오브젝트의 차이점
 * 싱글톤 오브젝트는 `new` 키워드로 instantiate할 수 없기 때문에 파라미터를 전달할 수 없다.
 
 companion class와 같은 이름이 아닌 싱글톤 오브젝트를 standalone object라고 부른다.
