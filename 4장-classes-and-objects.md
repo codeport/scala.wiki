@@ -157,6 +157,7 @@ object Hello extends Application {
 * 2.9부터는 `Application`트레이트가 deprecated되고 `App` 트레이트가 추가됨.
     - 지연초기화 되어서 메인메서드의 일부로 바디를 실행해서 쓰레드세이프하지 않고 VM에 최적화되지 않는 문제가 해결됨.
     - args를 통해서 커맨드라인 아규먼트를 받을 수 있다.
+
 ```scala
 object Echo extends App {
   println("Echo" + (args mkString " "))
