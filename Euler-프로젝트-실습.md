@@ -3,7 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 5/19 (문제 5,6)
-* 이승우: [5](https://gist.github.com/asbubam/f3e5ffce5186e79c8595)
+* 이승우: [5](https://gist.github.com/asbubam/5562675)
 
 
 ## 5/5 (문제 3,4)
