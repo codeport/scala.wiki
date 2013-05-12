@@ -150,7 +150,3 @@ Outsider
 
 ### 5.9 Rich wrappers
 
-### 질문
-
-* bit는 잘 모르겠다 ㅠㅠ
-* 136p 모르겠음
