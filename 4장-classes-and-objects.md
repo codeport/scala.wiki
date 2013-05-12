@@ -20,7 +20,7 @@ val csa = new ChecksumAccumulator
 acc = new ChecksumAccumulator
 ```
 * 필드는 인스턴스변수라고도 부른다.
-* private으로 멤버변수를 선언하려면 앞에 `privat`e라고 쓴다
+* private으로 멤버변수를 선언하려면 앞에 `private`라고 쓴다
 * 스칼라의 기본 접근레벨은 `public`이다
 * 메서드 파라미터는 `val`이다.
 * `return`문이 없으면 마지막 값이 리턴된다(`return`문을 쓰지 않는 것과 여러곳에서 return하지 않는 것을 권한다.)
