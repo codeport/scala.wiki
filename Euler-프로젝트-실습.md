@@ -4,7 +4,7 @@
 
 ## 5/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
-* 석종일: [5](https://gist.github.com/daclouds/e76635df14b020e54dcb)
+* 석종일: [5](https://gist.github.com/daclouds/e76635df14b020e54dcb), [6](https://gist.github.com/daclouds/49c16667ae43b7a84130)
 
 
 ## 5/5 (문제 3,4)
