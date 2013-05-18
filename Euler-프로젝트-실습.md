@@ -6,7 +6,7 @@
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
 * 석종일: [5](https://gist.github.com/daclouds/e76635df14b020e54dcb), [6](https://gist.github.com/daclouds/49c16667ae43b7a84130)
 * 이경건: [5](https://gist.github.com/hwiorn/5582328), [6](https://gist.github.com/hwiorn/5582339)
-* 김정우: [5](https://github.com/miracle0k/euler/blob/master/app/euler/P006.scala), [6](https://gist.github.com/miracle0k/8e214f6597a97b745d31)
+* 김정우: [5](https://github.com/miracle0k/euler/blob/master/app/euler/P005.scala), [6](https://gist.github.com/miracle0k/8e214f6597a97b745d31)
 * 현대원: [5](https://gist.github.com/dimdim2/5603787), [6](https://gist.github.com/dimdim2/5603784)
 
 ## 5/5 (문제 3,4)
