@@ -7,6 +7,7 @@
 * 석종일: [5](https://gist.github.com/daclouds/e76635df14b020e54dcb), [6](https://gist.github.com/daclouds/49c16667ae43b7a84130)
 * 이경건: [5](https://gist.github.com/hwiorn/5582328), [6](https://gist.github.com/hwiorn/5582339)
 * 김정우: 5, [6](https://gist.github.com/miracle0k/8e214f6597a97b745d31)
+* 현대원: [5](https://gist.github.com/dimdim2/5603787), [6](https://gist.github.com/dimdim2/5603784)
 
 ## 5/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
