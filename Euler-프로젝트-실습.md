@@ -9,6 +9,7 @@
 * 김정우: [5](https://github.com/miracle0k/euler/blob/master/app/euler/P005.scala), [6](https://gist.github.com/miracle0k/8e214f6597a97b745d31)
 * 현대원: [5](https://gist.github.com/dimdim2/5603787), [6](https://gist.github.com/dimdim2/5603784)
 * 변정훈: [5](https://gist.github.com/outsideris/5604378), [6](https://gist.github.com/outsideris/5604380)
+* 안세원: [5](https://gist.github.com/kingori/5606293), [6](https://gist.github.com/kingori/5428701)
 
 ## 5/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
