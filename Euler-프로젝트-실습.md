@@ -11,7 +11,7 @@
 * 변정훈: [5](https://gist.github.com/outsideris/5604378), [6](https://gist.github.com/outsideris/5604380)
 * 안세원: [5](https://gist.github.com/kingori/5606293), [6](https://gist.github.com/kingori/5428701)
 * 이동욱: [5](https://gist.github.com/nephilim/5606333), [6](https://gist.github.com/nephilim/621a17edbfb00aff8e5c)
-* 김대근: [5](https://github.com/dgkim84/project-euler/blob/master/src/main/scala/geekple/euler/p5/Main.scala)
+* 김대근: [5](https://github.com/dgkim84/project-euler/blob/master/src/main/scala/geekple/euler/p5/Main.scala) [6](https://github.com/dgkim84/project-euler/blob/master/src/main/scala/geekple/euler/p6/Main.scala)
 
 ## 5/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
