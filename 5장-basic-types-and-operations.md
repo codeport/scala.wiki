@@ -6,10 +6,12 @@
 
 ###5.1 Some basic types  
 * integral types : Byte, Short, Int, Long, Char  
-* numeric types : integral types + Float, Double  
-* 모든 타입은 `scala`패키지에 있다.
-* `scala` 패키지와 `java.lang` 패키지는 스칼라 소스 파일에 자동으로 import되어 있다.  
-* **스칼라 컴파일러는 스칼라의 value types을 자바의 primitive types로 변환시킬 수 있다**.
+* numeric types : integral types + Float, Double
+* java.long 패키지의 String을 제외한 모든 타입은 `scala`패키지에 있다.
+** Int는 scala.Int
+* `scala` 패키지와 `java.lang` 패키지는 스칼라 소스 파일에 자동으로 import되여서 간단하게 Int만 사용 가능.  
+* 스칼라의 기본 타입은 Java의 타입과 범위가 똑같다.
+** **스칼라 컴파일러는 스칼라의 value types을 자바의 primitive types로 변환시킬 수 있다**.
 
 ###5.2 Literals  
 * 리터럴은 생성되는 객체의 구조를 설명하는 간략한 방법이다 (ex: `1`, `"One"`, `(x: Int) => x + 1`
