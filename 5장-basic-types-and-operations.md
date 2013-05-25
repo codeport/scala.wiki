@@ -141,7 +141,26 @@ res26: Int = 2
 scala> ~1 // 비트 Not 
 res27: Int = -2
 ```
+```scala
+scala> -1 >> 31 // shift right
+res28: Int = -1
+scala> -1 >>> 31 // unsigned
+res29: Int = 1
+scala> 1 << 2 // shift left
+res30: Int = 4
+```
 ###5.7 Object equality
+오브젝트의 동등성을 확인하기 위해서 `==`나 `!=`를 사용할 수 있다.
+
+1. left side가 null인지 확인 (null 체크를 스칼라가 해줌)
+1. null이 아니면, equal 메소드 호출
+
+> Java와 다른 점
+> * java의 ==는 참조 동등성이다.
+> * 스칼라는 참조 동등성을 위해서 eq를 제공한다. 
+>   다만 Java Object에 직접 맵된 경우에만 적용된다(?)
+
+### 5.8 Operator precedence and associativity
 
 ---
 kingori
