@@ -1,3 +1,9 @@
+### drypot님의 한글 번역
+
+* [OPERATORS](http://drypot.tumblr.com/post/11312059218/types-and-operations-operators)
+* [OPERATOR PRECEDENCE](http://drypot.tumblr.com/post/11312083576/types-and-operations-operator-precedence)
+* [RICH WRAPPERS](http://drypot.tumblr.com/post/11312113403/types-and-operations-rich-wrappers)
+
 ###5.1 Some basic types  
 * integral types : Byte, Short, Int, Long, Char  
 * numeric types : integral types + Float, Double  
@@ -149,4 +155,3 @@ Outsider
 * :로 끝나면 right to left로 호출한다.
 
 ### 5.9 Rich wrappers
-
