@@ -162,6 +162,9 @@ res30: Int = 4
 
 ### 5.8 Operator precedence and associativity
 
+### 5.9 Rich wrappers 
+implicit conversion을 이용한 다양한 rich wrapper가 제공됨. 야호!
+
 ---
 kingori
 
