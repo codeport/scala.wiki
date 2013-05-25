@@ -14,16 +14,48 @@
   * **스칼라 컴파일러는 스칼라의 value types을 자바의 primitive types로 변환시킬 수 있다**.
 
 ###5.2 Literals  
-* 리터럴은 생성되는 객체의 구조를 설명하는 간략한 방법이다 (ex: `1`, `"One"`, `(x: Int) => x + 1`
-> A literal is a way to write a constant value directly in code.  
+모든 기본값은 Literal로 나타낼 수 있다. Literal은 constant value를 코드에 직접쓰는 방법이다. 
+(ex: `1`, `"One"`, `(x: Int) => x + 1`
 
 * Integer literals  
     - Int, Long, Short, Byte 타입에 대한 리터럴
     - decimal, hexadecimal, octal 3가지 형식이 있다.
     - `0x`나 `0X`로 시작하면 hexadedemical이다.(16진수)
+```
+scala> val hex = 0x5
+hex: Int = 5
+scala> val hex2 = 0x00FF
+hex2: Int = 255
+scala> val magic = 0xcafebabe
+magic: Int = -889275714
+```
     - 0으로 시작하면 octal이다.(8진수)
+```
+scala> val oct = 035  // (35 octal is 29 decimal)
+oct: Int = 29
+scala> val nov = 0777
+nov: Int = 511
+scala> val dec = 0321
+dec: Int = 209
+```
     - 0이 아닌 숫자로 시작하면 demical이다.(10진수)
+```
+scala> val dec1 = 31
+dec1: Int = 31
+scala> val dec2 = 255
+dec2: Int = 255
+scala> val dec3 = 20
+dec3: Int = 20
+```
     - `L`이나 `l`으로 끝나면 Long이다.
+```
+scala> val prog = 0XCAFEBABEL
+prog: Long = 3405691582
+scala> val tower = 35L
+tower: Long = 35
+scala> val of = 31l
+of: Long = 31
+```
 * Floating point literals  
     - F나 f로 끝나면 Float고 그렇지 않으면 Double이다.
     - Double 리터럴에 D나 d를 붙힐 수 있다.
