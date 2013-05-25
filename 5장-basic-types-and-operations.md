@@ -64,6 +64,7 @@ res20: String = aSymbol
 * 모든 메서드는 오퍼레이터가 될 수 있다.
     - `s.indexOf('o')`에서 `indexOf`는 오퍼레이터가 아니지만 `s indexOf 'o'`에서 `indexOf`는 오퍼레이터다.
 * prefix/postfix 연잔사는 unary다. 피연산자를 하나만 받는다.
+* infix 연산자처럼 prefix 연산자는 메서드를 호출한다. 즉 `-2.0`은 `(2.0).unary_-`가 된다.
 * *의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
 
 ###5.4 Arithmetic operations
@@ -74,6 +75,12 @@ res20: String = aSymbol
 > res14: Double = -1.0
 
  * 부동 소수점에 % 연산자를 호출한 결과 값은 IEEE 754 표준에 정의된 remainder가 아니다. 그래서 정수 %(remainder) operator와 전혀 다른 결과가 나올 것이다.
+
+###5.5 Relational and logical operations
+
+###5.6 Bitwise operations
+
+###5.7 Object equality
 
 ---
 kingori
