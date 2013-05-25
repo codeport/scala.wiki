@@ -161,7 +161,7 @@ res30: Int = 4
 >   다만 Java Object에 직접 맵된 경우에만 적용된다(?)
 
 ### 5.8 Operator precedence and associativity
-
+* [OPERATOR PRECEDENCE](http://drypot.tumblr.com/post/11312083576/types-and-operations-operator-precedence)
 ### 5.9 Rich wrappers 
 implicit conversion을 이용한 다양한 rich wrapper가 제공됨. 야호!
 
