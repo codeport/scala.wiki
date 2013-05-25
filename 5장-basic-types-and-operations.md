@@ -7,24 +7,63 @@
 ###5.1 Some basic types  
 * integral types : Byte, Short, Int, Long, Char  
 * numeric types : integral types + Float, Double  
-* _scala_ 패키지와 _java_._lang_ 패키지는 스칼라 소스 파일에 자동으로 import되어 있다.  
+* 모든 타입은 `scala`패키지에 있다.
+* `scala` 패키지와 `java.lang` 패키지는 스칼라 소스 파일에 자동으로 import되어 있다.  
 * **스칼라 컴파일러는 스칼라의 value types을 자바의 primitive types로 변환시킬 수 있다**.
 
 ###5.2 Literals  
+* 리터럴은 생성되는 객체의 구조를 설명하는 간략한 방법이다 (ex: `1`, `"One"`, `(x: Int) => x + 1`
 > A literal is a way to write a constant value directly in code.  
 
 * Integer literals  
+    - Int, Long, Short, Byte 타입에 대한 리터럴
+    - decimal, hexadecimal, octal 3가지 형식이 있다.
+    - `0x`나 `0X`로 시작하면 hexadedemical이다.(16진수)
+    - 0으로 시작하면 octal이다.(8진수)
+    - 0이 아닌 숫자로 시작하면 demical이다.(10진수)
+    - `L`이나 `l`으로 끝나면 Long이다.
 * Floating point literals  
+    - F나 f로 끝나면 Float고 그렇지 않으면 Double이다.
+    - Double 리터럴에 D나 d를 붙힐 수 있다.
 * Character literals  
+    - 따옴표사이에 유니코드 문자로 표시함
+    - `'\101'`로 8진수나 `'\u0041'`처럼 16진수로 유니코드 표시가능
 * String literals  
+    - 쌍따옴표로 표시한다.
+    - 세 따옴표로 여러라인에 걸쳐서 표시할 수 있다.
+```scala
+println("""Welcome to Ultamix 3000.
+           Type "HELP" for help.""")
+```
+    - 중간에 공백을 제거하면 파이프와 `stripMargin`을 사용한다.
+```scala
+println("""|Welcome to Ultamix 3000.
+           |Type "HELP" for help.""".stripMargin)
+```
 * Symbol literals  
+    - 심볼리터럴은 `'ident`로 작성하고 여기서 `ident`는 알파벳이다.
+    - 이러한 리터럴은 `scala.Symbol`의 인스턴스와 매핑된다.
+    - `'cymbal`은 `Symbol("cymbal")`를 호출한다.
+```scala
+scala> val s = 'aSymbol
+s: Symbol = 'aSymbol
+scala> s.name
+res20: String = aSymbol
+```
+    - 같은 심볼리터럴을 두번 상용하면 같은 `Symbol`객체를 참조한다.
 * Boolean literals  
+    - `true`와 `false`가 있다.
 
 ###5.3 Operators are methods
 * prefix operators
 
     +, -, !, ~
 
+* `1 + 2`는 `(1).+(2)`이다.
+* 오퍼레이터 노테이션으로 여러 인자를 받으면 항상 괄호를 써야한다.
+* 모든 메서드는 오퍼레이터가 될 수 있다.
+    - `s.indexOf('o')`에서 `indexOf`는 오퍼레이터가 아니지만 `s indexOf 'o'`에서 `indexOf`는 오퍼레이터다.
+* prefix/postfix 연잔사는 unary다. 피연산자를 하나만 받는다.
 * *의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
 
 ###5.4 Arithmetic operations
