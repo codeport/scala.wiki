@@ -1,5 +1,5 @@
 ### drypot님의 한글 번역
-
+* [BASIC TYPES AND LITERALS](http://drypot.tumblr.com/post/11312038635/types-and-operations-basic-types-and-literals)
 * [OPERATORS](http://drypot.tumblr.com/post/11312059218/types-and-operations-operators)
 * [OPERATOR PRECEDENCE](http://drypot.tumblr.com/post/11312083576/types-and-operations-operator-precedence)
 * [RICH WRAPPERS](http://drypot.tumblr.com/post/11312113403/types-and-operations-rich-wrappers)
