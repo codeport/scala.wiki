@@ -59,9 +59,27 @@ of: Long = 31
 * Floating point literals  
     - F나 f로 끝나면 Float고 그렇지 않으면 Double이다.
     - Double 리터럴에 D나 d를 붙힐 수 있다.
+```
+scala> val big = 1.2345
+big: Double = 1.2345
+scala> val bigger = 1.2345e1
+bigger: Double = 12.345
+scala> val biggerStill = 123E45
+biggerStill: Double = 1.23E47
+scala> val little = 1.2345F
+little: Float = 1.2345
+scala> val littleBigger = 3e5f
+littleBigger: Float = 300000.0
+scala> val anotherDouble = 3e5
+anotherDouble: Double = 300000.0
+scala> val yetAnother = 3e5D
+yetAnother: Double = 300000.0
+```
 * Character literals  
     - 따옴표사이에 유니코드 문자로 표시함
     - `'\101'`로 8진수나 `'\u0041'`처럼 16진수로 유니코드 표시가능
+    - escape로 표현되는 몇몇 character가 있음
+      `val backslash = '\\'`
 * String literals  
     - 쌍따옴표로 표시한다.
     - 세 따옴표로 여러라인에 걸쳐서 표시할 수 있다.
@@ -84,7 +102,7 @@ s: Symbol = 'aSymbol
 scala> s.name
 res20: String = aSymbol
 ```
-    - 같은 심볼리터럴을 두번 상용하면 같은 `Symbol`객체를 참조한다.
+    - 같은 심볼리터럴을 두번 사용하면 같은 `Symbol`객체를 참조한다.
 * Boolean literals  
     - `true`와 `false`가 있다.
 
@@ -102,18 +120,27 @@ res20: String = aSymbol
 * *의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
 
 ###5.4 Arithmetic operations
+* 산술연산 메소드를 infix 형태로 실행 할수 있다.
+  더하기 (+), 빼기 (-), 곱하기 (*), 나누기 (/), 나머지 (%)
+  `%는 정수의 나누기로 구현`
 * IEEE 754 remainder
-
 > scala\> math.IEEEremainder(11.0 , 4.0)
-
 > res14: Double = -1.0
-
  * 부동 소수점에 % 연산자를 호출한 결과 값은 IEEE 754 표준에 정의된 remainder가 아니다. 그래서 정수 %(remainder) operator와 전혀 다른 결과가 나올 것이다.
 
 ###5.5 Relational and logical operations
 
 ###5.6 Bitwise operations
-
+```scala
+scala> 1 & 2 // 비트 AND
+res24: Int = 0
+scala> 1 | 2 // 비트 OR
+res25: Int = 3
+scala> 1 ˆ 3 // 비트 XOR
+res26: Int = 2
+scala> ~1 // 비트 Not 
+res27: Int = -2
+```
 ###5.7 Object equality
 
 ---
