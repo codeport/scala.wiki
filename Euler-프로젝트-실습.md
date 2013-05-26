@@ -3,6 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 06/02 (문제 7,8)
+* 이경건: [7](https://gist.github.com/hwiorn/5625534), [8](https://gist.github.com/hwiorn/5625656)
 
 ## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
