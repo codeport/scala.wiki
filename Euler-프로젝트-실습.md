@@ -2,7 +2,9 @@
 * [자바로 되어 있는 프로그램](http://nayuki.eigenstate.org/page/project-euler-solutions)을 스칼라로 포팅합니다.(직접 푸셔도 됩니다.)
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
-## 5/19 (문제 5,6)
+## 06/02 (문제 7,8)
+
+## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
 * 석종일: [5](https://gist.github.com/daclouds/e76635df14b020e54dcb), [6](https://gist.github.com/daclouds/49c16667ae43b7a84130)
 * 이경건: [5](https://gist.github.com/hwiorn/5582328), [6](https://gist.github.com/hwiorn/5582339)
@@ -14,7 +16,7 @@
 * 김대근: [5](https://github.com/dgkim84/project-euler/blob/master/src/main/scala/geekple/euler/p5/Main.scala), [6](https://github.com/dgkim84/project-euler/blob/master/src/main/scala/geekple/euler/p6/Main.scala)
 * 최병훈: [5](https://gist.github.com/mbc9news/5610416)
 
-## 5/5 (문제 3,4)
+## 05/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
 * 최정열: [3]
 (https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala), [4](https://github.com/myeesan/Euler-Project/blob/0b0c55e28a2acb53b63d82cf1bd458088993d5f4/src/Problem_04.scala)
@@ -27,7 +29,7 @@
 * 이경건: [3](https://gist.github.com/hwiorn/5518685), [4](https://gist.github.com/hwiorn/5518690)
 
 
-## 4/21 (문제 1,2)
+## 04/21 (문제 1,2)
 * 변정훈: [1](https://gist.github.com/outsideris/5425670) , [2](https://gist.github.com/outsideris/5425790)
 * 안세원: [1](https://gist.github.com/kingori/5397117) , [2](https://gist.github.com/kingori/5397395)
 * 석종일: [1](https://gist.github.com/daclouds/a5678aa4a0bd41aff07d) , [2](https://gist.github.com/daclouds/db0789c2d90dedf3483b)
