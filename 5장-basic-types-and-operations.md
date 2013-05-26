@@ -107,10 +107,6 @@ res20: String = aSymbol
     - `true`와 `false`가 있다.
 
 ###5.3 Operators are methods
-* prefix operators
-
-    +, -, !, ~
-
 * `1 + 2`는 `(1).+(2)`이다.
 * 오퍼레이터 노테이션으로 여러 인자를 받으면 항상 괄호를 써야한다.
 * 모든 메서드는 오퍼레이터가 될 수 있다.
@@ -118,7 +114,9 @@ res20: String = aSymbol
     - * . 빼고 호출하는 형태를 operator notation이라고 하나 봄. (pg 82, 중간 회색 박스)
 * prefix/postfix 연잔사는 unary다. 피연산자를 하나만 받는다.
 * infix 연산자처럼 prefix 연산자는 메서드를 호출한다. 즉 `-2.0`은 `(2.0).unary_-`가 된다.
-* *의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
+* prefix operators
+  +, -, !, ~
+  * `*`의 경우, unary_*를 정의한다고 해도 prefix operator notation으로 사용할 수 없다. prefix operator로 사용될 수 있는 네 가지 identifiers 중에 하나가 아니기 때문이다. 만약에 *p 처럼 호출하려고 한다면 Scala는 이것을 *.p 처럼 해석할 것이지만 그것은 당신이 생각했던 결과는 아닐 것이다.
 * infix: 객체와 매개변수 사이에 메서드가 위치. ex) 3.+(4)
 * prefix: 호출 객체 앞에 메서드가 위치. +, -, !, ~ 만 쓸 수 있음. ex) -7 -> 7.unary_-
 * postfix: 객체 뒤에 메서드가 위치. ex) 7 toLong   <- 이건 형태만 보면 인자 없는 infix랑 같지 않나? 설명도 그렇게 나온 듯.
