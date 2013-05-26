@@ -7,7 +7,7 @@
 ###5.1 Some basic types  
 * integral types : Byte, Short, Int, Long, Char  
 * numeric types : integral types + Float, Double
-* java.long 패키지의 String을 제외한 모든 타입은 `scala`패키지에 있다.
+* java.lang 패키지의 String을 제외한 모든 타입은 `scala`패키지에 있다.
   * Int는 scala.Int
 * `scala` 패키지와 `java.lang` 패키지는 스칼라 소스 파일에 자동으로 import되여서 간단하게 Int만 사용 가능.  
 * 스칼라의 기본 타입은 Java의 타입과 범위가 똑같다.
