@@ -3,6 +3,7 @@
 
 - [스칼라 그룹스](http://groups.google.com/group/scala-korea)에서 활동하고 있습니다.
 - [[스칼라 입문 자료]]
+- [[블로그]]
 - [[번역자료]]
 
 
