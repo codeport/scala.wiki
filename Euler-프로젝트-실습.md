@@ -4,6 +4,7 @@
 
 ## 06/02 (문제 7,8)
 * 이경건: [7](https://gist.github.com/hwiorn/5625534), [8](https://gist.github.com/hwiorn/5625656)
+* 최병훈: [7](https://gist.github.com/mbc9news/5679725), [8](https://gist.github.com/mbc9news/5682983)
 
 ## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
