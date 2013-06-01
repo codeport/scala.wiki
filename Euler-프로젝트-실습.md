@@ -9,6 +9,7 @@
 * 현대원: [7](https://gist.github.com/dimdim2/5690161), [8](https://gist.github.com/dimdim2/5690166)
 * 이승우: [7](https://gist.github.com/asbubam/5690764) 
 * 변정훈: [7](https://gist.github.com/outsideris/5691126), [8](https://gist.github.com/outsideris/5691129)
+* 김정우: [7](https://github.com/miracle0k/euler/blob/master/app/euler/P007.scala), [8](https://github.com/miracle0k/euler/blob/master/app/euler/P008.scala),[Spec](https://github.com/miracle0k/euler/tree/master/test/euler) 
 
 ## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
