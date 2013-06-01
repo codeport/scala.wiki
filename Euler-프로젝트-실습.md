@@ -8,6 +8,7 @@
 * 최정열: [7](https://github.com/myeesan/Euler-Project/blob/90e354bfa6f80a9fb57ed8e666728fa4674f2a61/src/Problem_07.scala), [8](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_08_v2.scala)
 * 현대원: [7](https://gist.github.com/dimdim2/5690161), [8](https://gist.github.com/dimdim2/5690166)
 * 이승우: [7](https://gist.github.com/asbubam/5690764) 
+* 변정훈: [7](https://gist.github.com/outsideris/5691126), [8](https://gist.github.com/outsideris/5691129)
 
 ## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
