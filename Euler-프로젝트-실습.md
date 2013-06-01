@@ -5,7 +5,7 @@
 ## 06/02 (문제 7,8)
 * 이경건: [7](https://gist.github.com/hwiorn/5625534), [8](https://gist.github.com/hwiorn/5625656)
 * 최병훈: [7](https://gist.github.com/mbc9news/5679725), [8](https://gist.github.com/mbc9news/5682983)
-* 최정열: [7](https://github.com/myeesan/Euler-Project/blob/90e354bfa6f80a9fb57ed8e666728fa4674f2a61/src/Problem_07.scala)
+* 최정열: [7](https://github.com/myeesan/Euler-Project/blob/90e354bfa6f80a9fb57ed8e666728fa4674f2a61/src/Problem_07.scala), [8](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_08_v2.scala)
 * 현대원: [7](https://gist.github.com/dimdim2/5690161), [8](https://gist.github.com/dimdim2/5690166)
 
 ## 05/19 (문제 5,6)
