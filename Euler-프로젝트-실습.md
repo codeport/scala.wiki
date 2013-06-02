@@ -10,6 +10,7 @@
 * 이승우: [7](https://gist.github.com/asbubam/5690764), [8](https://gist.github.com/asbubam/5692238)
 * 변정훈: [7](https://gist.github.com/outsideris/5691126), [8](https://gist.github.com/outsideris/5691129)
 * 김정우: [7](https://github.com/miracle0k/euler/blob/master/app/euler/P007.scala), [8](https://github.com/miracle0k/euler/blob/master/app/euler/P008.scala),[Spec](https://github.com/miracle0k/euler/tree/master/test/euler) 
+* 석종일: [7](https://gist.github.com/daclouds/67b184fdb1b1a36bd181), [8](https://gist.github.com/daclouds/d19725c2bfa08c7b049f)
 
 ## 05/19 (문제 5,6)
 * 이승우: [5](https://gist.github.com/asbubam/5562675), [6](https://gist.github.com/asbubam/5562691)
