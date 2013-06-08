@@ -109,7 +109,15 @@ Iteration 1
 Iteration 2
 Iteration 3
 ```
-   
+* 스칼라에서 정수를 반복하는 일반적인 방법.
+
+```scala
+// Not common in Scala....
+for (i <- 0 to filesHere.length - 1)
+  println(filesHere(i))
+```
+* 스칼라에서는 켈럭션에서 직접 반복을 할 수 있기 때문에 거의 사용되지 않는 방법
+
 * Filtering  
     * for문 안에 if절을 넣어 필터링을 할 수 있다.  
     * for문은 표현식.(타입을 가진 콜렉션이 결과값으로 나오기 때문)
