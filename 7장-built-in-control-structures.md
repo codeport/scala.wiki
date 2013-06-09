@@ -22,7 +22,7 @@ val filename =
   else "default.txt"
 ```
 
-* val을 사용하면 좋다.
+* var보다 val을 사용하면 좋은점.
     * 자바의 final변수처럼 사용할 수 있다.  
     * 등식추론에 더 도움이 된다. ["equational reasoning"](http://www.haskell.org/haskellwiki/Equational_reasoning_examples)  
     * 읽기도 쉽고 리팩토링하기도 쉽다.
