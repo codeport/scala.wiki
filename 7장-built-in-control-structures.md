@@ -140,7 +140,6 @@ for (
   if file.getName.endsWith(".scala")
 ) println(file)
 ```
-
     * _질문:  && 로 덧붙이는 것이랑 if 를 여러개 붙이는 것이랑 차이가 있을까?_ -> 별 차이 없는 듯 한데.
 
 ```
@@ -164,7 +163,6 @@ def grep(pattern: String) =
   ) println(file + ": " + line.trim)
 grep(".*gcd.*")
 ```
-
     * `{}`를 `()`대신 쓸 수도 있다.(`{}`를 쓰면 `;`을 안써도 된다.)  
 
 * Mid-stream variable bindings  
@@ -196,7 +194,6 @@ def scalaFiles =
     if file.getName.endsWith(".scala")
   } yield file
 ```
-
     * [yield에 대한 토론](http://stackoverflow.com/questions/1052476/can-someone-explain-scalas-yield)  
 
 ### 7.4 Exception handling with try expressions   
@@ -220,7 +217,6 @@ try {
   case ex: IOException => //Handle other I/O error
 }
 ```
-
     * 스칼라는 throws 절에서 checked exception를 잡거나 선언하도록 하지 않는다. 필요하다면 `@throws` 어노테이션으러 선언할 수 있다.
 * `filnally`로 구문이 종료되는 것과 상관없이 항상 수행되어야 하는 코드를 처리한다. 자바랑 다를 바 없는 듯. 9.4절에 나오는 loan pattern을 고려할 수 있다고 함.
 * 예외가 던져졌는데 catch되지 앟으면 표현식의 결과값은 없다.
