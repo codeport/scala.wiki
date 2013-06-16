@@ -6,7 +6,7 @@
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
 * 최병훈: [9](https://gist.github.com/mbc9news/5763118), [10](https://gist.github.com/mbc9news/5778401)
 * 최정열: [9](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_09.scala), [10](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_10_v2.scala)
-* 이동욱: [9](https://gist.github.com/nephilim/5790274)
+* 이동욱: [9](https://gist.github.com/nephilim/5790274), [10](https://gist.github.com/nephilim/5790470)
 * 변정훈: [9](https://gist.github.com/outsideris/5790277)
 * 정대원: [10](https://gist.github.com/daewon/5790362)
 
