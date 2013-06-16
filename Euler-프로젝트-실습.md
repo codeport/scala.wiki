@@ -8,6 +8,7 @@
 * 최정열: [9](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_09.scala), [10](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_10_v2.scala)
 * 이동욱: [9](https://gist.github.com/nephilim/5790274)
 * 변정훈: [9](https://gist.github.com/outsideris/5790277)
+* 정대원: [10](https://gist.github.com/daewon/5790362)
 
 ## 06/02 (문제 7,8)
 * 이경건: [7](https://gist.github.com/hwiorn/5625534), [8](https://gist.github.com/hwiorn/5625656)
