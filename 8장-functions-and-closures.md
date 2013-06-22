@@ -1,8 +1,11 @@
 * 프로그램이 커지면 코드를 함수로 분리한다.
 * scala는 자바의 method 외에 function 내부의 function, function 리터럴, function value도 제공함.
+  - 질문: function literal 이란? (전에 들은 것 같은데 까먹었..; )
 
 ### 8.1 Methods
-* 객체의 멤버로 정의된 함수를 메서드라고 부른다.
+* 객체의 멤버로 정의된 함수를 *메서드*라고 부른다.
+  - 질문: 왜 클래스에 정의된 함수라고 하지않고 "객체의 멤버로 정의된" 이라고 할까요?
+
 ```scala
 import scala.io.Source
 
@@ -13,7 +16,7 @@ object LongLines {
       processLine(filename, width, line)
   }
   private def processLine(filename: String, width: Int, line: String) {
-    if (line.lenght > width)
+    if (line.length > width)
       println(filename + ": " + line.trim)
   }
 }
@@ -27,7 +30,7 @@ object LongLines {
 ```scala
 def processFile(filename: String, width: Int) {
   def processLine(filename: String, width: Int, line: String) {
-    if (line.lenght > width)
+    if (line.length > width)
       println(filename + ": " + line.trim)
   }
 
@@ -38,10 +41,11 @@ def processFile(filename: String, width: Int) {
 }
 ```
 * local function은 enclosing function 의 parameter에도 접근할 수 있음.
+  - 질문: 이 예제에서는 processLine 이 `local function` 이고 processFile 에서 processLine 에 정의된 line 이라는 parameter 를 사용한 것을 말하는 건가요? 'ㅁ'
 
 ### 8.3 First-class functions
-* 스칼라에른 first-class 함수가 있다.함수를 정의하고 호출하고 이름을 주지 않고 리터럴로 작성해서 값으로 전달할 수 있다.
-* function literal은 클래스로 컴파일되고 런타임시에 function value가 된다.함수리터럴과 함수값의 차이는 소스코드에 존재하는냐 런타임시의 객체로 존재하느냐의 차이이다
+* 스칼라에는 first-class 함수가 있다.함수를 정의하고 호출하고 이름을 주지 않고 리터럴로 작성해서 값으로 전달할 수 있다.
+* function literal은 클래스로 컴파일되고 런타임시에 function value가 된다. function literal 과 function value 의 차이는 소스코드에 존재하는냐, 런타임시에 객체로 존재하느냐의 차이이다.
 ```scala
 (x: Int) => x + 1
 ```
