@@ -41,7 +41,6 @@ def processFile(filename: String, width: Int) {
 }
 ```
 * local function은 enclosing function 의 parameter에도 접근할 수 있음.
-  - 질문: 이 예제에서는 processLine 이 `local function` 이고 processFile 에서 processLine 에 정의된 line 이라는 parameter 를 사용한 것을 말하는 건가요? 'ㅁ'
 
 ### 8.3 First-class functions
 * 스칼라에는 first-class 함수가 있다.함수를 정의하고 호출하고 이름을 주지 않고 리터럴로 작성해서 값으로 전달할 수 있다.
