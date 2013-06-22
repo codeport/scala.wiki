@@ -1,6 +1,5 @@
 * 프로그램이 커지면 코드를 함수로 분리한다.
 * scala는 자바의 method 외에 function 내부의 function, function 리터럴, function value도 제공함.
-  - 질문: function literal 이란? (전에 들은 것 같은데 까먹었..; )
 
 ### 8.1 Methods
 * 객체의 멤버로 정의된 함수를 *메서드*라고 부른다.
