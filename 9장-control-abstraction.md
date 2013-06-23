@@ -1,5 +1,5 @@
 ### 9.1 Reducing code duplication
-* 함수을 해부해 보면
+* 함수를 해부해 보면
     * 공통부분: 해당 함수를 호출할 때 매번 같은 부분. 즉, 함수의 바디
     * 비공통부분: 함수호출마다 달라질 수 있는 부분. _function value_를 인자로 받을 경우, 이 _function value_를 비공통부분으로 볼 수 있음. 
 * **higher-order function**: 함수를 매개변수로 갖는 함수.
