@@ -80,7 +80,7 @@ someNumbers.foreach(println _) // _ as placeholder for entire parameter list -> 
 ```
 * **partially applied function**: function이 요구하는 모든 인자를 전달하지 않고 일부 혹은 아무 인자도 전달하지 않은 표현식
 ```scala
-scala> def sum(a: Int, b: Int: c: Int) = a + b + c
+scala> def sum(a: Int, b: Int, c: Int) = a + b + c
 sum: (a: Int, b: Int, c: Int)Int
 scala> val a = sum _
 a: (Int, Int, Int) => Int = <function3>
