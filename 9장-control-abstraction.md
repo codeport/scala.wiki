@@ -92,7 +92,9 @@ scala> b { _ * 2 }
 res10: Int = 6
 
 def curr_a( param1: Int)(op: Int => Int ) = { op(param1) }
-scala> curr_a(3) {  _ * 2 }
+scala> curr_a(3) {  
+| _ * 2 
+| }
 res11: Int = 6
 scala> curr_a(3) { x => x * 2 }
 res12: Int = 6
