@@ -142,7 +142,9 @@ res24: () => Boolean = <function0>
 scala> noByName( () => true )()
 res25: Boolean = true
 ```
-* 참고 <http://daily-scala.blogspot.com/2009/12/by-name-parameter-to-function.html>
+* 참고 
+    - <http://daily-scala.blogspot.com/2009/12/by-name-parameter-to-function.html>
+    - [Scala : By-Name Parameters & Repeated Parameters](http://blog.geekple.com/2012/05/30/scala-by-name-parameters-repeated-parameters/)
 * by name parameter는 function을 넘기기 때문에 나중에 evalution되는 이점을 활용할 수 있음.
 
 ### 9.6 Conclusion
