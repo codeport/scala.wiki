@@ -113,7 +113,7 @@ someNumbers.foreach(println) //function이 들어가야만 하는 위치에서�
 
 ### 8.8 Special function call forms
 * **Repeated parameters**
-    * java의 가변인자(_var args_)와 동일한 의미.
+    * java의 가변인자( _var args_ )와 동일한 의미.
     * 마지막 파라미터가 여러개일수 있다는 의미로 타입뒤에 `*`를 써준다. `def echo(args: String*) = body`
     * _repeated parameter_의 타입은 선언된 타입의 배열이 되지만 배열로 파라미터를 전달할 수는 없다. 배열로 전달하려면 `echo(arr: _*)`처럼 `_*`를 사용해야 한다.
 * Named arguments
