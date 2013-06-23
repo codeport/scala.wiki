@@ -2,6 +2,8 @@
 * [자바로 되어 있는 프로그램](http://nayuki.eigenstate.org/page/project-euler-solutions)을 스칼라로 포팅합니다.(직접 푸셔도 됩니다.)
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
+## 06/30 (문제 11,12)
+
 ## 06/16 (문제 9,10)
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
 * 최병훈: [9](https://gist.github.com/mbc9news/5763118), [10](https://gist.github.com/mbc9news/5778401)
