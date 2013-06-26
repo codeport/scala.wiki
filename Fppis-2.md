@@ -1,6 +1,9 @@
-Week 1
-------
 
-Week 2
-------
+# Week 1
+
+## Programming Paradigms
+
+
+
+# Week 2
 
