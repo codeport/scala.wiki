@@ -3,15 +3,19 @@
 
 -------
 # Week 1
+
 ## Programming Paradigms
+
 ### Programming Paradigms
 ### Review : Imperative programming
 ### Imperative Programs and Computers
 ### Scaling Up
 
 
-## elements of Programming
+## Elements of Programming
+
 ## Evaluation Strategies and Termination
+
 ## Conditional and Value Definitions
 
 
