@@ -4,7 +4,7 @@
 - [스칼라 그룹스](http://groups.google.com/group/scala-korea)에서 활동하고 있습니다.
 - [[스칼라 입문 자료]]
 - [[번역자료]]
-- [[PFPPiS]]
+- [[FPPiS 2]]
 
 스터디 일정 
 ----------
