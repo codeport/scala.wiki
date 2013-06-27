@@ -64,9 +64,9 @@ loop 부분 참고
 프로젝트 구조를 생성하는 [스크립트](https://github.com/unlimitedfocus/progfun-review/blob/master/bin/sbtmkdirs.sh)
 
 ### local function
-내부적으로만 사용되는 함수를 다른 함수 내부에 포함시킬 수 있음
+내부적으로만 사용되는 함수를 다른 함수 내부에 포함시킬 수 있음.
+
 1. [local function을 사용하지 않은 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot.scala)
 1. [local function을 활용한 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot2.scala)
-
 
 # Week 2
