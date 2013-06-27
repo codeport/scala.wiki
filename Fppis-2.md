@@ -57,7 +57,6 @@ loop 부분 참고
 * 몇 가지 제약 때문에 accumulator 역할을 하는 파라미터가 필요할수도 있다.
 * 반드시 리턴타입을 명시해야함
 * @tailrec 어노테이션으로 확인 가능
-
 * [GCD](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/GCD.scala)
 * [tailrec을 사용하는 factorial](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/Factorial.scala)
 
