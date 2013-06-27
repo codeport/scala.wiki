@@ -31,14 +31,14 @@ loop 부분 참고
 * val - 값이 할당 되는 순간 고정
 
 ### call by value(CBV) vs call by name(CBN)
-▶ the reduced expression consists of pure functions, and
-▶ both evaluations terminate.
+1. the reduced expression consists of pure functions, and
+1. both evaluations terminate.
 펑션의 파라미터(parameters)로 인자(arguments)를 넘길 때, CBV는 값으로 전달되고 CBN은 실제 함수가 사용되는 부분에서 evaluation 되는 차이가 있다.
 
 ### Evaluation of Function Applications
 1. 좌에서 우로 인자의 값을 evaluate
-2. 펑션의 우측(인자값들)을 동시에 펑션(function application)으로 치환
-3. 함수의 형식파라미터를 실제 인자(arguement)로 치환
+1. 펑션의 우측(인자값들)을 동시에 펑션(function application)으로 치환
+1. 함수의 형식파라미터를 실제 인자(arguement)로 치환
 
 ### block lexical scope
 자바스크립트를 제외한 언어는 모두 비슷한 것 같다. 스칼라도 마찬가지
@@ -58,16 +58,16 @@ loop 부분 참고
 * 반드시 리턴타입을 명시해야함
 * @tailrec 어노테이션으로 확인 가능
 
-[GCD](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/GCD.scala)
-[tailrec을 사용하는 factorial](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/Factorial.scala)
+* [GCD](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/GCD.scala)
+* [tailrec을 사용하는 factorial](https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/Factorial.scala)
 
 ### sbt
 프로젝트 구조를 생성하는 [스크립트](https://github.com/unlimitedfocus/progfun-review/blob/master/bin/sbtmkdirs.sh)
 
 ### local function
 내부적으로만 사용되는 함수를 다른 함수 내부에 포함시킬 수 있음
-[local function을 사용하지 않은 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot.scala)
-[local function을 활용한 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot2.scala)
+1. [local function을 사용하지 않은 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot.scala)
+1. [local function을 활용한 SqureRoot 코드] (https://github.com/unlimitedfocus/progfun-review/blob/master/week1/src/main/scala/SquareRoot2.scala)
 
 
 # Week 2
