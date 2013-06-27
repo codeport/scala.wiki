@@ -19,11 +19,11 @@ boolean 타입의 조건절
 
 ### Substution Model
 람다계산식 (Lambda Calculus) 와 관계됨. 문제를 추상적 거시적으로 볼 수 있도록 한다.
-'''
+```
 def f(x1,...,xn) = B; ... f(v1,..., vn)
 then
 def f(x1,...,xn) = B; ... [v1/x1,...,vn/xn]B
-'''
+```
 
 ### def vs val
 loop 부분 참고
@@ -42,7 +42,7 @@ loop 부분 참고
 
 ### block lexical scope
 자바스크립트를 제외한 언어는 모두 비슷한 것 같다. 스칼라도 마찬가지
-'''scala
+```scala
   val x = 0
   
   def f(y: Int) = y + 1
@@ -50,7 +50,7 @@ loop 부분 참고
   val result = {
     val x = f(3); x * x
   } + x
-'''
+```
 
 ### tail recursion 
 함수의 바디를 재활용하여 힙에 지속적으로 스택이 쌓이지 않도록 한다.
