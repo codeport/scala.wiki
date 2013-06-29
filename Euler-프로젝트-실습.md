@@ -3,7 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 06/30 (문제 11,12)
-* 최병훈: [11](https://gist.github.com/mbc9news/5881598), [10](https://gist.github.com/mbc9news/5881599)
+* 최병훈: [11](https://gist.github.com/mbc9news/5881598), [12](https://gist.github.com/mbc9news/5881599)
 
 ## 06/16 (문제 9,10)
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
