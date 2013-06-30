@@ -10,6 +10,7 @@
 * 박창우: [11](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec020.scala#L9)
 * 최정열: [11](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_11.scala), [12](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_12.scala)
 * 변정훈: [12](https://gist.github.com/outsideris/5893384)
+* 이동욱: [11](https://gist.github.com/nephilim/90c2ad83e01242d623e5)
 
 ## 06/16 (문제 9,10)
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
