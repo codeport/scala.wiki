@@ -8,6 +8,7 @@
 * 현대원: [11](https://gist.github.com/dimdim2/5891493), [12](https://gist.github.com/dimdim2/5891497)
 * 이승우: [12](https://gist.github.com/asbubam/5892974)
 * 박창우: [11](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec020.scala#L9)
+* 최정열: [11](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_11.scala), [12](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_12.scala_
 
 ## 06/16 (문제 9,10)
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
