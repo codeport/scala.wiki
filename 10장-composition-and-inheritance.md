@@ -1,6 +1,3 @@
-***
-***kingori***
-
 ### 10.1
 
 10장 예제는 text layout framework임. 
@@ -10,9 +7,11 @@ combinator: elements를 엮어 새로운 element 를 생성하는 opertaor
 ### 10.2
 
 abstract type은 class 앞에 keyword abstract를 붙임
-
-    abstract class Element {}
-
+````scala
+abstract class Element {
+    def contents: Array[String]
+}
+````
 java와 달리 abstract method 앞에 abstract keyword가 필요없음. body가 없다면 abstract method 임. cf. concrete method
 
     scala> class A { def abc: Int }
