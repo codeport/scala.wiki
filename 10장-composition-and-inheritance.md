@@ -118,12 +118,32 @@ class ArrayElement(
 ````
 parametric field: combine parameter and field. 생성자에 val/var 명시하는 내용.
 private, protected, override를 parameteric field에 붙일 수 있음.
+````
+class Cat {
+  val dangerous = false
+}
+class Tiger(
+  override val dangerous: Boolean,
+  private var age: Int
+) extends Cat
+````
+````
+class Tiger(param1: Boolean, param2: Int) extends Cat {
+  override val dangerous = param1
+  private var age = param2
+}
+````
 
-### 10.7
-
+### 10.7 Invoking superclass constructors
+````
+class LineElement(s: String) extends ArrayElement(Array(s)) {
+  override def width = s.length
+  override def height = 1
+}
+````
 superclass의 생성자 호출 시 extends class명 뒤에 param을 넘기면 됨
 
-    class B(s: String, ... ) extends A(Array(s)) {... }
+![10.2](https://dl.dropboxusercontent.com/u/12966704/static/scala_pis2nd/10.2.png)
 
 ### 10.8
 
