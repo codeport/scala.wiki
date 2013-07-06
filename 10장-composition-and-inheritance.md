@@ -1,10 +1,25 @@
-### 10.1
+* 구성(composition)은 클래스가 작업을 실행하는 다른 클래스에 대한 참조를 가지고 있는 것을 의미한다.
+* 상속(inheritance)은 슈퍼클래스와 하위클래스의 관계를 의미한다.
 
-10장 예제는 text layout framework임. 
+### 10.1 A two-dimensional layout library
+* 2차원 레이아웃 요소를 만드는 라이브러리(text layout framework) 예제
+* 편의를 위해서 팩토리 메서드 생성
+```scala
+elem(s: String): Element
+```
+다음과 같이 사용
+```scala
+val column1 = elem("hello") above elem("***")
+val column2 = elem("***") above elem("hello")
+column1 beside column2
+```
+```shell
+hello  ***
+ ***  world
+```
+* combinator: elements를 엮어 새로운 element 를 생성하는 opertaor
 
-combinator: elements를 엮어 새로운 element 를 생성하는 opertaor
-
-### 10.2
+### 10.2 Abstract classes
 
 abstract type은 class 앞에 keyword abstract를 붙임
 ````scala
