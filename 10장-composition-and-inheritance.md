@@ -81,28 +81,41 @@ parameterless method로 정의되어 있지 않은 메서드라도 argument가 �
     println() // has side-effect. specify ()
 
 
-###10.4
+###10.4 Extending classes
 
 클래스 확장 시 extends. java와 동일. scala의 AnyRef는 java의 Object에 해당. 
+````
+class ArrayElement(conts: Array[String]) extends Element {
+          def contents: Array[String] = conts
+}
+````
+![Figure 10.1 · Class diagram for ArrayElement.](https://dl.dropboxusercontent.com/u/12966704/static/scala_pis2nd/10.1.png)
 
 상속
 * 상위클래스의 모든 멤버를 상속하지만
 * private 은 상속되지 않으며
 * 같은 이름, 매개변수를 가진 멤버는 상속되지 않음 (overriding & implementation)
-
 * subtyping: superclass 위치엔 subclass의 값이 들어갈 수 있음
 
-### 10.5
+### 10.5 Overriding methods and fields
 
 java와 달리 scala의 field와 method는 동일한 namespace에 위치함. 따라서 parameterless method를 field로 overriding할 수 있음(헉!) 또한 method와 field가 같은 이름을 가질 수 없음.
-
+````
+class ArrayElement(conts: Array[String]) extends Element {
+          val contents: Array[String] = conts
+}
+````
 namespace
 * java: field, method, type, package
 * scala: values(field, method, package, singleton object) , type (class, trait)
     * singleton object의 이름과 class 이름은 서로 다른 namespace를 가지므로 서로 관련이 없나보군!
 
-### 10.6
-
+### 10.6 Defining parametric fields
+````
+class ArrayElement(
+          val contents: Array[String]
+) extends Element
+````
 parametric field: combine parameter and field. 생성자에 val/var 명시하는 내용.
 private, protected, override를 parameteric field에 붙일 수 있음.
 
