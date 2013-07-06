@@ -20,57 +20,57 @@ hello  ***
 * combinator: elements를 엮어 새로운 element 를 생성하는 opertaor
 
 ### 10.2 Abstract classes
-
-abstract type은 class 앞에 keyword abstract를 붙임
+* 추상클래스에는 `abstract`키워드를 붙임
 ````scala
 abstract class Element {
-    def contents: Array[String]
+  def contents: Array[String]
 }
 ````
-java와 달리 abstract method 앞에 abstract keyword가 필요없음. body가 없다면 abstract method 임. cf. concrete method
-
-    scala> class A { def abc: Int }
-    <console>:7: error: class A needs to be abstract, since method abc is not defined
-       class A { def abc: Int }
-             ^
-    scala> abstract class A { def abc: Int }
-    defined class A   
-
+* java와 달리 abstract method 앞에 abstract keyword가 필요없음. body가 없다면 abstract method 임.
+* 구현부를 가진 메서드는 concrete method
+```scala
+scala> class A { def abc: Int }
+<console>:7: error: class A needs to be abstract, since method abc is not defined
+  class A { def abc: Int }
+        ^
+scala> abstract class A { def abc: Int }
+defined class A   
+```
 ***definition vs. declaration*** : signature를 명시했다면 선언(declaration), 내용이 정의되었다면 정의(definition). abstract method는 선언만 있다고 정의는 없는 경우.
 
-### 10.3
-
-* parameterless method: () 도 명시하지 않은 method. 
+### 10.3 Defining parameterless methods
+* parameterless method: `()`도 명시하지 않은 method. 
     * 매개변수를 갖지 않으며, 객체의 상태를 변경하지 않는 메서드의 경우에 권장하는 convention.
     * uniform access principle을 지원: 속성을 필드로 구현하건 메서드로 구현하건 클라이언트 코드는 영향을 받지 않아야 함. -> 즉, 마치 field처럼 보이는 method라는 것인가? java였다면 method라면 () 를 붙이고, 아니라면 그냥 썼어야.
-* empty-paren method: () 를 명시한 method
+* empty-paren method: `()`를 명시한 method
 
-parameterless method 메서드를 호출할 때 뒤에 () 를 붙이니 오류남. 그래서 uniform access principle을 지원한다는 것인가 봄.
-
-    class A  { def height: Int = "123".length
-               def height2(): Int = "123".length
-               val height3: Int = "123".length 
-     }
-
-    scala> val b =new A
-    b: A = A@1532075
-    scala> b.height2
-    res39: Int = 3
-    scala> b.height2()
-    res40: Int = 3
-    scala> b.height3
-    res41: Int = 3
-    scala> b.height3()
-    <console>:10: error: Int does not take parameters
-                  b.height3()
-                           ^
-    scala> b.height
-    res44: Int = 3
-    scala> b.height()
-    <console>:10: error: Int does not take parameters
-                  b.height()
-                          ^
-
+parameterless method 메서드를 호출할 때 뒤에 `()`를 붙이니 오류남. 그래서 uniform access principle을 지원한다는 것인가 봄.
+```scala
+class A  { def height: Int = "123".length
+           def height2(): Int = "123".length
+           val height3: Int = "123".length 
+ }
+```
+```scala
+scala> val b =new A
+b: A = A@1532075
+scala> b.height2
+res39: Int = 3
+scala> b.height2()
+res40: Int = 3
+scala> b.height3
+res41: Int = 3
+scala> b.height3()
+<console>:10: error: Int does not take parameters
+              b.height3()
+                       ^
+scala> b.height
+res44: Int = 3
+scala> b.height()
+<console>:10: error: Int does not take parameters
+              b.height()
+                      ^
+```
 parameterless method와 field는 사용하는 방법은 동일하지만, 실행속도 측면에선 차이가 있음. 당연히 method는 매 호출마다 evaluation이 되어야 하니. 대신 field는 메모리를 차지함.
 
 parameterless method로 정의되어 있지 않은 메서드라도 argument가 없다면 () 를 생략할 수 있으므로 uniform access principle을 준수할 수 있음. `ex) new String("aaa").length`
