@@ -231,13 +231,6 @@ class ArrayElement extends Element {
 fragile base class 문제를 겪지 않으려면 inheritance보다는 composition을 사용하자. 
 
 ### 10.12 Implementing above, beside, and toString
-
-scala의 array는 scala.Seq 의 인스턴스로 변환됨. 이 클래스는 sequence-like 자료구조를 표현함. 
-
-for 문 안에서 tuple을 다룰 때
-
-    for( (line1, line2) <- Array(1,2,3) zip Array("a","b") ) yield line1 + line2
-
 ````
 abstract class Element {
     def contents: Array[String]
@@ -255,6 +248,13 @@ abstract class Element {
     override def toString = contents mkString "\n"
   }
 ````
+
+scala의 array는 scala.Seq 의 인스턴스로 변환됨. 이 클래스는 sequence-like 자료구조를 표현함. 
+
+for 문 안에서 tuple을 다룰 때
+
+    for( (line1, line2) <- Array(1,2,3) zip Array("a","b") ) yield line1 + line2
+
 ### 10.13 Defining a factory object
 
 factory method를 만드는 일반적인 방법: companion object를 이용. 
