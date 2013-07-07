@@ -164,8 +164,57 @@ superclass의 생성자 호출 시 extends class명 뒤에 param을 넘기면 �
 override를 강제함으로써 fragile base class 문제를 일으키는 accidental overrides 현상을 방지할 수 있음. 
 
 ### 10.9 Polymorphism and dynamic binding
+````
+class UniformElement(
+  ch: Char,
+  override val width: Int,
+  override val height: Int
+) extends Element {
+  private val line = ch.toString * width
+  def contents = Array.fill(height)(line)
+}
 
-polymorphism에서 메서드 호출과 표현식은 동적 바인딩 됨. 즉, runtime에 어떤 클래스의 기능이 호출될 지 결정됨. 
+// polymorphism...
+val e1: Element = new ArrayElement(Array("hello", "world"))
+val ae: ArrayElement = new LineElement("hello")
+val e2: Element = ae
+val e3: Element = new UniformElement('x', 2, 3)
+````
+
+polymorphism에서 메서드 호출과 표현식은 동적 바인딩 됨. 즉, runtime에 어떤 클래스의 기능이 호출될 지 결정됨.
+
+````
+abstract class Element {
+  def demo() {
+    println("Element's implementation invoked")
+  }
+}
+
+class ArrayElement extends Element {
+  override def demo() {
+    println("ArrayElement's implementation invoked")
+  }
+}
+class LineElement extends ArrayElement {
+  override def demo() {
+     println("LineElement's implementation invoked")
+  }
+}
+// UniformElement inherits Element’s demo
+class UniformElement extends Element
+
+// Dynamic binding
+def invokeDemo(e: Element) {
+  e.demo()
+}
+
+scala> invokeDemo(new ArrayElement)
+ArrayElement's implementation invoked
+scala> invokeDemo(new LineElement)
+LineElement's implementation invoked
+scala> invokeDemo(new UniformElement)
+Element's implementation invoked
+````
 
 ### 10.10 Declaring final members
 
