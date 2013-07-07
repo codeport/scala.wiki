@@ -4,30 +4,38 @@
 ### 10.1 A two-dimensional layout library
 * 2차원 레이아웃 요소를 만드는 라이브러리(text layout framework) 예제
 * 편의를 위해서 팩토리 메서드 생성
+
 ```scala
 elem(s: String): Element
 ```
+
 다음과 같이 사용
+
 ```scala
 val column1 = elem("hello") above elem("***")
 val column2 = elem("***") above elem("hello")
 column1 beside column2
 ```
+
 ```shell
 hello  ***
  ***  world
 ```
+
 * combinator: elements를 엮어 새로운 element 를 생성하는 opertaor
 
 ### 10.2 Abstract classes
 * 추상클래스에는 `abstract`키워드를 붙임
-````scala
+
+```scala
 abstract class Element {
   def contents: Array[String]
 }
-````
+```
+
 * java와 달리 abstract method 앞에 abstract keyword가 필요없음. body가 없다면 abstract method 임.
 * 구현부를 가진 메서드는 concrete method
+
 ```scala
 scala> class A { def abc: Int }
 <console>:7: error: class A needs to be abstract, since method abc is not defined
@@ -36,6 +44,7 @@ scala> class A { def abc: Int }
 scala> abstract class A { def abc: Int }
 defined class A   
 ```
+
 ***definition vs. declaration*** : signature를 명시했다면 선언(declaration), 내용이 정의되었다면 정의(definition). abstract method는 선언만 있다고 정의는 없는 경우.
 
 ### 10.3 Defining parameterless methods
