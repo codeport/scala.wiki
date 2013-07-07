@@ -219,7 +219,13 @@ Element's implementation invoked
 ### 10.10 Declaring final members
 
 java와 마찬가지로 override를 막기 위해선 member에 final을 명시함. class, method에 명시할 수 있음. 
-
+````
+class ArrayElement extends Element {
+  final override def demo() {
+    println("ArrayElement's implementation invoked")
+  }
+}
+````
 ### 10.11 Using composition and inheritance
 
 fragile base class 문제를 겪지 않으려면 inheritance보다는 composition을 사용하자. 
@@ -232,10 +238,36 @@ for 문 안에서 tuple을 다룰 때
 
     for( (line1, line2) <- Array(1,2,3) zip Array("a","b") ) yield line1 + line2
 
+````
+abstract class Element {
+    def contents: Array[String]
+    def width: Int =
+      if (height == 0) 0 else contents(0).length
+    def height: Int = contents.length
+    def above(that: Element): Element =
+      new ArrayElement(this.contents ++ that.contents)
+    def beside(that: Element): Element =
+      new ArrayElement(
+        for (
+          (line1, line2) <- this.contents zip that.contents
+        ) yield line1 + line2
+      )
+    override def toString = contents mkString "\n"
+  }
+````
 ### 10.13 Defining a factory object
 
 factory method를 만드는 일반적인 방법: companion object를 이용. 
-
+````
+object Element {
+  def elem(contents: Array[String]): Element =
+    new ArrayElement(contents)
+  def elem(chr: Char, width: Int, height: Int): Element =
+    new UniformElement(chr, width, height)
+  def elem(line: String): Element =
+    new LineElement(line)
+}
+````
 ### 10.14, 15, 16
 
 skip
