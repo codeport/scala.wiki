@@ -5,6 +5,7 @@
 ## 07/14 (문제 [13](http://euler.synap.co.kr/prob_detail.php?id=13),[14](http://euler.synap.co.kr/prob_detail.php?id=14))
 * 김정우 [13](https://github.com/miracle0k/euler/blob/4a092f30fc19441c94d701c9ddf7fc1a7b0ec00d/app/euler/P013.scala), [14](https://github.com/miracle0k/euler/blob/0a543710c2c888c67eaa86f0f5b4e559e580df77/app/euler/P014.scala)
 * 최정열 [13](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_13.scala), [14](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_14.scala)
+* 최병훈 [13](https://gist.github.com/mbc9news/5956091), [14](https://gist.github.com/mbc9news/5958992)
 
 ## 06/30 (문제 11,12)
 * 최병훈: [11](https://gist.github.com/mbc9news/5881598), [12](https://gist.github.com/mbc9news/5881599)
