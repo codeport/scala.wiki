@@ -3,7 +3,7 @@
 * 주차별로 답을 이름과 함께 링크걸어주세요.(Gist나 원하는 곳에 올리시면 됩니다.)
 
 ## 07/14 (문제 [13](http://euler.synap.co.kr/prob_detail.php?id=13),[14](http://euler.synap.co.kr/prob_detail.php?id=14))
-* 김정우 [13](https://github.com/miracle0k/euler/blob/4a092f30fc19441c94d701c9ddf7fc1a7b0ec00d/app/euler/P013.scala)
+* 김정우 [13](https://github.com/miracle0k/euler/blob/4a092f30fc19441c94d701c9ddf7fc1a7b0ec00d/app/euler/P013.scala), [14](https://github.com/miracle0k/euler/blob/0a543710c2c888c67eaa86f0f5b4e559e580df77/app/euler/P014.scala)
 * 최정열 [13](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_13.scala), [14](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_14.scala)
 
 ## 06/30 (문제 11,12)
