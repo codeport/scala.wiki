@@ -4,7 +4,7 @@
 
 ## 07/14 (문제 [13](http://euler.synap.co.kr/prob_detail.php?id=13),[14](http://euler.synap.co.kr/prob_detail.php?id=14))
 * 김정우 [13](https://github.com/miracle0k/euler/blob/4a092f30fc19441c94d701c9ddf7fc1a7b0ec00d/app/euler/P013.scala), [14](https://github.com/miracle0k/euler/blob/0a543710c2c888c67eaa86f0f5b4e559e580df77/app/euler/P014.scala)
-* 최정열 [13](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_13.scala), [14](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_14.scala)
+* 최정열 [13](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_13.scala), [14](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_14.scala)
 * 최병훈 [13](https://gist.github.com/mbc9news/5956091), [14](https://gist.github.com/mbc9news/5958992)
 * 정동인 [13](https://gist.github.com/uratang/5990973), [14](https://gist.github.com/uratang/5990974)
 
@@ -14,14 +14,14 @@
 * 현대원: [11](https://gist.github.com/dimdim2/5891493), [12](https://gist.github.com/dimdim2/5891497)
 * 이승우: [12](https://gist.github.com/asbubam/5892974)
 * 박창우: [11](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec020.scala#L9)
-* 최정열: [11](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_11.scala), [12](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_12.scala)
+* 최정열: [11](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_11.scala), [12](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_12.scala)
 * 변정훈: [12](https://gist.github.com/outsideris/5893384)
 * 이동욱: [11](https://gist.github.com/nephilim/90c2ad83e01242d623e5)
 
 ## 06/16 (문제 9,10)
 * 박창우: [9](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L80), [10](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec010.scala#L97)
 * 최병훈: [9](https://gist.github.com/mbc9news/5763118), [10](https://gist.github.com/mbc9news/5778401)
-* 최정열: [9](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_09.scala), [10](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_10_v2.scala)
+* 최정열: [9](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_09.scala), [10](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_10_v2.scala)
 * 이동욱: [9](https://gist.github.com/nephilim/5790274), [10](https://gist.github.com/nephilim/5790470)
 * 변정훈: [9](https://gist.github.com/outsideris/5790277)
 * 정대원: [10](https://gist.github.com/daewon/5790362)
@@ -29,7 +29,7 @@
 ## 06/02 (문제 7,8)
 * 이경건: [7](https://gist.github.com/hwiorn/5625534), [8](https://gist.github.com/hwiorn/5625656)
 * 최병훈: [7](https://gist.github.com/mbc9news/5679725), [8](https://gist.github.com/mbc9news/5682983)
-* 최정열: [7](https://github.com/myeesan/Euler-Project/blob/90e354bfa6f80a9fb57ed8e666728fa4674f2a61/src/Problem_07.scala), [8](https://github.com/myeesan/Euler-Project/blob/master/src/Problem_08_v2.scala)
+* 최정열: [7](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_07.scala), [8](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_08_v2.scala)
 * 현대원: [7](https://gist.github.com/dimdim2/5690161), [8](https://gist.github.com/dimdim2/5690166)
 * 이승우: [7](https://gist.github.com/asbubam/5690764), [8](https://gist.github.com/asbubam/5692238)
 * 변정훈: [7](https://gist.github.com/outsideris/5691126), [8](https://gist.github.com/outsideris/5691129)
@@ -51,7 +51,7 @@
 ## 05/5 (문제 3,4)
 * 이진석: [3](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem3.scala), [4](https://github.com/allieus/dojo/blob/master/scala/src/main/scala/so/sum/dojo/euler/Problem4.scala), [spec](https://github.com/allieus/dojo/blob/master/scala/src/test/scala/Euler.scala)
 * 최정열: [3]
-(https://github.com/myeesan/Euler-Project/blob/23b5d6ec66787b7c07261de3fa79e55e09c62468/src/Problem_03.scala), [4](https://github.com/myeesan/Euler-Project/blob/0b0c55e28a2acb53b63d82cf1bd458088993d5f4/src/Problem_04.scala)
+(https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_03.scala), [4](https://github.com/myeesan/Euler-Project/blob/master/src/main/scala/Problem_04.scala)
 * 현대원: [3](https://gist.github.com/dimdim2/5495864), [4](https://gist.github.com/dimdim2/5496014)
 * 김정우: [3](https://gist.github.com/miracle0k/7544b90f952ad763d6ca), [4](https://gist.github.com/miracle0k/a27307a9484e9642abd4)
 * 안세원: [3](https://gist.github.com/kingori/5428538), [4](https://gist.github.com/kingori/5428608)
