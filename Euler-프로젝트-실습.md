@@ -8,6 +8,7 @@
 * 최병훈 [13](https://gist.github.com/mbc9news/5956091), [14](https://gist.github.com/mbc9news/5958992)
 * 정동인 [13](https://gist.github.com/uratang/5990973), [14](https://gist.github.com/uratang/5990974)
 * 박창우 [13](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec013.scala), [14](https://github.com/pismute/la-scala-coding-dan/blob/master/src/test/scala/la/scala/euler/EulerSpec014.scala)
+* 변정훈 [14](https://gist.github.com/outsideris/5992902)
 
 ## 06/30 (문제 11,12)
 * 최병훈: [11](https://gist.github.com/mbc9news/5881598), [12](https://gist.github.com/mbc9news/5881599)
