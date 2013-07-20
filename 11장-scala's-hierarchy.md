@@ -70,3 +70,5 @@ def divide(x:Int, y:Int):Int = {
 ```
 
 ## 11.4 Conclusion
+
+![](http://www.scala-lang.org/sites/default/files/images/classhierarchy.png)
