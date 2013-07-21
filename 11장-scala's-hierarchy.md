@@ -25,12 +25,6 @@ res14: Boolean = true
 * AnyRef: reference class의 base class. 실질적인 자바의 Object 역할을 함.
    * Scala에서도 자바의 Object를 쓸 수 있지만 일관성을 위해 Scala 쓸 것!
 
-### nephilim
-
-* 참고: ScalaObject  
-    * 사용자가 정의한 모든 class는 암시적으로 scala.ScalaObject라는 trait를 구현하게 되어있음
-    * ScalaObject는 $tag를 추가하는데 2.7에서는 패턴 매칭의 효율을 높이기 위해 사용되었으나, 2.8에서는 내용이 없음
-
 ### zeide  
 * implicit conversions가 있다. (21장에서 자세하게 나옴)
 
