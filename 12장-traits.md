@@ -75,8 +75,15 @@ trait `Ordered` : >, <, <=, >= 를 제공하는 trait. compare() 를 구현해�
    
 * 주의: equals 는 알아서 구현해야!
 ```scala
-class A(val n: Int) extends Ordered[A] {  def compare(that: A) = this.n - that.n; 
-override def equals(that: Any):Boolean = { that match { case thatA: A => this.n == thatA.n; case _ => false } } }
+class A(val n: Int) extends Ordered[A] {
+  def compare(that: A) = this.n - that.n; 
+  override def equals(that: Any):Boolean = { 
+    that match { 
+      case thatA: A => this.n == thatA.n;
+      case _ => false
+    } 
+  } 
+}
 ```
 
 ## 12.5 Traits as stackable modifications
