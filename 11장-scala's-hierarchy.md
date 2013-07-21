@@ -31,6 +31,9 @@ res14: Boolean = true
     * 사용자가 정의한 모든 class는 암시적으로 scala.ScalaObject라는 trait를 구현하게 되어있음
     * ScalaObject는 $tag를 추가하는데 2.7에서는 패턴 매칭의 효율을 높이기 위해 사용되었으나, 2.8에서는 내용이 없음
 
+* ScalaObject는 2.10에서 derpecated 되었음
+    * [관련 그룹스 논의](https://groups.google.com/forum/#!topic/scala-user/lLRc_NOboLU)
+
 ### zeide  
 * implicit conversions가 있다. (21장에서 자세하게 나옴)
 
