@@ -29,7 +29,7 @@ loop 부분 참고
 ### call by value(CBV) vs call by name(CBN)
 1. the reduced expression consists of pure functions, and
 1. both evaluations terminate.
-펑션의 파라미터(parameters)로 인자(arguments)를 넘길 때, CBV는 값으로 전달되고 CBN은 실제 함수가 사용되는 부분에서 evaluation 되는 차이가 있다.
+펑션의 파라미터(parameters)로 인자(arguments)를 넘길 때, CBV는 값으로 전달되고 CBN은 실제 파라미터가 사용되는 부분에서 evaluation 되는 차이가 있다.
 
 ### Evaluation of Function Applications
 1. 좌에서 우로 인자의 값을 evaluate
