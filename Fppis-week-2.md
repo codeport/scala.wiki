@@ -1,4 +1,3 @@
-
 ## SBT 
 ### SBT에서 프로젝트 생성
 
@@ -43,27 +42,28 @@ libraryDependencies ++= Seq(
 )
 ```
 
-#### ```%%```
+#### `%%`
 
-```libraryDependencies += "org.scala-tools" % "scala-stm_2.9.1" % "0.3"```
+`libraryDependencies += "org.scala-tools" % "scala-stm_2.9.1" % "0.3"`
 
-다음 코드의 ``` %% "scala-stm```은 ```scala-stm_2.9.0``` 도 인식함
-```libraryDependencies += "org.scala-tools" %% "scala-stm" % "0.3"```
+다음 코드의 `%% "scala-stm`은 `scala-stm_2.9.0` 도 인식함
+
+`libraryDependencies += "org.scala-tools" %% "scala-stm" % "0.3"`
 
 ### 플러그인 추가
-```/project/plugins.sbt``` 에 다음을 추가(이클립스 플러그인)
-```addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "2.2.0")```
+`/project/plugins.sbt` 에 다음을 추가(이클립스 플러그인)
+`addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "2.2.0")`
 
 [ScalaTest, JUnit이 추가 된 build.sbt 예제](https://gist.github.com/myeesan/5935172)
 
 ### SBT command
-* ```compile``` : 컴파일
-* ```run``` : 실행
-* ```test``` : 테스트 수행
-* ```test-only``` : 지정한 테스트만을 수행
-* ```update``` : 의존성 업데이트
-* ```~``` : 소스변경 감시
- * 예를 들어 ```~ run``` 이라고 입력하고 소스를 수정하면, 이를  감지하고 실행
+* `compile` : 컴파일
+* `run` : 실행
+* `test` : 테스트 수행
+* `test-only` : 지정한 테스트만을 수행
+* `update` : 의존성 업데이트
+* `~` : 소스변경 감시
+ * 예를 들어 `~ run` 이라고 입력하고 소스를 수정하면, 이를  감지하고 실행
 
 
 ### 참고
@@ -78,3 +78,26 @@ http://www.scalatest.org/
 ### 2. Currying
 // TODO
 ### 3. Example: Finding Fixed Points
+> x, f(x), f(f(x)), f(f(f(x))),... 형태로 진행 될 경우, 특정 값에 근접하게 된다. 이 수를 fixed point라고 한다. 예를 들어 cos 값에 임의의 수를 넣은 후 계속 계속 cos을 적용하면 0.73908... 에 근접하게 된다. [참고 : 위키피디아](https://en.wikipedia.org/wiki/Fixed_point_(mathematics))
+
+```scala
+def isClosedEnough(x: Double, y: Double) = Math.abs((x - y) / x) / x < 0.00001
+
+def fixedPoint(f: Double => Double) = {
+  def iterate(guess: Double): Double = {
+    val next = f(guess)
+    if (isClosedEnough(guess, next)) next else iterate(next)
+  }
+  iterate(1)
+}
+
+def sqrt(x: Double) = fixedPoint(y => (y + x / y) / 2)
+```
+
+파리미터 함수에 `/ 2`을 주어 damping 하지 않는 경우는 같은 값으로 진동하게 된다. 이 부분을 다음과 같이 추상화 할 수 있다.
+
+```scala
+def averageDamp(f: Double => Double)(x: Double) = (f(x) + x) / 2
+def sqrt(x: Double) => fixedPoint(averageDamp(y => x / y))
+```
+
