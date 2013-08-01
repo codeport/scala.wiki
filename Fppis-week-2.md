@@ -101,3 +101,17 @@ def averageDamp(f: Double => Double)(x: Double) = (f(x) + x) / 2
 def sqrt(x: Double) => fixedPoint(averageDamp(y => x / y))
 ```
 
+### 4. Scala Syntax Summary
+
+
+
+### 5. Functions and Data
+
+
+
+### 6. More Fun With Rationals
+
+
+
+### 7. Evaluation and Operators
+
