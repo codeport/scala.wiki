@@ -50,17 +50,17 @@
 
 * `Traversable` 트레이트는 여러가지 메서드를 가지고 있다.
     - 추가: `++` - 두 traversable을 합치거나 이터페이터의 모든 엘리먼트를 추가한다
-    - Map: `map`, `flatMap`, `collect- 컬렉션 엘리먼트에 함수를 적용한 새로운 컬랙션을 만든다
+    - Map: `map`, `flatMap`, `collect`- 컬렉션 엘리먼트에 함수를 적용한 새로운 컬랙션을 만든다
     - 변환: `toIndexedSeq`, `toIterable`, `toStream`, `toArray`, `toList`, `toSeq`, `toSet`, `toMap` - `Traversable` 컬렉션을 지정한 컬렉션으로 변환한다.
     - 복사: `copyToBuffer`, `copyToArray`
     - 크기: `isEmpty`, `nonEmpty`, `size`, `hasDefiniteSize`
-    - 엘리먼트 획득: `head, `last`, `haedOption`, `lastOption`, `find`
+    - 엘리먼트 획득: `head`, `last`, `headOption`, `lastOption`, `find`
     - 하위컬렉션 획득: `takeWhile`, `tail`, `init`, `slice`, `take`, `drop`, `filter`, `dropWhile`, `filterNot`, `withFilter`
     - 세분화: `splitAt`, `span`, `partition`, `groupBy`
     - 엘리먼트 테스트: `exists`, `forall`, `count`
     - 폴드: `foldLeft`, `foldRight`, `/:`, `:\`, `reduceLeft`, `reduceRight`
     - 구체적인 폴드: `sum`, `product`, `min`, `max`
-    - 문자열: `mkString, `addString`, `stringPrefix`
+    - 문자열: `mkString`, `addString`, `stringPrefix`
     - 뷰: `view` 메서드의 두 가지 오버로드, view는 lazy 평가하는 컬렉션
 
 ## 24.4 Trait Iterable
@@ -70,14 +70,14 @@
 * `grouped` : 
 
          val vs = List(1, 2, 3, 4, 5)
-         val git = xs grouped 3
+         val git = vs grouped 3
          git.next() // List(1,2,3)
          git.next() // List(4,5)
          
 * `sliding` : 
 
          val vs = List(1,2,3,4,5)
-         val sit = xs sliding 3
+         val sit = vs sliding 3
          sit.next() //List(1,2,3)
          sit.next() //List(2,3,4)
 
@@ -100,7 +100,7 @@
 ## 24.6 Sets
 
 * Set은 중복요소가 없는 Iterables이다.
-* 테스트: `contains`, `apply`, subsetOf`
+* 테스트: `contains`, `apply`, `subsetOf`
 * 추가: `+`, `++`
 * 제거: `-`, `--`
 * Set : `intersect`, `union`, `diff`, `&`, `|`, `&~`
@@ -127,20 +127,20 @@
 
 * `Lists`는 유한한 immutable 시퀀스다. 첫 요소와 나머리 리스트에 대한 상수시간 접근을 제공하고 cons로 리스트앞에 엘리먼트를 상수타임으로 추가할 수 있다.
 * `Streams`는 리스트와 비슷하지만 lazy하게 계산한다. 리스트의 `::`와 비슷하게 스트림에서는 `#::`를 사용할 수 있다.
-* 리스트는 head를 처리할 때 아주 효율적이지만 다른 부분에는 시간이 많이 걸린다. `Vectors`는 2.8에서 추가된 컬렉션으로 어떤 요소에도 효율적인 접근을 제공한다. Vectos는 immutable이다.
+* 리스트는 head를 처리할 때 아주 효율적이지만 다른 부분에는 시간이 많이 걸린다. `Vectors`는 2.8에서 추가된 컬렉션으로 어떤 요소에도 효율적인 접근을 제공한다. Vectors는 immutable이다.
 * LIFO 시퀀스가 필요하면 `Stack`를 사용해라.
 * FIFO에는 `Queue`를 사용해라
 * `Range`는 동일한 간격으로 떨어진 integer의 정렬된 시퀀스이다.
-* Hash tries는 immutalbe set과 map을 효율적으로 구현하는 표준적인 방법이다.
+* Hash tries는 immutable set과 map을 효율적으로 구현하는 표준적인 방법이다.
 * Red-black tree는 하나는 "Red"로 표시되고 다른 것들은 "black"로 표시되는 balanced binary tree의 형식이다.
 * immutable bit set은 큰 수의 비트를 작은 정수로 나타낸 컬렉션이다.
 * list map은 키/밸류 쌍의 링크드 리스트로 된 맵이다.
 
 ## 24.10 Concrete mutable collection classes
 
-* array buffer는 array과 size를 가지고 있다. 대부분의 동작은 array의 속도와 같다.
-* List buffer는 내부적으로 배열대신 링크드리스트를 사용한다는 점을 제외하면 array buffer와 같다.
-* String builder는 문자열을 만드는데 유용하다.
+* ArrayBuffer는 array과 size를 가지고 있다. 대부분의 동작은 array의 속도와 같다.
+* ListBuffer는 내부적으로 배열대신 링크드리스트를 사용한다는 점을 제외하면 array buffer와 같다.
+* StringBuilder는 문자열을 만드는데 유용하다.
 * linkedlist는 다음 포인터로 연결되 노드로 이루어진 시퀀스이다. 대부분의 언어에서 비어있는 링크드리스트는 null이지만 Scala에서는  시퀀스 오퍼레이션을 사용하기 위해 null이 아니다.
 * `DoubleLinkedList`는 next외에 이전 노드를 가르키는 prev라는 필드가 있다는 점을 제외하면 linked list와 비슷하다
 * `MutableList`는 리스트의 terminal empty node를 참조하는 포인터를 가진 링크드 리스트로 이루어져있따
@@ -163,7 +163,7 @@
 * 자바 배열의 타입컨버전에서 `ArrayOps`가 `WrappedArray` 컨버전보다 우선순위가 높다.
 * 제너릭 지원에서 type erase로 인한 오류를 막기 위해서 `scala.reflect.ClassManifest`타임의 class manifest를 줄 수 있다. 
 
-        def deenElems[T](xs: Vector[T](implicit m: ClassManifest[T]): Array[T] = ...
+        def deenElems[T](xs: Vector[T])(implicit m: ClassManifest[T]): Array[T] = ...
 
 * context bound를 사용해서 더 간단히 쓸 수 있다.
 
@@ -195,7 +195,7 @@
 
 * iterator는 컬렉션이 아니라 컬렉션의 요소에 접근하는 방법이다. 
 * 두가지 기본동작 `next`와 `hasNext`가 있다.
-* `BufferedIterator`은 `head` 메서드를 제공하는 `Iteraotr`의 하위트레이트이다.
+* `BufferedIterator`은 `head` 메서드를 제공하는 `Iterator`의 하위트레이트이다.
 * 모든 이터레이터에서 `buffered` 메서드로 buffered iterator로 변환할 수 있다.
 
 ## 24.17 Creating collections from scratch
@@ -208,4 +208,4 @@
 
 ## 24.19 Migrating from Scala 2.7
 
-* scalac에 `-deprecation`, `-Xmigration` 플래그를 주면 마이그레이션 경고를 볼 수 잇따.
+* scalac에 `-deprecation`, `-Xmigration` 플래그를 주면 마이그레이션 경고를 볼 수 있다.
