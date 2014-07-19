@@ -61,6 +61,7 @@ scala> List(1, "2", 3).filter(_.isInstanceOf[Int]).asInstanceOf[List[Int]].map(_
 res27: List[Int] = List(2, 6)
 ```
 
+* `--`
     - 변환: `toIndexedSeq`, `toIterable`, `toStream`, `toArray`, `toList`, `toSeq`, `toSet`, `toMap` - `Traversable` 컬렉션을 지정한 컬렉션으로 변환한다.
     - 복사: `copyToBuffer`, `copyToArray`
     - 크기: `isEmpty`, `nonEmpty`, `size`, `hasDefiniteSize`.
@@ -74,6 +75,7 @@ scala> Stream.from(0).hasDefiniteSize
 res5: Boolean = false
 ```
 
+* `--`
     - 엘리먼트 획득: `head`, `last`, `headOption`, `lastOption`, `find`
     - 하위컬렉션 획득: `takeWhile`, `tail`, `init`, `slice`, `take`, `drop`, `filter`, `dropWhile`, `filterNot`, `withFilter`
     - 세분화: `splitAt`, `span`, `partition`, `groupBy`
@@ -132,6 +134,7 @@ scala> List(1, 2, 3, 4, 5).segmentLength( _ > 1, 1)
 res40: Int = 4
 ```
 
+* `--`
   - `prefixLength`:
 
 ```
@@ -141,6 +144,7 @@ def prefixLength(p: A => Boolean): Int = segmentLength(p, 0)
 * 추가: `+:`, `:+`, `padTo`
 * 갱신: `updated`, `patch`
   - `patch`([stackoverflow](http://stackoverflow.com/questions/5062435/replace-element-in-list-with-scala)에서):
+
 ```
 scala> val list = List(1, 2, 3, 4)
 list: List[Int] = List(1, 2, 3, 4)
@@ -155,10 +159,11 @@ scala> list.patch(2, Seq(5), 0) // adds a new element
 res2: List[Int] = List(1, 2, 5, 3, 4)
 ```
 
-* 정렬: `sorted`, sortWith`, `sortBy`
+* 정렬: `sorted`, `sortWith`, `sortBy`
 * 반전: `reverse`, `reverseIterator`, `reverseMap`
 * 비교: `startsWith`, `endsWith`, `contains`, `corresponds`, `containsSlice`
   - `corresponds`:
+
 ```
 scala> List(1, 2, 3).corresponds(List(4, 5, 6, 7)){ (a, b) => println(s"$a, $b"); true}
 1, 4
