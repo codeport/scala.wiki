@@ -39,9 +39,9 @@
 * [[26장 Extractors]]
 * [[27장 Annotations]]
 * [[28장 Working with XML]]
-* 29장 Modular Programming Using Objects 
-* 30장 Object Equality 
-* 31장 Combining Scala and Java 
+* [[29장 Modular Programming Using Objects]]
+* [[30장 Object Equality]]
+* [[31장 Combining Scala and Java]] 
 * 32장 Actors and Concurrency 
 * 33장 Combinator Parsing 
 * 34장 GUI Programming 
