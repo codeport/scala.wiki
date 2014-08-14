@@ -50,8 +50,6 @@ trait Traversable[+A] extends TraversableLike[A, Traversable[A]] with GenTravers
 
 `TraversableLike`는 여러 Traversable Collection에서 재사용할 수 있도록 엘리먼트 타입(`A`)뿐만 아니라 Colection 타입(`Traversable[A]`)도 파라미터로 받는다.
 
-`StringOps`은 `Traversable`과 `TraversableLike`를 나눠 구현하는 이유를 보여준다. `StringOps`은 Traversable과 비슷하지만 Traversable은 아니라서 Traversable을 상속 받지 않고 TraversableLike를 상속한다[^1].
-
 책에서 보여주는 예제를 보면 BigSet[Int]의 map 함수는 BigSet[Float]를 반환한다:
 
 ```
@@ -100,5 +98,3 @@ CanBuildFrom[Set[_], A, Set[A]]
 ### 25.3 Integrating new collections
 
 지금까지 설명한 것으로 Collection을 하나 만들어 본다.
-
-[^1]: http://stackoverflow.com/questions/4599937/what-is-the-difference-between-a-trait-and-a-template-trait
