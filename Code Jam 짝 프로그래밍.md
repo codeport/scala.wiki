@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2014
+* [[Welcome to Code Jam (2014.12.05)]]
 * [[Theme Park (2014.11.28)]]
 * [[Space Ship (2014.11.21)]]
 * [[Square Tiles (2014.11.14)]]
