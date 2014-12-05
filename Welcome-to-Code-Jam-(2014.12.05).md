@@ -1,4 +1,4 @@
-* Programming in Scala 읽기 25분 (Ch. 33)
+* Functional Programming in Scala 읽기 25분 (Ch. 1)
 * ["Welcome to Code Jam" 문제] ( https://code.google.com/codejam/contest/90101/dashboard#s=p2 )
 
 ## 문제풀이
