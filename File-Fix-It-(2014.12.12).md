@@ -8,4 +8,4 @@
 * [경진] (https://gist.github.com/soursop/fef4c908758b1c047e60 )
 
 ## 나머지공부
-* 
+* [경범] ( https://gist.github.com/ultimate1352/672a1b841ba76732f872 )
