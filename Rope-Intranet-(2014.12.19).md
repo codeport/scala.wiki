@@ -2,7 +2,7 @@
 * ["Rope Intranet" 문제] ( https://code.google.com/codejam/contest/619102/dashboard )
 
 ## 문제풀이
-* 
+* [임재수, 김준호] (https://gist.github.com/krikit/e71cdd5bbe93808c0dbf)
 
 ## 나머지공부
 * 
