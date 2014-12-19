@@ -5,6 +5,7 @@
 * [임재수, 김준호] (https://gist.github.com/krikit/e71cdd5bbe93808c0dbf)
 * [서준석, 최병훈] (https://gist.github.com/fca2650b042f2fc9bf11.git)
 * [김경진, 성큼이] (https://gist.github.com/sungkmi/b39f6b05af32d2a6fb86)
+* [노우경, 최기영] (https://gist.github.com/wookay/8a76040dbab0d9b2db51)
 
 ## 나머지공부
 * 
