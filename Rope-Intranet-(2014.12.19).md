@@ -3,6 +3,6 @@
 
 ## 문제풀이
 * [임재수, 김준호] (https://gist.github.com/krikit/e71cdd5bbe93808c0dbf)
-
+* [서준석, 최병훈] (https://gist.github.com/fca2650b042f2fc9bf11.git)
 ## 나머지공부
 * 
