@@ -2,7 +2,7 @@
 * ["Fair Warning" 문제] ( https://code.google.com/codejam/contest/433101/dashboard#s=p1 )
 
 ## 문제풀이
-* 
+* [ 종일&성큼&영준 ] ( https://gist.github.com/sungkmi/e8b5ba1289f968a01e87 )
 
 ## 나머지공부
 * 
