@@ -4,6 +4,7 @@
 ## 문제풀이
 * [ 종일&성큼&영준 ] ( https://gist.github.com/sungkmi/e8b5ba1289f968a01e87 )
 * [ 창우&Lex ] ( https://gist.github.com/pismute/df580e9a87dc381f6679 )
+* [ 경진&현태 ] ( https://gist.github.com/waynejo/6b2c32bccd41f344fd93 )
 
 ## 나머지공부
 * 
