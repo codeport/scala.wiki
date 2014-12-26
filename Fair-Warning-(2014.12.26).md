@@ -9,4 +9,4 @@
 * [ 성주&경범 ] ( https://gist.github.com/bongster/a379305a7a157ae8574e )
 
 ## 나머지공부
-* 
+* [ 경진] https://gist.github.com/soursop/4afdeea7a982c89e224c (갓현태님의 코드에서 리턴 부분 수정했습니다! 원인을 알았습니다. 밥상 다 차려주셨는데 이제야 알았군요^^;)
