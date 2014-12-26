@@ -6,6 +6,7 @@
 * [ 창우&Lex ] ( https://gist.github.com/pismute/df580e9a87dc381f6679 )
 * [ 경진&현태 ] ( https://gist.github.com/waynejo/6b2c32bccd41f344fd93 )
 * [ 정열&기영 ] ( https://gist.github.com/myeesan/191a1db48f189f861bcc )
+* [ 성주&경범 ] ( https://gist.github.com/bongster/a379305a7a157ae8574e )
 
 ## 나머지공부
 * 
