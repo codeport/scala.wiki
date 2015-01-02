@@ -1,5 +1,5 @@
 * Functional Programming in Scala 읽기 25분 (Ch. 4)
-* ["Data Packing" 문제] ( https://code.google.com/codejam/contest/433101/dashboard#s=p1 )
+* ["Data Packing" 문제] ( https://code.google.com/codejam/contest/3014486/dashboard )
 
 ## 문제풀이
 * [ 종일&상근] ( https://gist.github.com/daclouds/6d468fcf376225d112f8 )
