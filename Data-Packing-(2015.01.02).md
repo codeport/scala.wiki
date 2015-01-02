@@ -3,5 +3,6 @@
 
 ## 문제풀이
 * [ 종일&상근] ( https://gist.github.com/daclouds/6d468fcf376225d112f8 )
+* [ 성큼&경진&준호] ( https://gist.github.com/soursop/fb761e06776aa54dbb81 )
 
 ## 나머지공부
