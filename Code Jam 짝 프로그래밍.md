@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2014
+* [[Data Packing (2015.01.02]]
 * [[Fair Warning (2014.12.26)]]
 * [[Rope Intranet (2014.12.19)]]
 * [[File Fix It (2014.12.12)]]
