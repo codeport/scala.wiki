@@ -5,9 +5,10 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
-## 2014
+## 2015
 * [[Many Prizes (2015.01.09)]]
 * [[Data Packing (2015.01.02)]]
+## 2014
 * [[Fair Warning (2014.12.26)]]
 * [[Rope Intranet (2014.12.19)]]
 * [[File Fix It (2014.12.12)]]
