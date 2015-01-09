@@ -5,6 +5,7 @@
 * [봉&임] ( https://gist.github.com/anonymous/fd6b073a404bbba83b6a )
 * [영준 & 성큼] (https://gist.github.com/sungkmi/6f3a7537c9a5adf17fa5)
 * [경진&기영] ( https://gist.github.com/soursop/524a5b8fb6e6421ac942 )
+* [종일 & 응주 & 민철?(성함을 까먹었어요.. 죄송; )]( https://gist.github.com/daclouds/720aa39dce2e3b77041e )
 
 ## 나머지공부
 
