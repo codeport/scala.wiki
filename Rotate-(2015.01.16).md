@@ -7,7 +7,7 @@
 * [기영, 성큼, 병훈] (https://gist.github.com/sungkmi/fa039d3face2225b0041)
 
 ## 나머지공부
-* 
+* [임재수] (https://gist.github.com/krikit/7ad10dcd00d57cc1a0f3)
 
 ## 회고
 * 창우:
