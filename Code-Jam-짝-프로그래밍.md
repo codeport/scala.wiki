@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Text Messaging Outrage (2015.01.23)]]
 * [[Rotate (2015.01.16)]]
 * [[Many Prizes (2015.01.09)]]
 * [[Data Packing (2015.01.02)]]
