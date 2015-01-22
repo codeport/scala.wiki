@@ -4,11 +4,12 @@
 ## 문제풀이
 * [창우, 경진] (https://gist.github.com/soursop/c950ee24a5928d787bf8)
 * [정수] (https://gist.github.com/myeesan/bd97271a59420483cd8b)
-* [기영, 성큼, 병훈] (https://gist.github.com/sungkmi/fa039d3face2225b0041)
+* [기영, 성큼, 병훈] (https://gist.github.com/sungkmi/fa039d3face2225b0041/55d1b3734bb490167640c3c298827f32478d30a2)
 
 ## 나머지공부
 * [임재수] (https://gist.github.com/krikit/7ad10dcd00d57cc1a0f3)
 * [경진] (https://gist.github.com/soursop/c950ee24a5928d787bf8)
+* [성큼이] (https://gist.github.com/sungkmi/fa039d3face2225b0041)
 
 ## 회고
 * 창우:
