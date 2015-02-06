@@ -2,7 +2,7 @@
 * ["The Next Number" 문제] ( https://code.google.com/codejam/contest/186264/dashboard#s=p1 )
 
 ## 문제풀이
-* 
+* [병훈&성큼] (https://gist.github.com/sungkmi/b0bbe22bf530b50767b3)
 
 ## 나머지공부
 * 
