@@ -4,6 +4,7 @@
 ## 문제풀이
 * [병훈&성큼] (https://gist.github.com/sungkmi/b0bbe22bf530b50767b3)
 * [녹색박스] (https://gist.github.com/waynejo/3bbdfef9652a24a02f5f)
+* [종일&태환](https://gist.github.com/daclouds/2ab8e9915f498863bf03)
 
 ## 나머지공부
 * 
