@@ -6,6 +6,7 @@
 * [녹색박스] (https://gist.github.com/waynejo/3bbdfef9652a24a02f5f)
 * [종일&태환](https://gist.github.com/daclouds/2ab8e9915f498863bf03)
 * [경진&기영](https://gist.github.com/soursop/732248dc6b30c40a66b3)
+* [성주&영준](https://gist.github.com/bongster/fc82c1f648a6933d0cd8)
 
 ## 나머지공부
 * 
