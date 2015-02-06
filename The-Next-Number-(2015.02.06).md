@@ -3,7 +3,7 @@
 
 ## 문제풀이
 * [병훈&성큼] (https://gist.github.com/sungkmi/b0bbe22bf530b50767b3)
-
+* [갓&을] (https://gist.github.com/waynejo/3bbdfef9652a24a02f5f)
 ## 나머지공부
 * 
 
