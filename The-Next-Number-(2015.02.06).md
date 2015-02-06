@@ -3,7 +3,7 @@
 
 ## 문제풀이
 * [병훈&성큼] (https://gist.github.com/sungkmi/b0bbe22bf530b50767b3)
-* [갑을병정] (https://gist.github.com/waynejo/3bbdfef9652a24a02f5f)
+* [녹색박스] (https://gist.github.com/waynejo/3bbdfef9652a24a02f5f)
 
 ## 나머지공부
 * 
