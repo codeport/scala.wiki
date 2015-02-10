@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Bot Trust (2015.02.13)]]
 * [[The Next Number (2015.02.06)]]
 * [[Magical, Marvelous Tour (2015.01.30)]]
 * [[Text Messaging Outrage (2015.01.23)]]
