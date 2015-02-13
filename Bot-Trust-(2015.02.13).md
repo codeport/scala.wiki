@@ -4,6 +4,7 @@
 ## 문제풀이
 * [장명조&임재수](https://gist.github.com/krikit/5edc041114639616d226)
 * [태환&성큼](https://gist.github.com/sungkmi/69b01c67378060d19511)
+* [기영&성주](https://gist.github.com/bongster/39f10b1bdad5917d758f)
 
 ## 나머지공부
 * 
