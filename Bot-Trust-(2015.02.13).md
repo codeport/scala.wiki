@@ -7,7 +7,7 @@
 * [기영&성주](https://gist.github.com/bongster/39f10b1bdad5917d758f)
 
 ## 나머지공부
-* 
+* [태환](https://gist.github.com/theodoreLee/172da0a901a651a21323)
 
 ## 회고
 * 
