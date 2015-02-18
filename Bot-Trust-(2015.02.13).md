@@ -3,11 +3,12 @@
 
 ## 문제풀이
 * [장명조&임재수](https://gist.github.com/krikit/5edc041114639616d226)
-* [태환&성큼](https://gist.github.com/sungkmi/69b01c67378060d19511)
+* [태환&성큼](https://gist.github.com/sungkmi/69b01c67378060d19511/1822cbda5eb0bef3c010a502f751a453932b8c4f)
 * [기영&성주](https://gist.github.com/bongster/39f10b1bdad5917d758f)
 
 ## 나머지공부
 * [태환](https://gist.github.com/theodoreLee/172da0a901a651a21323)
+* [성큼이](https://gist.github.com/sungkmi/69b01c67378060d19511)
 
 ## 회고
 * 
