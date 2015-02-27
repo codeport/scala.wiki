@@ -3,6 +3,7 @@
 
 ## 문제풀이
 * [경범&현태](https://gist.github.com/waynejo/e7c7fd6d0174d3e595cf)
+* [경진&성큼&기영](https://gist.github.com/sungkmi/18e8ed6d9515403244ea)
 
 ## 나머지공부
 * 
