@@ -8,6 +8,7 @@
 
 ## 나머지공부
 * [성큼이](https://gist.github.com/sungkmi/18e8ed6d9515403244ea)
+* [태환](https://gist.github.com/theodoreLee/cb99b462f8cdc2ffbba0)
 
 ## 회고
 * 
