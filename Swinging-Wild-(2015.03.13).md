@@ -1,4 +1,4 @@
-* Functional Programming in Scala 읽기 25분 (Ch. 10)
+* Functional Programming in Scala 읽기 25분 (Ch. 11)
 * ["Swinging Wild" 문제] ( https://code.google.com/codejam/contest/1842485/dashboard )
 
 ## 문제풀이
