@@ -2,7 +2,7 @@
 * ["Swinging Wild" 문제] ( https://code.google.com/codejam/contest/1842485/dashboard )
 
 ## 문제풀이
-* 
+* [기영&성큼] (https://gist.github.com/sungkmi/685e6fb688cf458b3fde)
 
 ## 나머지공부
 * 
