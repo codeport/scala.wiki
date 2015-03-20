@@ -6,7 +6,7 @@
 * [현태&선훈&태환] (https://gist.github.com/theodoreLee/4804a504df88b727d703)
 
 ## 나머지공부
-* 
+* [태환] (https://github.com/theodoreLee/codejam/blob/master/SwingingWild/src/main/scala/SwingingWild.scala)
 
 ## 회고
 * 기영
