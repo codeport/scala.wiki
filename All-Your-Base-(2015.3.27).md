@@ -3,6 +3,7 @@
 
 ## 문제풀이
 * [태환&성큼](https://gist.github.com/sungkmi/14fdf810433ff8fd1b17)
+* [기영&재수](https://gist.github.com/krikit/6c2c3f5a3e41115a9d53)
 
 ## 나머지공부
 * 
