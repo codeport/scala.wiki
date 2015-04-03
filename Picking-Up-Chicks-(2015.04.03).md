@@ -2,7 +2,7 @@
 * ["Picking Up Chicks" 문제]( https://code.google.com/codejam/contest/635101/dashboard#s=p1 )
 
 ## 문제풀이
-* 
+* [재수&태환](https://gist.github.com/theodoreLee/7255870785c4664d6112)
 
 ## 나머지공부
 * 
