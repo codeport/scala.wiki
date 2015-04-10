@@ -2,7 +2,7 @@
 * ["Up and Down" 문제] ( https://code.google.com/codejam/contest/3014486/dashboard#s=p1 )
 
 ## 문제풀이
-* 
+* [제연&성큼&재수](https://gist.github.com/sungkmi/b89a6aee3e2e69560493)
 
 ## 나머지공부
 * 
