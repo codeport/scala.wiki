@@ -2,7 +2,7 @@
 * ["Up and Down" 문제] ( https://code.google.com/codejam/contest/3014486/dashboard#s=p1 )
 
 ## 문제풀이
-* [제연&성큼&재수](https://gist.github.com/sungkmi/b89a6aee3e2e69560493)
+* [JY&성큼&JS](https://gist.github.com/sungkmi/b89a6aee3e2e69560493)
 * [기영&현태](https://gist.github.com/waynejo/5d687471a34ab06fb65e)
 * [경범&태환](https://gist.github.com/theodoreLee/58704dc57feb9b9956b1)
 
@@ -10,7 +10,7 @@
 * 
 
 ## 회고
-* 재수
+* JS
   * 오랫만에 성큼님과 해봤는데 코드를 귀신같이 짜서 좋았다
   * 피곤해서 머리가 잘 안 돌고 몽롱했다
   * 코드잼 잘 됐으면 좋겠다
@@ -30,7 +30,7 @@
   * 모처럼 참석할 수 있어서 좋았다. 이 영광을 회사에. 명쾌한 해설을 들을 수 있어서 좋았다.
   * 없다.
   * 내일 꼭 무사 통과를! 
-* 제연
+* JY
   * 첫 참석. 잘 대해주셔서 좋았다. 가만히 있었는데 잘 진행돼서 좋았다.
   * 처음에 왔는데 아무도 없었다.
   * 집에 가서 치킨을 먹겠다.
