@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Standing Ovation (2015.04.17)]]
 * [[Up and Down (2015.04.10)]]
 * [[Picking Up Chicks (2015.04.03)]]
 * [[All Your Base (2015.3.27)]]
