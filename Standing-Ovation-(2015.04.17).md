@@ -1,0 +1,11 @@
+* Functional Programming in Scala 읽기 25분 (Ch. 15)
+* ["Standing Ovation" 문제] ( https://code.google.com/codejam/contest/6224486/dashboard#s=p0 )
+
+## 문제풀이
+* [HT&SJ](https://gist.github.com/waynejo/30856a1098126f958911)
+
+
+## 나머지공부
+* 
+
+## 회고
