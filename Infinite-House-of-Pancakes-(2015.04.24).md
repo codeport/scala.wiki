@@ -35,8 +35,8 @@
 * [HT&JS](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
 * [JY&큼](https://gist.github.com/sungkmi/105d5c69c90f05ed27a5)
 
-## 나머지공부
-* 
-
 ## 회고
 *
+
+## 나머지공부
+* 
