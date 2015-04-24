@@ -2,7 +2,7 @@
 * ["Infinite House of Pancakes" 문제]( https://code.google.com/codejam/contest/6224486/dashboard#s=p1 )
 
 ## 체크인
-* 재수
+* Jamie
  * 월화 세미나 준비 때문에 부담스럽다
  * 평소와 다름없다
  * 책을 새롭게 시작했으니 오래오래 잘 갈 수 있게 기원합니다.
@@ -32,7 +32,7 @@
  * 문제를 잘 풀어봤으면 좋겠다. 
 
 ## 문제풀이
-* [HT&JS](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
+* [HT&Jamie](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
 * [JY&큼](https://gist.github.com/sungkmi/105d5c69c90f05ed27a5)
 * [봉성주&봉서] (https://gist.github.com/bongster/179573b34a920a17b416)
 
