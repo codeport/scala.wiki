@@ -32,7 +32,7 @@
  * 문제를 잘 풀어봤으면 좋겠다. 
 
 ## 문제풀이
-* 
+* [HT&JS](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
 
 
 ## 나머지공부
