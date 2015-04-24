@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Infinite House of Pancakes (2015.04.24)]]
 * [[Standing Ovation (2015.04.17)]]
 * [[Up and Down (2015.04.10)]]
 * [[Picking Up Chicks (2015.04.03)]]
