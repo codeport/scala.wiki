@@ -34,7 +34,6 @@
 ## 문제풀이
 * [HT&JS](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
 * [JY&큼](https://gist.github.com/sungkmi/105d5c69c90f05ed27a5)
-* [JY&큼](https://gist.github.com/sungkmi/105d5c69c90f05ed27a5)
 * [봉성주&봉서] (https://gist.github.com/bongster/179573b34a920a17b416)
 
 ## 회고
