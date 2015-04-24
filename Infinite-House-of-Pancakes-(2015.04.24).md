@@ -35,6 +35,7 @@
 * [HT&Jamie](https://gist.github.com/krikit/6ef4d6cf861ac308d474)
 * [JY&큼](https://gist.github.com/sungkmi/105d5c69c90f05ed27a5)
 * [봉성주&봉서] (https://gist.github.com/bongster/179573b34a920a17b416)
+* [기영&태환] (https://gist.github.com/theodoreLee/29d5718d49bd2e2c20c4)
 
 ## 회고
 *
