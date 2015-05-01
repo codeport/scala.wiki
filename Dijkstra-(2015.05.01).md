@@ -2,7 +2,7 @@
 * ["Dijkstra" 문제] ( https://code.google.com/codejam/contest/6224486/dashboard#s=p2 )
 
 ## 문제풀이
-* 
+* [현큼영] (https://gist.github.com/sungkmi/6460e65dd06b5aa1ad7e)
 
 ## 회고
 * 
