@@ -2,7 +2,7 @@
 * ["Ominous Omino" 문제] ( https://code.google.com/codejam/contest/6224486/dashboard#s=p3 )
 
 ## 문제풀이
-* 
+* [JY&KM] (https://gist.github.com/sungkmi/8e1e0881ba67bb93eb53)
 
 ## 회고
 * 
