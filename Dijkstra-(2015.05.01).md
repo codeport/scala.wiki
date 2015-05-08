@@ -1,4 +1,4 @@
-* Programming in Scala 읽기 25분 (Ch. 1)
+* Programming in Scala 읽기 25분 (Ch. 2)
 * ["Dijkstra" 문제] ( https://code.google.com/codejam/contest/6224486/dashboard#s=p2 )
 
 ## 문제풀이
