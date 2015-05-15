@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Mushroom Monster (2015.05.15)]]
 * [[Ominous Omino (2015.05.08)]]
 * [[Dijkstra (2015.05.01)]]
 * [[Infinite House of Pancakes (2015.04.24)]]
