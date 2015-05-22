@@ -4,6 +4,7 @@
 ## 문제풀이
 * [기영&현태] (https://gist.github.com/waynejo/35c98ee1b39dac387b86)
 * [영수&성큼] (https://gist.github.com/sungkmi/e08f926a132e3f7279e3)
+* [태환&경범] (https://gist.github.com/ultimate1352/d0b58eb2d49598321ef5)
 
 ## 회고
 * 
