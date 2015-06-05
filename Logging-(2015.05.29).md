@@ -1,4 +1,4 @@
-* Programming in Scala 읽기 25분 (Ch. 5)
+* Programming in Scala 읽기 25분 (Ch. 6)
 * ["Haircut 문제"] ( https://code.google.com/codejam/contest/4224486/dashboard#s=p1 )
 
 ## 문제풀이
