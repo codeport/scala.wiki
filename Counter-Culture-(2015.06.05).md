@@ -3,6 +3,7 @@
 
 ## 문제풀이
 * [현태&성큼] (https://gist.github.com/sungkmi/e1f406b4e7848812e034)
+* [태환&기영] (https://gist.github.com/theodoreLee/e2be20b1f69729dfbff3)
 
 ## 회고
 * 
