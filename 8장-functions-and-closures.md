@@ -22,9 +22,10 @@ object LongLines {
 
 ### 8.2 Local functions
 * 프로그램을 작은 함수들로 나눈다.
-* 복잡한 작업을 유연하게 구성할 수 있다는 장점이 있다.
-* 단점은 이러한 헬퍼함수들의 이름이 네임스페이스를 더렵힐 수 있다는 것이다.
-* 함수내에 함수를 정의할 수 있고 이를 `local function`이라고 부른다.
+ * 복잡한 작업을 유연하게 구성할 수 있다는 장점이 있다.
+ * 단점은 이러한 헬퍼함수들의 이름이 네임스페이스를 더렵힐 수 있다는 것이다.
+* 헬퍼함수는 하나의 개별 단위로는 의미가 없기 때문에 감추는것이 바람직 하다.
+ * 함수내에 함수를 정의할 수 있고 이를 `local function`이라고 부른다.
 ```scala
 def processFile(filename: String, width: Int) {
   def processLine(filename: String, width: Int, line: String) {
