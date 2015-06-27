@@ -28,7 +28,8 @@
   * 재밌게 문제를 풀어봤으면 좋겠다.
 
 ## 문제풀이
-* [기영&현태&?](https://gist.github.com/waynejo/2b618f19d40cfdef7d81)
+* [기영&현태&재민](https://gist.github.com/waynejo/2b618f19d40cfdef7d81)
+* [rainbowstain&태환&성큼](https://gist.github.com/sungkmi/a28f469617ccda1631cd)
 
 ## 회고
 * 기영
