@@ -41,7 +41,7 @@
 
 ## 문제풀이
 * [재민&성큼&상근] (https://gist.github.com/sungkmi/89f37e8f07e18a74d8ea)
-
+* [태환&기영&성택] (https://gist.github.com/theodoreLee/0860e466ba578f85d7bb)
 ## 회고
 * 
 
