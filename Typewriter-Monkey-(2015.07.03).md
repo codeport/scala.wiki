@@ -26,7 +26,7 @@
   * 약간 불안한 기분.
   * 문제를 읽어보고 왔다.
   * 코드 짠 걸 잘 이해하고 싶다.
-* 동하
+* 동오
   * 생각이 없다.
   * 최근에 스칼라 책을 구했다.
   * 문제를 잘 이해했으면 좋겠다.
@@ -42,6 +42,7 @@
 ## 문제풀이
 * [재민&성큼&상근] (https://gist.github.com/sungkmi/89f37e8f07e18a74d8ea)
 * [태환&기영&성택] (https://gist.github.com/theodoreLee/0860e466ba578f85d7bb)
+* [현태&가영&동오] (https://gist.github.com/waynejo/247cccf95856cf42ad13)
 
 ## 회고
 * 
