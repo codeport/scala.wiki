@@ -40,14 +40,19 @@
   * 많이 배웠으면 좋겠다.
 
 ## 문제풀이
-* [재민&성큼&상근] (https://gist.github.com/sungkmi/89f37e8f07e18a74d8ea)
+* [재민&성큼&상근] (https://gist.github.com/sungkmi/89f37e8f07e18a74d8ea/612893680b33afa63a959078115a82fa192c9893)
 * [태환&기영&성택] (https://gist.github.com/theodoreLee/0860e466ba578f85d7bb)
 * [현태&가영&동오] (https://gist.github.com/waynejo/247cccf95856cf42ad13)
 
-## 회고
+## 회고(좋았던 점/아쉬웠던 점/할일)
 * 기영
   * 참석할 수 있었다. 올때 전철 마지막차를 탈 수 있어서 다행이였다.
   * 문제가 잘 이해가 안됐다.
   * 문제와 풀이를 다시 봐야겠다.
+* 성큼
+  * 모두들 제때 오셔서 일찍 시작했다. 문제가 깔끔하게 풀렸다. 참석하시는 분들이 늘어났다.
+  * 키보드를 혼자 오래 잡았다.
+  * 문제 풀이 좀 더 다듬겠다.
+
 ## 나머지 공부
-* 
+* [성큼이] (https://gist.github.com/sungkmi/89f37e8f07e18a74d8ea)
