@@ -1,4 +1,4 @@
-* Programming in Scala 읽기 25분 (Ch. 10)
+* Programming in Scala 읽기 25분 (Ch. 11)
 * ["Less Money, More Problems" 문제] (https://code.google.com/codejam/contest/4244486/dashboard#s=p2)
 
 ## 체크인(기분/근황/기대하는바)
