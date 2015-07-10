@@ -28,7 +28,7 @@
   * 많이 배웠으면 좋겠다.
 
 ## 문제풀이
-* * [상근&동오&현태] (https://gist.github.com/waynejo/4ba86126b2ed8da4d208)
+* [상근&동오&현태] (https://gist.github.com/waynejo/4ba86126b2ed8da4d208)
 
 ## 회고(좋았던 점/아쉬웠던 점/할일)
 * 
