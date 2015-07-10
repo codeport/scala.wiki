@@ -30,6 +30,7 @@
 ## 문제풀이
 * [상근&동오&현태] (https://gist.github.com/waynejo/4ba86126b2ed8da4d208)
 * [태환&기영] (https://gist.github.com/theodoreLee/4c64b723c7dcddcec9c8)
+* [가영&성큼] (https://gist.github.com/sungkmi/a016a46a2b4263b44442)
 
 ## 회고(좋았던 점/아쉬웠던 점/할일)
 * 
