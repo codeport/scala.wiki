@@ -35,6 +35,7 @@
 ## 문제풀이
 * [상근&동오&현태] (https://gist.github.com/waynejo/8a59f42e2a50884160cd)
 * [상호&태환&rainbowstain] (https://gist.github.com/theodoreLee/656cf47ace86b0b72b80)
+* [동준&성큼&기영] (https://gist.github.com/sungkmi/6aaa18b44bec454d77e3)
 
 ## 회고(좋았던 점/아쉬웠던 점/할 일)
 * 
