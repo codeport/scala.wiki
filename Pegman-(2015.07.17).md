@@ -35,7 +35,7 @@
 ## 문제풀이
 * [상근&동오&현태] (https://gist.github.com/waynejo/8a59f42e2a50884160cd)
 * [상호&태환&rainbowstain] (https://gist.github.com/theodoreLee/656cf47ace86b0b72b80)
-* [동준&성큼&기영] (https://gist.github.com/sungkmi/6aaa18b44bec454d77e3)
+* [동준&성큼&기영] (https://gist.github.com/sungkmi/6aaa18b44bec454d77e3/a9d24640dded63cfde4e6354833ab83fa11ea4c5)
 
 ## 회고(좋았던 점/아쉬웠던 점/할 일)
 * 기영
@@ -45,3 +45,4 @@
 
 ## 나머지 공부
 * [성택] (https://gist.github.com/stkim1/9d7f2173ea88733a61bd) 혼자서 풀던거 처음으로 마무리 지어봤습니다. 전혀 스칼라스럽지 않지만 ㅠㅠ. 태환님께 많이 배웠습니다. 감사합니다.
+* [성큼] (https://gist.github.com/sungkmi/6aaa18b44bec454d77e3)
