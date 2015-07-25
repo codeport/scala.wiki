@@ -6,7 +6,6 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
-* [[Kiddie Pool (2015.07.24)]]
 * [[Pegman (2015.07.17)]]
 * [[Less Money, More Problems (2015.07.10)]]
 * [[Typewriter Monkey (2015.07.03)]]
