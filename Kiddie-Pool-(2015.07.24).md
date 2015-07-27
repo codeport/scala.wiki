@@ -6,3 +6,6 @@
 
 ## 회고
 * 
+
+## 나머지 공부
+* [태환] (https://gist.github.com/theodoreLee/80ca542034c713888864)
