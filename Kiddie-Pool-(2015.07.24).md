@@ -9,3 +9,4 @@
 
 ## 나머지 공부
 * [태환] (https://gist.github.com/theodoreLee/80ca542034c713888864)
+* [상호] (https://gist.github.com/segoviamin/dabea2714b8d69133aa2) 기본틀은 태환님 코드로 시작하였습니다. :)
