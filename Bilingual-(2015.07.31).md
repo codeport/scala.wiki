@@ -36,7 +36,7 @@
   * 재밌게 문제 풀었으면 좋겠다. 
 
 ## 문제풀이
-* 
+* [태환&상근] (https://gist.github.com/theodoreLee/51781c5e90603efea295)
 
 ## 회고
 * 
