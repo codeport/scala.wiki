@@ -2,7 +2,7 @@
 * ["Bilingual" 문제] ( https://code.google.com/codejam/contest/8234486/dashboard#s=p2 ) 
 
 ## 체크인
-*
+* 
 
 ## 문제풀이
 * 
