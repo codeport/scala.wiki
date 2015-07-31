@@ -39,6 +39,7 @@
 * [태환&상근] (https://gist.github.com/theodoreLee/51781c5e90603efea295)
 * [경진&상호&성큼] (https://gist.github.com/sungkmi/22954cf2b26abb2ec1f2)
 * [기영&현태&동오] (https://gist.github.com/waynejo/bdfa7ae0751c7b6fcb21)
+* [희택&은우](https://gist.github.com/rampart81/b0eb90b4d65cd06f3a22)
 
 ## 회고
 * 
