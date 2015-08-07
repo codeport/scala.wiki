@@ -37,6 +37,7 @@
 
 ## 문제풀이
 * [상호&희택&성큼] (https://gist.github.com/sungkmi/f89f3792acc792697399)
+* [경진&현태] (https://gist.github.com/waynejo/ad9fca5cc8d942db113d)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 상호
