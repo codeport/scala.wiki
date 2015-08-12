@@ -51,5 +51,5 @@
   * 물리치료를 받고 쉬면서 문제를 다시 봐야겠다.
 
 ## 나머지 공부
-* [태환] (https://gist.github.com/theodoreLee/20ab38714f6db7e43ef3) 기존 코드를 최대한 건드리지 않고 만들어 봄. 라지 데이터셋도 통과하지만, 너무 느리네요.
+* [태환] (https://gist.github.com/theodoreLee/20ab38714f6db7e43ef3) 기존 코드를 최대한 건드리지 않고 만들어 봄. 
 * [태환](https://gist.github.com/theodoreLee/78aa3284649992784685) 갓님 + 경진님 콜라보!! 보고 다시 풀어봄
