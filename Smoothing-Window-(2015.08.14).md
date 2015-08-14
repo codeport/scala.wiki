@@ -6,6 +6,7 @@
 
 ## 문제풀이
 * [성큼&성택](https://gist.github.com/stkim1/14059a458c233a62936c)
+* [기영&태환&동주] (https://gist.github.com/theodoreLee/becec43946cc25ae031c)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
