@@ -1,5 +1,5 @@
 * Programming in Scala 읽기 25분 (Ch. 15)
-*  "Smoothing Window" 문제 ( https://code.google.com/codejam/contest/4254486/dashboard#s=p1 ) 
+* ["Smoothing Window" 문제] ( https://code.google.com/codejam/contest/4254486/dashboard#s=p1 ) 
 
 ## 체크인(기분/근황/기대하는바)
 * 
