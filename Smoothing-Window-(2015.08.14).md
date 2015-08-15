@@ -15,4 +15,4 @@
   * -
 
 ## 나머지 공부
-* 
+* [성큼이](https://gist.github.com/sungkmi/5b52e9782e3d0c673adc)
