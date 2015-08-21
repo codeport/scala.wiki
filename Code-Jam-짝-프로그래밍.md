@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Reverse Words (2015.08.21)]]
 * [[Smoothing Window (2015.08.14)]]
 * [[Fairland (2015.08.07)]]
 * [[Bilingual (2015.07.31)]]
