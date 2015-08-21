@@ -48,6 +48,7 @@
 * [경진&기영] (https://gist.github.com/soursop/e70bafb7febd074336f5)
 * [JY&성큼] (https://gist.github.com/sungkmi/1e85a9e6a26932281cf9)
 * [상철&현태] (https://gist.github.com/waynejo/768acece66222860deda0)
+* [성진&상근] (https://gist.github.com/anonymous/01bfa81d8d11ada954bb)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
