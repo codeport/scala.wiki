@@ -2,7 +2,7 @@
 * ["Log Set" 문제](https://code.google.com/codejam/contest/4254486/dashboard#s=p3) 
 
 ## 문제풀이
-* 
+* [RainbowStain&성큼&경진](https://gist.github.com/sungkmi/c6199d81bb76822562e7)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
