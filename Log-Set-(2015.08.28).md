@@ -13,4 +13,4 @@
   * 건강관리, 책 읽기.
 
 ## 나머지 공부
-* 
+* [태환](https://gist.github.com/theodoreLee/1d6d21f58798695ce4a8)
