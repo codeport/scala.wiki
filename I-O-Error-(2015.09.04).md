@@ -32,6 +32,7 @@
 * [기영, 현태](https://gist.github.com/waynejo/13ae71aa124359d3ef17)
 * [상민, 태환](https://gist.github.com/theodoreLee/9d0c7ca64cb14e714dae)
 * [성택, 재수](https://gist.github.com/krikit/5e7ca840a5477ff8057c)
+* [동오, 상근] (https://gist.github.com/parkey19/0635488edd4abd030409)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
