@@ -43,6 +43,7 @@
 ## 문제풀이
 * [ 성큼/동오/기영/경진] (https://gist.github.com/otwm/b05e6148914ef11ec0a5)
 * [Rainbowstain/현태] (https://gist.github.com/waynejo/86373c349270026724bf)
+* [태환&상민&동주](https://gist.github.com/theodoreLee/2f60d2420e4fec330b6b)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
