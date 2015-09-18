@@ -51,4 +51,4 @@
 * 
 
 ## 나머지 공부
-* 
+* [rainbowstain] (https://gist.github.com/stkim1/c48790ac1981e4eecb7d) 참석못해서 죄송해요 ㅠㅠ   
