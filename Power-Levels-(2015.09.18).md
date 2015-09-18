@@ -46,7 +46,8 @@
 ## 문제풀이
 * [상민&태환] (https://gist.github.com/theodoreLee/f4defd0d9efb0dab0774)
 * [정훈&창우] (https://gist.github.com/pismute/d04e94ff4f701ecc1cdc)
-* [rainbowstain] (https://gist.github.com/stkim1/c48790ac1981e4eecb7d) 참석못해서 죄송해요 ㅠㅠ   
+* [rainbowstain] (https://gist.github.com/stkim1/c48790ac1981e4eecb7d) 참석못해서 죄송해요 ㅠㅠ  
+* [기영&성큼&용호] (https://gist.github.com/sungkmi/d1ac8f284201126e8ae2) 
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
