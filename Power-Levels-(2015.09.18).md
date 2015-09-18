@@ -45,6 +45,7 @@
 
 ## 문제풀이
 * [상민&태환] (https://gist.github.com/theodoreLee/f4defd0d9efb0dab0774)
+* [정훈&창우] (https://gist.github.com/pismute/d04e94ff4f701ecc1cdc)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
