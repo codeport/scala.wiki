@@ -44,7 +44,7 @@
  * 문제 빨리 풀고 spark streaming 많이 했으면 좋겠다. 
 
 ## 문제풀이
-* 
+* [상민&태환] (https://gist.github.com/theodoreLee/f4defd0d9efb0dab0774)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
