@@ -48,6 +48,7 @@
 * [정훈&창우] (https://gist.github.com/pismute/d04e94ff4f701ecc1cdc)
 * [rainbowstain] (https://gist.github.com/stkim1/c48790ac1981e4eecb7d) 참석못해서 죄송해요 ㅠㅠ  
 * [기영&성큼&용호] (https://gist.github.com/sungkmi/d1ac8f284201126e8ae2) 
+* [경범&JY] (https://gist.github.com/ultimate1352/4368a60123ec5f4e8c71)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
