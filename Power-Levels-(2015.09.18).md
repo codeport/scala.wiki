@@ -47,7 +47,7 @@
 * [상민&태환] (https://gist.github.com/theodoreLee/f4defd0d9efb0dab0774)
 * [정훈&창우] (https://gist.github.com/pismute/d04e94ff4f701ecc1cdc)
 * [rainbowstain] (https://gist.github.com/stkim1/c48790ac1981e4eecb7d) 참석못해서 죄송해요 ㅠㅠ  
-* [기영&성큼&용호] (https://gist.github.com/sungkmi/d1ac8f284201126e8ae2) 
+* [기영&성큼&용호] (https://gist.github.com/sungkmi/d1ac8f284201126e8ae2/61c69fce8c3c23a7904d6d66e7dea24ec8509c82) 
 * [경범&JY] (https://gist.github.com/ultimate1352/4368a60123ec5f4e8c71)
 * [동주&재수] (https://gist.github.com/151c6bb6609db47965da)
 
@@ -99,3 +99,4 @@
 
 
 ## 나머지 공부
+* [성큼이] (https://gist.github.com/sungkmi/d1ac8f284201126e8ae2)
