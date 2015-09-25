@@ -20,6 +20,7 @@
  * 문제 빨리 풀고 spark streaming을 만져보고 싶다.
 
 ## 문제풀이
+* [기영&성큼] (https://gist.github.com/sungkmi/5859e300ea7ff7410f41)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
