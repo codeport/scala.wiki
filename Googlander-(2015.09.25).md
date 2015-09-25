@@ -21,6 +21,7 @@
 
 ## 문제풀이
 * [기영&성큼] (https://gist.github.com/sungkmi/5859e300ea7ff7410f41)
+* [rainbowstain&상민] (https://gist.github.com/stkim1/696c9b119f2417d36cf5)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
