@@ -29,7 +29,7 @@
 
 ## 문제풀이
 * [현태 & 창우](https://gist.github.com/anonymous/484573f1d335996c99e7)
-* [기영 & Jamie](https://gist.github.com/206d406d1641177435d4.git)
+* [기영 & Jamie](https://gist.github.com/krikit/206d406d1641177435d4)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
