@@ -34,4 +34,4 @@
 * 
 
 ## 나머지 공부
-* 
+* [rainbowstain](https://gist.github.com/stkim1/02a6ecc9fff02b3d803b) 슬랙/가이드 안보고 처음으로 완주해봤습니다. 크흑..ㅠㅠ 못가서 죄송해요..
