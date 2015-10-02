@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2015
+* [[Googol String (2015.10.02)]]
 * [[Googlander (2015.09.25)]]
 * [[Power Levels (2015.09.18)]]
 * [[Dreary Design (2015.09.11)]]
