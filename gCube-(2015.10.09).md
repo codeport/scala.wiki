@@ -26,6 +26,7 @@
 
 ## 문제풀이
 * [정훈&태환] (https://gist.github.com/theodoreLee/3e0c5db4d717b6489499)
+* [동준&현태] (https://gist.github.com/waynejo/6b79bca9f419f0d554e8)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
