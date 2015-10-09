@@ -28,7 +28,7 @@
 * [정훈&태환] (https://gist.github.com/theodoreLee/3e0c5db4d717b6489499)
 * [동준&현태] (https://gist.github.com/waynejo/6b79bca9f419f0d554e8)
 * [상민&rainbowstain] (https://gist.github.com/KimDaesap/6590a394d9d0600464e8)
-
+* [경진&성큼&기영] (https://gist.github.com/sungkmi/833704212222ebf88033)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
