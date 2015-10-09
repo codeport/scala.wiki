@@ -31,4 +31,4 @@
 * 
 
 ## 나머지 공부
-* 
+* [rainbowstain](https://gist.github.com/stkim1/4cf5eb1eabc4edb2c4c4)
