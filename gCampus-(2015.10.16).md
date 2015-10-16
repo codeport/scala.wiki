@@ -21,6 +21,7 @@
 
 ## 문제풀이
 * [기영&상호&상근] (https://gist.github.com/segoviamin/2204ea9b09c03e084711) 
+* [찬호&성큼&영만] (https://gist.github.com/sungkmi/b8a8dac01d979cf98f73)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
