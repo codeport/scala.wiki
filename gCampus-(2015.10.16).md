@@ -21,7 +21,7 @@
 
 ## 문제풀이
 * [기영&상호&상근] (https://gist.github.com/segoviamin/2204ea9b09c03e084711) 
-* [찬호&성큼&영만] (https://gist.github.com/sungkmi/b8a8dac01d979cf98f73)
+* [찬호&성큼&영만] (https://gist.github.com/sungkmi/b8a8dac01d979cf98f73/05cf29a828807ff42df4565c83854adb9b109d61)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 상근
@@ -52,3 +52,4 @@
 
 ## 나머지 공부
 * [rainbowstain] (https://gist.github.com/stkim1/a413b7ee335db51cc962) 스몰까지만 풀었습니다. ㅠㅠ 라지는 좀더 고민해봐야 되는데..크흑..
+* [성큼이] (https://gist.github.com/sungkmi/b8a8dac01d979cf98f73)
