@@ -53,3 +53,4 @@
 ## 나머지 공부
 * [rainbowstain] (https://gist.github.com/stkim1/a413b7ee335db51cc962) 스몰까지만 풀었습니다. ㅠㅠ 라지는 좀더 고민해봐야 되는데..크흑..
 * [성큼이] (https://gist.github.com/sungkmi/b8a8dac01d979cf98f73)
+* [지수] (https://gist.github.com/guersam/ed3c311f3b46a4e5d3fa)
