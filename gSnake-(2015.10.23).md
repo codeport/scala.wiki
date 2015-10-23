@@ -33,6 +33,7 @@
 
 ## 문제풀이
 * [찬호&성큼&정안](https://gist.github.com/sungkmi/6ad95f8c7256b28d5e91)
+* [병기&현태&JY](https://gist.github.com/waynejo/32b0b9581e845234f190)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
