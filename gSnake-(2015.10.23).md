@@ -1,4 +1,4 @@
-* ["gCube" 문제](https://code.google.com/codejam/contest/4284486/dashboard#s=p1)
+* ["gSnake" 문제](https://code.google.com/codejam/contest/4284486/dashboard#s=p3)
 * [ammonite](http://lihaoyi.github.io/Ammonite/)
 
 ## 체크인 (기분/근황/기대하는바)
