@@ -1,5 +1,4 @@
 * ["gSnake" 문제](https://code.google.com/codejam/contest/4284486/dashboard#s=p3)
-* [ammonite](http://lihaoyi.github.io/Ammonite/)
 
 ## 체크인 (기분/근황/기대하는바)
 * 기영
@@ -33,6 +32,7 @@
   * 기대가 된다.
 
 ## 문제풀이
+* [찬호&성큼&정안](https://gist.github.com/sungkmi/6ad95f8c7256b28d5e91)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
