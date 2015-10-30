@@ -41,6 +41,7 @@
 
 ## 문제풀이
 * [병기&성큼&기영](https://gist.github.com/sungkmi/8c2514287cd29d7000e7)
+* [민철&태환&동주](https://gist.github.com/theodoreLee/54cbedeccfc529dee378)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
