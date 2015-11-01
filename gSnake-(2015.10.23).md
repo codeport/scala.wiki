@@ -32,7 +32,7 @@
   * 기대가 된다.
 
 ## 문제풀이
-* [찬호&성큼&정안](https://gist.github.com/sungkmi/6ad95f8c7256b28d5e91)
+* [찬호&성큼&정안](https://gist.github.com/sungkmi/6ad95f8c7256b28d5e91/fae07847f1d212baf9860889f510f3e2834b8476)
 * [병기&현태&JY&동주](https://gist.github.com/waynejo/32b0b9581e845234f190)
 * [기영&상호&상민](https://gist.github.com/segoviamin/28e802d70c1c855c130c)
 
@@ -50,4 +50,5 @@
   * 문제 다시 풀어보기.
 
 ## 나머지 공부
-* 
+* [성큼이](https://gist.github.com/sungkmi/6ad95f8c7256b28d5e91)
+  * 라지가 정확히 풀리긴 하는데 시간이 엄청 오래 걸립니다. 라지를 빨리 풀 수 있는 버전을 더 준비해서 올릴 예정입니다.
