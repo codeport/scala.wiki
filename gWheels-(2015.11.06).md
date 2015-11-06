@@ -60,6 +60,7 @@
 * [성큼&기영] ( https://gist.github.com/sungkmi/84db97a25296c6232cb4 )
 * [병기&상민&상근] ( https://gist.github.com/handrake/4b58f0dde128374d0db9 )
 * [정열&찬호] (https://gist.github.com/myeesan/e9069e5d6029370a61a0)
+* [태환&동주] (https://gist.github.com/theodoreLee/e0985d1f45aceddbc877)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
