@@ -1,4 +1,4 @@
-* ["Travel" 문제] ( https://code.google.com/codejam/contest/10214486/dashboard ) 
+* ["gWheels" 문제] ( https://code.google.com/codejam/contest/10214486/dashboard#s=p1 ) 
 
 ## 체크인 (기분/근황/기대하는바)
 * 상근
@@ -56,6 +56,7 @@
  * 문제를 잘 풀었으면 좋겠다.
 
 ## 문제풀이
+* [현태&JY 문제] ( https://gist.github.com/waynejo/5b713c51693ab83c7077 ) 
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
