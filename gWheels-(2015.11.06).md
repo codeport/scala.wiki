@@ -57,6 +57,7 @@
 
 ## 문제풀이
 * [현태&JY 문제] ( https://gist.github.com/waynejo/5b713c51693ab83c7077 ) 
+* [성큼&기영] ( https://gist.github.com/sungkmi/84db97a25296c6232cb4 )
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
