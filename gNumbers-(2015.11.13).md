@@ -5,6 +5,7 @@
 
 ## 문제풀이
 * [현태&상민] ( https://gist.github.com/waynejo/3145338350e559cedf7a ) 
+* [Jamie&연주] (https://gist.github.com/lala7573/9b6685745c0ec09162de)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
