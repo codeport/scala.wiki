@@ -4,7 +4,7 @@
 * 
 
 ## 문제풀이
-* * [현태&상민] ( https://gist.github.com/waynejo/3145338350e559cedf7a ) 
+* [현태&상민] ( https://gist.github.com/waynejo/3145338350e559cedf7a ) 
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
