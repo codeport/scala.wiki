@@ -29,7 +29,7 @@
 ## 문제풀이
 * [연주&성큼&기영] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6)
 * [상민&현태&아샬] (https://gist.github.com/anonymous/051de710de1813dda07e)
-
+* [병기&태환&동주] (https://gist.github.com/theodoreLee/474e5ace26f32875b71a)
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
 
