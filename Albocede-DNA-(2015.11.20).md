@@ -39,3 +39,4 @@
 
 ## 나머지공부
 * [성큼이] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6) 아직 small만 됩니다.
+* [병기] (https://gist.github.com/handrake/2832cd2521f5a4a9cca0) scala는 small, Python은 large까지 풉니다
