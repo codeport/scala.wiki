@@ -27,15 +27,15 @@
   * 아무 생각이 안난다
 
 ## 문제풀이
-* [연주&성큼&기영] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6)
+* [연주&성큼&기영] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6/3e2754d15ade7c5fae06f1eaee9798a37dccdb49)
 * [상민&현태&아샬] (https://gist.github.com/waynejo/b73cdb30065e7f93d6e8)
 * [병기&태환&동주] (https://gist.github.com/theodoreLee/474e5ace26f32875b71a)
-
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 기영
   * 참석 할 수 있어서 좋았다. 집에 올즘에야 문제를 이해한것 같다.
   * 문제이해를 못한점. 멀미.
   * 지난 문제 보기.
-## 나머지 공부
-* 
+
+## 나머지공부
+* [성큼이] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6) 아직 small만 됩니다.
