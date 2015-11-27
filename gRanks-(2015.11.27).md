@@ -32,6 +32,7 @@
 
 ## 문제풀이
 * [현태&상민] ( https://gist.github.com/waynejo/eb7fbdf43bc697e1d092 ) 
+* [찬호&병기&상근] ( https://gist.github.com/handrake/3a0acd3a98abf723e514 )
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
