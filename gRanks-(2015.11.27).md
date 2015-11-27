@@ -31,7 +31,7 @@
   * 문제가 잘 풀리길
 
 ## 문제풀이
-* 
+* [현태&상민] ( https://gist.github.com/waynejo/eb7fbdf43bc697e1d092 ) 
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
