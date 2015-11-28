@@ -66,4 +66,4 @@
   * 열심히 수정해서 올리겠다.
 
 ## 나머지공부
-*
+* [병기] ( https://gist.github.com/handrake/354cf585e44bc6d5a4ae )
