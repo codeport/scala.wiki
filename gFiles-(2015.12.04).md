@@ -30,6 +30,7 @@
 * [용준 & 상근](https://gist.github.com/sangkeon/a6a5cc8463781894393a)
 * [찬호 & 성큼](https://gist.github.com/sungkmi/b3e69908d5ed77e3596a)
 * [태환 & 동주](https://gist.github.com/theodoreLee/be240b23a55dc9216d3f)
+* [기영 & 병기](https://gist.github.com/handrake/7dea689ce9cf83019ed8)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
