@@ -67,4 +67,4 @@
   * 복습. 내일 출근 준비
 
 ## 나머지공부
-* 
+* 병기 ( https://gist.github.com/handrake/fc31eba503c9e7633238 )
