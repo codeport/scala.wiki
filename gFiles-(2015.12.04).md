@@ -28,7 +28,7 @@
 
 ## 문제풀이
 * [용준 & 상근](https://gist.github.com/sangkeon/a6a5cc8463781894393a)
-* [찬호 & 성큼](https://gist.github.com/sungkmi/b3e69908d5ed77e3596a)
+* [찬호 & 성큼](https://gist.github.com/sungkmi/b3e69908d5ed77e3596a/74b5cf8abd26022134c3a7763b7f393b14c46bf1)
 * [태환 & 동주](https://gist.github.com/theodoreLee/be240b23a55dc9216d3f)
 * [기영 & 병기](https://gist.github.com/handrake/7dea689ce9cf83019ed8)
 
@@ -68,3 +68,4 @@
 
 ## 나머지공부
 * [병기]( https://gist.github.com/handrake/fc31eba503c9e7633238 )
+* [성큼이]( https://gist.github.com/sungkmi/b3e69908d5ed77e3596a )
