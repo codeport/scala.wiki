@@ -39,4 +39,4 @@
 
 ## 나머지공부
 * [성큼이] (https://gist.github.com/sungkmi/9a10987780c4bcac9cb6) 아직 small만 됩니다.
-* [병기] (https://gist.github.com/handrake/2832cd2521f5a4a9cca0) large 성공! trick이 있었다...
+* [병기] (https://gist.github.com/handrake/2832cd2521f5a4a9cca0) large 성공! trick이 있었다... [해설] (https://medium.com/@handrake/albocede-dna-%EB%AC%B8%EC%A0%9C%ED%92%80%EC%9D%B4-ed427fe54610#.u0j6dilse)
