@@ -31,7 +31,7 @@
   * 문제를 잘 풀었으면 좋겠다
 
 ## 문제풀이
-* 
+* [기영 & 병기 & 상민](https://gist.github.com/KimDaesap/700d530f59ef68ae83cc#file-gmatrix-scala)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
