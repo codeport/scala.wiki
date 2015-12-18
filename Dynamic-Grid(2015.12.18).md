@@ -29,6 +29,7 @@
 
 ## 문제풀이
 * [기영&성큼](https://gist.github.com/sungkmi/43da0dc3083043fcbda9)
+* [상근&병기&현태] (https://gist.github.com/handrake/6dd2cedc9a3e8b1ad10a)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
