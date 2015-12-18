@@ -28,7 +28,7 @@
 
 
 ## 문제풀이
-* 
+* [기영&성큼](https://gist.github.com/sungkmi/43da0dc3083043fcbda9)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 
