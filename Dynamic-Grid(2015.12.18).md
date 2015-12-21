@@ -65,3 +65,4 @@
 
 ## 나머지공부
 * [성큼이](https://gist.github.com/sungkmi/43da0dc3083043fcbda9)
+* [태환](https://gist.github.com/theodoreLee/26d803e05f67daec0d52)
