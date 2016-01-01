@@ -32,6 +32,8 @@
 ## 문제풀이
 * [기영 & 현태](https://gist.github.com/waynejo/3145338350e559cedf7a)
 * [영호 & 성큼](https://gist.github.com/sungkmi/c17464a95567d3f6151f)
+* [형규 & 상근](https://gist.github.com/anonymous/62188686f283bd3e85a7)
+
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 
