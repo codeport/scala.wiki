@@ -4,6 +4,8 @@
 1. [Google Code Jam](https://code.google.com/codejam/) 문제 연구 및 풀이 및 공유
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
+## 2016
+* [[gBalloon(2016.01.01)]]
 
 ## 2015
 * [[Dynamic Grid(2015.12.18)]]
