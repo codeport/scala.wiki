@@ -39,3 +39,5 @@
 
 
 ## 나머지공부
+* [영호](https://github.com/yeonghoey/lascala/blob/master/gBalloon/src/main/scala/Main.scala)
+  다시 풀어보다가, 제출된 다른 답안을 보니 바이너리 서치로도 푼 답안이 있어서 한 번 다시 풀어봤습니다.
