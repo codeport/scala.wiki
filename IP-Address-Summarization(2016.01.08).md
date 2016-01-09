@@ -28,6 +28,7 @@
 
 ## 문제풀이
 * [명인 & 현태](https://gist.github.com/waynejo/a58dd1520298bb0115eb)
+* [용준 & 상근](https://gist.github.com/sangkeon/6c8f3b3127dd68a07d35)
 
 ## 회고 (좋았던 점/아쉬웠던 점/할 일)
 * 현태
