@@ -1,4 +1,4 @@
-# "Free Monad"( http://typelevel.org/cats/tut/freemonad.html )
+# [Free Monad]( http://typelevel.org/cats/tut/freemonad.html )
 
 ## 체크인 (기분/근황/기대하는 바)
 * 
