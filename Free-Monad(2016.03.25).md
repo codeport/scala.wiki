@@ -1,4 +1,8 @@
-# [Free Monad]( http://typelevel.org/cats/tut/freemonad.html )
+ 
+### 참고 자료
+* [cats free monad]( http://typelevel.org/cats/tut/freemonad.html )
+* [Running Free with the Monad]( http://www.slideshare.net/kenbot/running-free-with-the-monads )
+
 
 ## 체크인 (기분/근황/기대하는 바)
 * 
