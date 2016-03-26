@@ -3,7 +3,7 @@
 * [cats free monad]( http://typelevel.org/cats/tut/freemonad.html )
 * [Running Free with the Monad]( http://www.slideshare.net/kenbot/running-free-with-the-monads )
 * [free monad examples(by kenbot)](https://github.com/kenbot/free)
-* [동영싱](https://www.youtube.com/watch?v=fU8eKoakd6o)
+* [동영상](https://www.youtube.com/watch?v=fU8eKoakd6o)
 
 ## 체크인 (기분/근황/기대하는 바)
 * **RainbowStain** 알딸딸 / 좋다 / @enshahar님의 무엇이든지 물어보세요 코너
