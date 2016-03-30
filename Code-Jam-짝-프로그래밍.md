@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Cody's Jams(2016.04.01)]]
 * [[Free Monad(2016.03.25)]]
 * [[Getting Started with sbt(2016.03.18)]]
 * [[shapeless-for-mortals(2016.03.11)]] 
