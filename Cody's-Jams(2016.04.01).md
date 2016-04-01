@@ -58,6 +58,7 @@
 * [현태 & 성현](https://gist.github.com/waynejo/aa7787158f4f2ccc2f3560eaf83c42ad)
 * [창욱 & 경진](https://gist.github.com/soursop/db548ffbca5d3307301edfdd0f59f624)
 * [상근 & 현민](https://gist.github.com/hyunmin-personal/dc5e10e1e86f8133536e754cc26a2334)
+* [미륵 & 재수](https://gist.github.com/krikit/e5c9b12640a3987a9c0038b1c0b09b39)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
