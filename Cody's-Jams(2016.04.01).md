@@ -122,4 +122,5 @@
   * 오늘 문제 집에서 풀어보기
 
 ## 나머지 공부
-* 
+* 체크인/체크아웃을 string 으로 받아 markdown 형식으로 변환시켜주는 토이 프로그램
+  * [기영 & 병준] (https://gist.github.com/ByeongjunYu/bd6ff9c469e90b2cd615c6323f7a770d)
