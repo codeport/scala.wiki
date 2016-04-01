@@ -60,6 +60,7 @@
 * [상근 & 현민](https://gist.github.com/hyunmin-personal/dc5e10e1e86f8133536e754cc26a2334)
 * [미륵 & 재수](https://gist.github.com/krikit/e5c9b12640a3987a9c0038b1c0b09b39)
 * [진억 & 용준](https://gist.github.com/jinuk17/1339f5c27381474db980ed649e38bda6)
+* [용수 & 성큼](https://gist.github.com/sungkmi/0b0fcdbd809d21ecf71e3775aad0f02e)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
