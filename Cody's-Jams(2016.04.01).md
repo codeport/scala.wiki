@@ -62,6 +62,7 @@
 * [진억 & 용준](https://gist.github.com/jinuk17/1339f5c27381474db980ed649e38bda6)
 * [용수 & 성큼](https://gist.github.com/sungkmi/0b0fcdbd809d21ecf71e3775aad0f02e)
 * [기영 & 병준](https://gist.github.com/ByeongjunYu/abc2e3c2e5aea4be7e8a96e0b3261aaa)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
 
