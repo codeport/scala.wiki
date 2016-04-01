@@ -56,6 +56,7 @@
 
 ## 문제풀이
 * [현태 & 성현](https://gist.github.com/waynejo/aa7787158f4f2ccc2f3560eaf83c42ad)
+* [용수 & 성큼](https://gist.github.com/sungkmi/0b0fcdbd809d21ecf71e3775aad0f02e)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
