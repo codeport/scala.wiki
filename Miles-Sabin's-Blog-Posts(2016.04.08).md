@@ -6,7 +6,7 @@
   - shapeless 2.3.0 미지원, [Feature overview: shapeless 2.0.0](https://github.com/milessabin/shapeless/wiki/Feature-overview:-shapeless-2.0.0)로 대체 (하지만 기니까 패스)
 * [Type-level selection sort in shapeless](http://milessabin.com/blog/2012/01/27/type-level-sorting-in-shapeless/)
   - 일부 컴파일되지 않는 예제 있음, [working example](https://github.com/milessabin/shapeless/blob/shapeless-2.3.0/examples/src/main/scala/shapeless/examples/sorting.scala)
-  - 보충(또는 대체)자료: http://jto.github.io/articles/typelevel_quicksort/
+  - 보충(또는 대체)자료: [Julien Tournay: Typelevel quicksort in Scala](http://jto.github.io/articles/typelevel_quicksort/)
     * `HList`, `Nat` 처음부터 설명
     * Aux 패턴 사용
 * First-class polymorphic function values in shapeless
