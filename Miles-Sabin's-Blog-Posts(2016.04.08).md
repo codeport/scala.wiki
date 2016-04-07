@@ -8,7 +8,8 @@
   - 일부 컴파일되지 않는 예제 있음, [working example](https://github.com/milessabin/shapeless/blob/shapeless-2.3.0/examples/src/main/scala/shapeless/examples/sorting.scala)
   - 보충(또는 대체)자료: [Julien Tournay: Typelevel quicksort in Scala](http://jto.github.io/articles/typelevel_quicksort/)
     * `HList`, `Nat` 처음부터 설명
-    * Aux 패턴 사용 [The Aux Pattern](http://gigiigig.github.io/posts/2015/09/13/aux-pattern.html)
+    * Aux 패턴 사용
+      - [Luigi Antonini: The Aux Pattern](http://gigiigig.github.io/posts/2015/09/13/aux-pattern.html)
 * First-class polymorphic function values in shapeless
   1. [Function values in Scala](http://milessabin.com/blog/2012/04/27/shapeless-polymorphic-function-values-1/)
     - (노파심에) 첫 번째 예제의 `singleton`은 없는 함수입니다. 컴파일되지 않아도 당황하지 마세요!
