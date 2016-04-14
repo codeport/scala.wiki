@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Def Macro(2016.04.15)]]
 * [[Miles Sabin's Blog Posts(2016.04.08)]]
 * [[Cody's Jams(2016.04.01)]]
 * [[Free Monad(2016.03.25)]]
