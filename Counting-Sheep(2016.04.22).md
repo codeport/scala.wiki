@@ -28,7 +28,7 @@
 
 
 ## 문제풀이
-* 
+* [Wayne&용준](https://gist.github.com/waynejo/87f14cc1e45c91d950a4dcfb525d1019)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
