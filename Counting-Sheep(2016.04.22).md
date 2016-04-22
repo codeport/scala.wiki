@@ -30,6 +30,7 @@
 ## 문제풀이
 * [Wayne&용준](https://gist.github.com/waynejo/87f14cc1e45c91d950a4dcfb525d1019)
 * [상근&연주](https://gist.github.com/lala7573/b64ba0789c0b568e8ba1fa57e5f3aaec)
+* [기영&성큼](https://gist.github.com/sungkmi/dde424af4a54e4180fd57a255cbb8253)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
