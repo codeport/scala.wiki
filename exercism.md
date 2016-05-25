@@ -1,3 +1,10 @@
-# 2016-05-25
-##  
-[160525 김태완 bob](http://exercism.io/submissions/679bf53ff490468686e2892ecb16eeae)
+## 2016-05-25
+### hello world - 김태완 
+```scala
+class Anagram(word:String) {
+  def matches(words:Seq[String]):Seq[String] = {
+    val lowerWord = word.toLowerCase
+    words.filterNot(_.toLowerCase == lowerWord).filter(_.toLowerCase.sorted==lowerWord.sorted)
+  }
+}
+```
