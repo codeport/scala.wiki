@@ -1,4 +1,4 @@
 ### 2016-05-25
  
-- hello world - 정진욱(jwChung)
+- [hello world - 정진욱](http://exercism.io/submissions/dcb06933104b4039a8e50f0776ed3e7b)
 - bob - 최정열
