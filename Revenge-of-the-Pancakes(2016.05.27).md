@@ -24,6 +24,7 @@
 
 ## 문제풀이
 * [정열&호석&기영](https://gist.github.com/myeesan/10337e3c1f5f78869455112958e75cba)
+* [상근&성큼](https://gist.github.com/sungkmi/051e3fbcb1a8c2235a64d7b85c103d26)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
