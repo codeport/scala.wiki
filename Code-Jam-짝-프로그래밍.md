@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Revenge of the Pancakes(2016.05.27)]]
 * [[Scala Native(2016.05.20)]]
 * [[Akka Streams API(2016.05.13)]]
 * [[ScalaFX(2016.05.06)]]
