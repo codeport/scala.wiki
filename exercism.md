@@ -7,3 +7,4 @@
 ### 2016-06-01
 - [Pangram - 김영기](http://exercism.io/submissions/d7ff13dbde5d445ba6bc01f284e18963)
 - [Anagram - 장준성](http://exercism.io/submissions/e06f9c968cb542edbb764b0491a35efd)
+- [Nucleotide Count - 마성훈](http://exercism.io/submissions/7214aa15d45b4909a1ca929634d092d4)
