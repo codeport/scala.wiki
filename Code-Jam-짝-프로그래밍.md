@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Monix(2016.06.03)]]
 * [[Revenge of the Pancakes(2016.05.27)]]
 * [[Scala Native(2016.05.20)]]
 * [[Akka Streams API(2016.05.13)]]
