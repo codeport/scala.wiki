@@ -19,7 +19,8 @@
   * 문제 재밌게 풀고 갔으면
 
 ## 문제풀이
-* * [상근&현태] (https://gist.github.com/waynejo/80e4b2b966c473792e3f4380cbd31415)
+* [상근&현태] (https://gist.github.com/waynejo/80e4b2b966c473792e3f4380cbd31415)
+* [기영&성큼] (https://gist.github.com/sungkmi/1316c04cbac12e46998e046350381b86)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
