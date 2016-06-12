@@ -12,3 +12,4 @@
 
 ### 2016-06-08
 - [Phone Number - 이준호] (http://exercism.io/submissions/4c21fb3c404748d1ba0ee05249efa171)
+- [Grade School - 이준호] (http://exercism.io/submissions/1a893121d0bd47338b36f0a0dba8ce3e)
