@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Scala Offheap(2016.06.17)]]
 * [[Coin Jam(2016.06.10)]]
 * [[Monix(2016.06.03)]]
 * [[Revenge of the Pancakes(2016.05.27)]]
