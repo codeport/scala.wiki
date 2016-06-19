@@ -15,4 +15,5 @@
 - [Grade School - 이준호] (http://exercism.io/submissions/1a893121d0bd47338b36f0a0dba8ce3e)
 
 ### 2016-06-15
+- [Robot Name - 장준성] (http://exercism.io/submissions/baa7744f46254c7b9067d200f7dd907d)
 - [Leap - 김영기](http://exercism.io/submissions/e76a2e05c7f744758dee89f3fec7f68d)
