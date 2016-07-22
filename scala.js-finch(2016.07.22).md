@@ -1,8 +1,9 @@
 # scala.js / finch 
-### scala.js
+### [scala.js](https://www.scala-js.org/)
 * [Hands-on Scala.js] (http://www.lihaoyi.com/hands-on-scala-js/)
 * [scala.js SPA Tutorial] (https://ochrons.github.io/scalajs-spa-tutorial/en/index.html)
-### [finch] (https://github.com/finagle/finch)
+
+### [finch](https://github.com/finagle/finch)
 * [Official Docs](https://github.com/finagle/finch/blob/master/docs/index.md)
 * [Finch HTTP Service Template](https://github.com/tomjadams/finch-template)
 * [finch-server](https://github.com/BenWhitehead/finch-server)
