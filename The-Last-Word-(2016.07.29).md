@@ -9,6 +9,7 @@
 
 ## 문제풀이 2
 * [기영&현태](https://gist.github.com/waynejo/bfcdcb960a9030d183e814e39709cd5f)
+* [상근&진억&성큼](https://gist.github.com/jinuk17/04fed79d16a2e8bfc4b294f65cdb5a61)
 
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
