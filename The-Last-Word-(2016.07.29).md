@@ -5,9 +5,9 @@
 
 ## 문제풀이
 * [기영&현태](https://gist.github.com/waynejo/5d604066e64335d3967a86bc0022d3b8)
+* [상근&진억](https://gist.github.com/jinuk17/5f9e2802e2a864e1775bee7192367688)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
 
 ## 나머지 공부
-* [상근&진억](https://gist.github.com/jinuk17/5f9e2802e2a864e1775bee7192367688)
