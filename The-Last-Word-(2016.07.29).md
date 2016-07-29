@@ -10,4 +10,4 @@
 * 
 
 ## 나머지 공부
-* 
+* [상근&진억](https://gist.github.com/jinuk17/5f9e2802e2a864e1775bee7192367688)
