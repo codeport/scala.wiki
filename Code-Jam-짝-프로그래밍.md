@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Scala Scripting with Ammonite(2016.08.05)]]
 * [[The Last Word (2016.07.29)]]
 * [[scala.js finch(2016.07.22)]]
 * [[better-files(2016.07.15)]]
