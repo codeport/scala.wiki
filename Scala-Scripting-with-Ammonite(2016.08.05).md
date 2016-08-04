@@ -1,5 +1,5 @@
 # scala.js / finch 
-### [Scala Scripting and the 15 Minute Blog Engine (http://www.lihaoyi.com/post/ScalaScriptingandthe15MinuteBlogEngine.html)
+### [Scala Scripting and the 15 Minute Blog Engine](http://www.lihaoyi.com/post/ScalaScriptingandthe15MinuteBlogEngine.html)
 
 ### [Scala Scripts] (http://www.lihaoyi.com/Ammonite/#ScalaScripts)
 
