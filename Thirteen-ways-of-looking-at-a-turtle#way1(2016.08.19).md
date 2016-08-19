@@ -23,7 +23,7 @@
   * 매끄러운 코드가 나왔으면
 
 ## 코드
-* 
+* [Wayne&용준&성큼](https://github.com/sungkmi/turtle-graphics)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
