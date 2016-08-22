@@ -24,6 +24,7 @@
 
 ## 코드
 * [Wayne&용준&성큼](https://github.com/sungkmi/turtle-graphics)
+* [상근&기영&진억](https://gist.github.com/jinuk17/63cb7d9707d1d6840a2e19d75f88304a)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 용준
