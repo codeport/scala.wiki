@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Thirteen ways of looking at a turtle#way2(2016.08.26)]]
 * [[Thirteen ways of looking at a turtle#way1(2016.08.19)]]
 * [[BFFs(2016.08.12)]]
 * [[Scala Scripting with Ammonite(2016.08.05)]]
