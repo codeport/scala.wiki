@@ -29,7 +29,7 @@
 
 ## 코드
 * [상근&진억](https://gist.github.com/jinuk17/cbd0ea108e859dd0edc3911448cf26a3) 
-
+* [용준&Wayne](https://gist.github.com/waynejo/87047e595f64b548fc7e379b84e803b5)
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
 
