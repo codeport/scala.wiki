@@ -20,7 +20,7 @@
   * 무사히 마치고 갔으면 좋겠다.
 
 ## 코드
-* 
+* [용준&Wayne](https://gist.github.com/waynejo/46a18f4603c0f3fb99cdcb42402e1a79)
 * 
 * 
 
