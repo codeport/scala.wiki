@@ -21,8 +21,7 @@
 
 ## 코드
 * [용준&Wayne](https://gist.github.com/waynejo/46a18f4603c0f3fb99cdcb42402e1a79)
-* 
-* 
+* [기영&상근](https://gist.github.com/anonymous/a995c106d5144f5e2f5d4aa7f05eb3e9)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 
