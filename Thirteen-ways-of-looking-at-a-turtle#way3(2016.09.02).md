@@ -1,4 +1,4 @@
-# [Thirteen ways of looking at a turtle#way2]( https://fsharpforfunandprofit.com/posts/13-ways-of-looking-at-a-turtle/#way3 )
+# [Thirteen ways of looking at a turtle#way3]( https://fsharpforfunandprofit.com/posts/13-ways-of-looking-at-a-turtle/#way3 )
 ### 참고: [오현석님 풀이]( https://github.com/enshahar/ScalarTurtle )
 
 ## 체크인 (기분/근황/기대하는 바)
