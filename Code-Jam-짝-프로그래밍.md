@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Thirteen ways of looking at a turtle#way4(2016.09.09)]]
 * [[Thirteen ways of looking at a turtle#way3(2016.09.02)]]
 * [[Thirteen ways of looking at a turtle#way2(2016.08.26)]]
 * [[Thirteen ways of looking at a turtle#way1(2016.08.19)]]
