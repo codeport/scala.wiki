@@ -20,7 +20,7 @@
   * 오늘도 재밌게
 
 ## 코드
-* 
+* [용준&성큼](https://github.com/sungkmi/turtle-graphics/commit/bc44831419ba9c50e407bd316c9f9727b7acb722)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
