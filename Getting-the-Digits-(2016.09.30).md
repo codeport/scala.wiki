@@ -24,6 +24,7 @@
 
 ## 문제풀이
 * [용준 & 성큼](https://gist.github.com/sungkmi/cab91579e4fdc66a0252a82907bb5aae)
+* [대영 & 기영 & 상근](https://gist.github.com/sangkeon/34f6825e70327463f469df87a4c64dea)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 대영
