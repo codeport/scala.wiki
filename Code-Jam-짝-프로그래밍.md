@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Senate Evacuation (2016.10.14)]]
 * [[FastParse & Parboiled2 (2016.10.07)]]
 * [[Getting the Digits (2016.09.30)]]
 * [[java NIO tutorial (2016.09.23)]]
