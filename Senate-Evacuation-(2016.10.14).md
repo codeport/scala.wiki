@@ -23,8 +23,8 @@
   * 오늘 문제가 잘 풀렸으면 좋겠다.
 
 ## 문제풀이
-[Wayne & 용준](https://gist.github.com/waynejo/a50a484e9dbbd35fc911d6b5d68c4341)
-[상근&기영&성큼](https://gist.github.com/sangkeon/8316c5d683da454716fca481112a0246)
+* [Wayne & 용준](https://gist.github.com/waynejo/a50a484e9dbbd35fc911d6b5d68c4341)
+* [상근&기영&성큼](https://gist.github.com/sangkeon/8316c5d683da454716fca481112a0246)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 
