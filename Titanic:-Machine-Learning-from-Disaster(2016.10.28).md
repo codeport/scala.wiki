@@ -20,5 +20,8 @@
   * Deview 다녀옴
   * 스터디 잘 진행됐으면
 
+## 코드
+* [기영&성큼](https://gist.github.com/sungkmi/67c7a7f09c2015dd4643094fa1afdd0d)
+
 ## 회고
 * 
