@@ -22,6 +22,7 @@
 
 ## 코드
 * [기영&성큼](https://gist.github.com/sungkmi/67c7a7f09c2015dd4643094fa1afdd0d)
+* [Wayne & 용준](https://gist.github.com/waynejo/8b7200035232dc89d31874ec8891975d)
 
 ## 회고
 * 
