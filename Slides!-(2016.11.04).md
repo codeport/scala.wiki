@@ -23,7 +23,7 @@
   * 문제가 풀렸으면
 
 ## 문제풀이
-* 
+* [상근 & Wayne & 기영](https://gist.github.com/waynejo/0e1bfa17825b3a1bcee8162add6728df) 
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
