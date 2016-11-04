@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Slides! (2016.11.04)]]
 * [[Titanic: Machine Learning from Disaster(2016.10.28)]]
 * [[Neural Networks from Scratch (2016.10.21)]]
 * [[Senate Evacuation (2016.10.14)]]
