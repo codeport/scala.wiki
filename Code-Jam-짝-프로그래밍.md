@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Type-Driven Development with Idris (2016.11.18)]]
 * [[Type-Driven Development with Idris (2016.11.11)]]
 * [[Slides! (2016.11.04)]]
 * [[Titanic: Machine Learning from Disaster(2016.10.28)]]
