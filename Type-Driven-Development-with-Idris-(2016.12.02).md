@@ -38,3 +38,4 @@
   * 잘 참석할 수 있도록 하겠습니다.
 
 ## 나머지 공부
+* [성큼이] (https://gist.github.com/sungkmi/9aa1767cb71f78729b8c1986f74b2702)
