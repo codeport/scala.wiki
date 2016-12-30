@@ -31,5 +31,6 @@
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * [Wayne&용준](https://gist.github.com/waynejo/dc493bac88a16b2d5b4d59e4df9f2e4b)
 * [seoh&상근](https://github.com/seoh/tdd-idris-exercises/blob/master/5.3.idr)
+* [기영&성큼](https://gist.github.com/sungkmi/3703ea08bf1b2c44ea0a29b663d56d38)
 
 ## 나머지 공부
