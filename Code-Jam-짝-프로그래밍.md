@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2016
+* [[Type-Driven Development with Idris (2016.12.30)]]
 * [[Type-Driven Development with Idris (2016.12.23)]]
 * [[Type-Driven Development with Idris (2016.12.16)]]
 * [[Type-Driven Development with Idris (2016.12.09)]]
