@@ -56,3 +56,4 @@
 
 ## 나머지 공부
 
+[seoh](https://github.com/seoh/tdd-idris-exercises/blob/master/6.2.idr)
