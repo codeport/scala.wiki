@@ -1,4 +1,4 @@
-# Ch.5.3
+# Ch.6.1
 
 ## 체크인 (기분/근황/기대하는 바)
 * 상근
@@ -56,4 +56,4 @@
 
 ## 나머지 공부
 
-[seoh](https://github.com/seoh/tdd-idris-exercises/blob/master/6.2.idr)
+- [seoh](https://github.com/seoh/tdd-idris-exercises/blob/master/6.2.idr)
