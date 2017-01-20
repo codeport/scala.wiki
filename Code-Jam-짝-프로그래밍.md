@@ -5,9 +5,12 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
-## 2016
+## 2017
+* [[Type-Driven Development with Idris (2017.01.20)]]
 * [[Type-Driven Development with Idris (2017.01.13)]]
 * [[Type-Driven Development with Idris (2017.01.06)]]
+
+## 2016
 * [[Type-Driven Development with Idris (2016.12.30)]]
 * [[Type-Driven Development with Idris (2016.12.23)]]
 * [[Type-Driven Development with Idris (2016.12.16)]]
