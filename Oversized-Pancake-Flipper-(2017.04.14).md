@@ -31,5 +31,6 @@
 * [seoh&성큼](https://gist.github.com/sungkmi/ee1c6ff9cef980effa6200317f1f471f)
 * [Wayne&용준 - Oversized Pancake Flipper](https://gist.github.com/waynejo/05b12153e57a6f262f50befe995cf290)
 * [Wayne&용준 - Tidy Numbers](https://gist.github.com/waynejo/e3714d8545f2c51de71abe7caf81f9be)
+* [기영&상근](https://gist.github.com/sangkeon/d217007519f9cd898ea6b04cb809c9a9)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
