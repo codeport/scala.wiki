@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
+* [[Introduction to programming with dependent types in Scala (2017.04.28)]]
 * [[Introduction to programming with dependent types in Scala (2017.04.21)]]
 * [[Oversized Pancake Flipper (2017.04.14)]]
 * [[Type-Driven Development with Idris (2017.04.07)]]
