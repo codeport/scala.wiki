@@ -6,7 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
-* [[Shapeless 101 (2017.05.17)]]
+* [[Shapeless 101 (2017.05.12)]]
 * [[Introduction to programming with dependent types in Scala (2017.05.05)]]
 * [[Introduction to programming with dependent types in Scala (2017.04.28)]]
 * [[Introduction to programming with dependent types in Scala (2017.04.21)]]
