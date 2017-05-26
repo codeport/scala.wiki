@@ -1,4 +1,4 @@
-# [SCALA EXERCISES](https://www.scala-exercises.org/cats/)
+# [SCALA EXERCISES - Cats](https://www.scala-exercises.org/cats/)
 
 ## 체크인 (기분/근황/기대하는 바)
 * 상근
