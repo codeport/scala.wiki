@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
+* [[SCALA EXERCISES - Cats (2017.06.02)]]
 * [[SCALA EXERCISES - Cats (2017.05.26)]]
 * [[SCALA EXERCISES (2017.05.19)]]
 * [[Shapeless 101 (2017.05.12)]]
