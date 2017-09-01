@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
+* [[Advanced Scala with Cats (2017.09.01)]]
 * [[Advanced Scala with Cats (2017.08.25)]]
 * [[Advanced Scala with Cats (2017.08.18)]]
 * [[Advanced Scala with Cats (2017.08.11)]]
