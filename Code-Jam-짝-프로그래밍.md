@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
+* [[Purely Functional Data Structure (2017.09.15)]]
 * [[Advanced Scala with Cats (2017.09.08)]]
 * [[Advanced Scala with Cats (2017.09.01)]]
 * [[Advanced Scala with Cats (2017.08.25)]]
