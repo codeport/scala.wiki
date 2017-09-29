@@ -1,6 +1,6 @@
 # [Purely Functional Data Structure](https://www.cs.cmu.edu/~rwh/theses/okasaki.pdf)
 
-### Ch 2
+### Ch 3
 
 ## 체크인 (기분/근황/기대하는 바)
 * 
