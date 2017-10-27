@@ -7,7 +7,7 @@
 
 ## 2017
 * [[Essential Scala (2017.10.27)]]
-* [[Purely Functional Data Structure (2017.10.20)]]
+* [[Essential Scala (2017.10.20)]]
 * [[Purely Functional Data Structure (2017.10.13)]]
 * [[Purely Functional Data Structure (2017.09.29)]]
 * [[Purely Functional Data Structure (2017.09.22)]]
