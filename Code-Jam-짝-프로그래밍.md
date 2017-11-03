@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2017
+* [[Essential Scala (2017.11.03)]]
 * [[Essential Scala (2017.10.27)]]
 * [[Essential Scala (2017.10.20)]]
 * [[Purely Functional Data Structure (2017.10.13)]]
