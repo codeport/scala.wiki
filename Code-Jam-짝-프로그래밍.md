@@ -5,6 +5,9 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
+## 2018
+* [[Essential Scala (2018.1.5)]]
+
 ## 2017
 * [[Essential Scala (2017.12.29)]]
 * [[Essential Scala (2017.12.15)]]
