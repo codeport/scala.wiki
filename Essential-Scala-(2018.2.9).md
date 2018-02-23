@@ -1,6 +1,6 @@
 # [Essential Scala](https://underscore.io/training/courses/essential-scala/)
  
-### Ch 5.5~
+### Ch 6.8.3~
 
 ## 체크인 (기분/근황/기대하는 바)
 * 상민
