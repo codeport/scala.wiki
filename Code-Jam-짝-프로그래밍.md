@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2018
+* [[Essential Scala (2018.3.9)]]
 * [[Essential Scala (2018.3.2)]]
 * [[Essential Scala (2018.2.23)]]
 * [[Essential Scala (2018.2.9)]]
