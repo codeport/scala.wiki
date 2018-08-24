@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2018
+* [[Learn Functional Programming course/tutorial on Scala (2018.8.24)]]
 * [[Learn Functional Programming course/tutorial on Scala (2018.8.17)]]
 * [[Learn Functional Programming course/tutorial on Scala (2018.8.10)]]
 * [[Learn Functional Programming course/tutorial on Scala (2018.8.3)]]
