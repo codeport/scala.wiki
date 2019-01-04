@@ -5,6 +5,9 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
+## 2019
+* [[Functional Programming for Mortals with Scalaz (2018.1.4)]]
+
 ## 2018
 * [[Learn Functional Programming course/tutorial on Scala (2018.12.14)]]
 * [[Learn Functional Programming course/tutorial on Scala (2018.11.30)]]
