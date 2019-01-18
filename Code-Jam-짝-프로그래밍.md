@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Functional Programming for Mortals with Scalaz (2019.1.18)]]
 * [[Functional Programming for Mortals with Scalaz (2019.1.4)]]
 
 ## 2018
