@@ -33,5 +33,7 @@
 
 ## 코드 
 [Wayne&은정](https://gist.github.com/waynejo/aa4d4487658e8332b9d1900d20fde667)
+[성큼](https://gist.github.com/sungkmi/9b4f8e2631bb59106683a43c481efb9c)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
