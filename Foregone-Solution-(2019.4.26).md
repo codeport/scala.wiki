@@ -34,6 +34,7 @@
 ## 코드
 * [Wayne&은정](https://gist.github.com/waynejo/aa4d4487658e8332b9d1900d20fde667)
 * [성큼](https://gist.github.com/sungkmi/9b4f8e2631bb59106683a43c481efb9c)
+* [김유진] (https://gist.github.com/eugene70/e0dd03c6b22de6c95265e904fef4db7b)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
