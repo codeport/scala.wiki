@@ -36,7 +36,7 @@
 * [성큼](https://gist.github.com/sungkmi/9b4f8e2631bb59106683a43c481efb9c)
 * [김유진](https://gist.github.com/eugene70/e0dd03c6b22de6c95265e904fef4db7b)
 * [통구이](https://gist.github.com/tong92/3695572a0b264f0cc4b04a3a9f13d8f5)
-* [상근] (https://gist.github.com/sangkeon/378ebb82dad4edb5cb5cc0a063558781)
+* [상근](https://gist.github.com/sangkeon/378ebb82dad4edb5cb5cc0a063558781)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할 일)
 * 
