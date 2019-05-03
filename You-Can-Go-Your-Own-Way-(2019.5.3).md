@@ -24,3 +24,4 @@
   * 문제 잘 풀고 갔으면 좋겠다.
 
 ## 코드
+[성큼&Wayne](https://gist.github.com/waynejo/bc79665297e15871b1c208d25da28d1b)
