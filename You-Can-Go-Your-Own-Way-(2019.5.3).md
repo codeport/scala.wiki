@@ -25,4 +25,5 @@
 
 ## 코드
 [성큼&Wayne q2](https://gist.github.com/waynejo/bc79665297e15871b1c208d25da28d1b)
+
 [성큼&Wayne q3](https://gist.github.com/waynejo/233d8eb9754ecdb1be461082c663c1d2)
