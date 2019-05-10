@@ -24,4 +24,6 @@
 ## 코드
 [벨몽&Wayne](https://gist.github.com/horace-velmont/91507cb3bae15891de1a8fcd8db12c87)
 
+[유진&성큼&통구이](https://gist.github.com/sungkmi/6a4bd37a1eed8ac6d9541711c55e4d7d)
+
 ## 회고(좋았던 점, 아쉬웠던 점, 다음주까지 할일)
