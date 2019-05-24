@@ -24,5 +24,6 @@
   * 다시 불이 붙을 수 있게 재밌게 하고 갔으면 좋겠다.
 
 ## 코드
+[Wayne](https://gist.github.com/waynejo/575c4e566a3020b0f311fb7ddf9a2aa4)
 
 ## 회고(좋았던 점, 아쉬웠던 점, 다음주까지 할일)
