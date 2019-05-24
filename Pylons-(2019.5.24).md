@@ -25,5 +25,6 @@
 
 ## 코드
 [Wayne](https://gist.github.com/waynejo/575c4e566a3020b0f311fb7ddf9a2aa4)
+[벨몽 (실패코드+java)](https://gist.github.com/horace-velmont/edee961b3170d9e0a7964df60107f046) 
 
 ## 회고(좋았던 점, 아쉬웠던 점, 다음주까지 할일)
