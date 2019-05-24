@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Pylons (2019.5.24)]]
 * [[Dat Bae (2019.5.10)]]
 * [[You Can Go Your Own Way (2019.5.3)]]
 * [[Foregone Solution (2019.4.26)]]
