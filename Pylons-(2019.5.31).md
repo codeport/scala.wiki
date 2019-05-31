@@ -22,6 +22,7 @@
 
 ## 코드
 * [성큼 & Jake](https://gist.github.com/sungkmi/420499a04b6f6b484f35727ad41b9d59)
+* [유진 & 벨몽](https://gist.github.com/horace-velmont/ce4847f91cfd737811594e17b6a5b96f)
 
 
 ## 회고(좋았던 점, 아쉬웠던 점, 다음주까지 할일)
