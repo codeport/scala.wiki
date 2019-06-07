@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Functional and Reactive Domain Modeling (2019.6.7)]]
 * [[Pylons (2019.5.31)]]
 * [[Pylons (2019.5.24)]]
 * [[Dat Bae (2019.5.10)]]
