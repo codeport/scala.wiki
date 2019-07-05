@@ -1,6 +1,7 @@
 # Functional and Reactive Domain Modeling
 
 [ Functional and Reactive Domain Modeling ]( https://www.manning.com/books/functional-and-reactive-domain-modeling )
+
 2.3 ~ 
 
 ## 체크인 (기분/근황/기대하는 바)
