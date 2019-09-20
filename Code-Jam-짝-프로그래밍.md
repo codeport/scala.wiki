@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Functional and Reactive Domain Modeling (2019.9.20)]]
 * [[Functional and Reactive Domain Modeling (2019.9.6)]]
 * [[Functional and Reactive Domain Modeling (2019.8.30)]]
 * [[Functional and Reactive Domain Modeling (2019.8.23)]]
