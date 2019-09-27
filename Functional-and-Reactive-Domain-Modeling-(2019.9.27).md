@@ -1,7 +1,7 @@
 # Functional and Reactive Domain Modeling
 
 [ Functional and Reactive Domain Modeling ]( https://www.manning.com/books/functional-and-reactive-domain-modeling )
-Ch 5.4 ~ 
+Ch 5.4 ~ 5.6
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
@@ -38,4 +38,36 @@ Ch 5.4 ~
   * 오늘도 잘 읽고 갔으면
  
 ## 회고(좋았던 점, 아쉬웠던 점, 다음주까지 할일)
-*
+* 성큼
+  * 5장 다 끝냈다. Free Monad도 열심히 설명드렸다.
+  * 얼마나 이해를 하시고 가시는지는 잘 모르겠다.
+  * 출석만 목표로
+* 재성
+  * Free 관련한 설명을 자세히 들었다.
+  * 예전 게 기억이 안나서 검색하는 경우가 많았다.
+  * 복습
+* Wayne
+  * Free Monad 봤다
+  * 좋은 개념이지만 잘 쓸수 있을까
+  * 참석
+* 통구이
+  * 5장 다 끝냈다
+  * Free 어려웠다
+  * 잘 쉬고 오겠다
+* 유진
+  * 다른 시간보다 많이 주워들었다
+  * 여전히 코드 리딩이 어렵다
+  * 잘 참석
+* 벨몽
+  * Magic을 얻었다
+  * 기본 문법이 어렵다
+  * 타이핑을 해보겠다
+* xxxnell
+  * 진도 많이 나갔다
+  * 후반부에 당이 떨어졌다
+  * 외국 출장 다녀올 예정
+* Jake
+  * 중간에 간식을 먹었다
+  * 너무 빨리 나갔다
+  * 잘 참석
+
