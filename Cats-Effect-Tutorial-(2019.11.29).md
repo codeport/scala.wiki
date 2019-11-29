@@ -1,6 +1,6 @@
 # Cats Effect Tutorial
 
-[Cats Effect Tutorial - Tcp Echo Server]( https://typelevel.org/cats-effect/tutorial/tutorial.html )
+[Cats Effect Tutorial - Tcp Echo Server]( https://typelevel.org/cats-effect/tutorial/tutorial.html#tcp-echo-server---concurrent-system-with-fibers )
 
 
 ## 체크인 (기분/근황/기대하는 바)
