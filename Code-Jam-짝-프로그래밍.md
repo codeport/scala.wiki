@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Cats Effect Tutorial (2019.11.29)]]
 * [[Cats Effect Tutorial (2019.11.15)]]
 * [[Functional and Reactive Domain Modeling (2019.11.8)]]
 * [[Functional and Reactive Domain Modeling (2019.11.1)]]
