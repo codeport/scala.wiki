@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2019
+* [[Foundation of functional programming (2019.12.13)]]
 * [[Foundation of functional programming (2019.12.6)]]
 * [[Cats Effect Tutorial (2019.11.29)]]
 * [[Cats Effect Tutorial (2019.11.15)]]
