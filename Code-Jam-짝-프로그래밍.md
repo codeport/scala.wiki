@@ -5,6 +5,9 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
+## 2020
+* [[Foundation of functional programming (2020.1.3)]]
+
 ## 2019
 * [[Foundation of functional programming (2019.12.20)]]
 * [[Foundation of functional programming (2019.12.13)]]
