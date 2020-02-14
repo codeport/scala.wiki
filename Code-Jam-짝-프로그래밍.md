@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Foundation of functional programming (2020.2.14)]]
 * [[Foundation of functional programming (2020.2.7)]]
 * [[Foundation of functional programming (2020.1.31)]]
 * [[Foundation of functional programming (2020.1.17)]]
