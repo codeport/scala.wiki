@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Modern Systems Programming with Scala Native (2020.3.6)]]
 * [[Modern Systems Programming with Scala Native (2020.2.28)]]
 * [[Foundation of functional programming (2020.2.21)]]
 * [[Foundation of functional programming (2020.2.21)]]
