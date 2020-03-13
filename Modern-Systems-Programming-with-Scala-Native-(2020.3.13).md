@@ -2,6 +2,8 @@
 
 [Modern Systems Programming with Scala Native]( https://pragprog.com/book/rwscala/modern-systems-programming-with-scala-native ) 
 
+~ P36까지 봤음
+
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
   * 편안
@@ -21,4 +23,19 @@
   * 저번주에 빠져서 진도 잘 쫓아갔으면
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
-* 
+* 성큼
+  * 책도 보고 컴파일도 해봤다
+  * 진도가 약간 느린 것 같다
+  * 코드 좀 더 돌려보고 오겠다
+* 수민
+  * 컴파일하고 실행시켜봤다
+  * 없다
+  * ngram에 대해 더 이해해보겠다
+* 통구이
+  * native에 대해 잘 몰라서 보면 무조건 새로운 거여서 좋다
+  * 진도가 약간 느리다
+  * container 만들어서 연결시켜봐야겠다 (윈도우ㅠㅠ)
+* 유진
+  * 스터디에 올 수 있었다
+  * 실행을 못 해 봤다 (llvm 설치중)
+  * 홈페이지 보고 실행시켜 보겠다
