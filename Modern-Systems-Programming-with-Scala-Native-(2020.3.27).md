@@ -2,6 +2,8 @@
 
 [Modern Systems Programming with Scala Native]( https://pragprog.com/book/rwscala/modern-systems-programming-with-scala-native ) 
 
+~ p78
+
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
   * 살짝 정신이 없다
@@ -17,4 +19,15 @@
   * 오늘 하는 거 잘 알아갔으면
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
-*
+* 성큼
+  * 진도를 다 따라잡았다
+  * 코딩은 거의 못했다
+  * 건강을 좀 더 회복시키겠다
+* 벨몽
+  * native 관련 지식 좀 더 깊이 알게 됐다
+  * 크게 없다
+  * 참여를 목표로
+* 통구이
+  * 다 모르는 거라서 많이 알아간다
+  * 쫓아가기가 힘들다
+  * 잘 쉬고 오겠다
