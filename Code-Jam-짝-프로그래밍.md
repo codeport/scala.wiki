@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Modern Systems Programming with Scala Native (2020.4.24)]]
 * [[Modern Systems Programming with Scala Native (2020.4.17)]]
 * [[Modern Systems Programming with Scala Native (2020.4.10)]]
 * [[Modern Systems Programming with Scala Native (2020.4.3)]]
