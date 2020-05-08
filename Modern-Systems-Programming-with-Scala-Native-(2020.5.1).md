@@ -2,7 +2,7 @@
 
 [Modern Systems Programming with Scala Native]( https://pragprog.com/book/rwscala/modern-systems-programming-with-scala-native ) 
 
-~ p144
+~ p164
 
 ## 체크인 (기분/근황/기대하는 바)
 * Wayne
