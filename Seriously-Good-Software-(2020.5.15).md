@@ -1,6 +1,6 @@
 # Seriously Good Software
 
-[Seriously Good Software]( https://pragprog.com/book/rwscala/modern-systems-programming-with-scala-native ) 
+[Seriously Good Software]( https://www.manning.com/books/seriously-good-software ) 
 
 
 ## 체크인 (기분/근황/기대하는 바)
