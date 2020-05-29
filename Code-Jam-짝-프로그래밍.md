@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Seriously Good Software (2020.5.29)]]
 * [[Seriously Good Software (2020.5.22)]]
 * [[Seriously Good Software (2020.5.15)]]
 * [[Modern Systems Programming with Scala Native (2020.5.8)]]
