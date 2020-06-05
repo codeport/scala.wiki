@@ -30,6 +30,8 @@
 
 [ch2(유진, 성큼)](https://gist.github.com/eugene70/d058c246f72660c54230fa8a8b5d7751)
 
+[ch2-ex3(유진, 성큼)](https://gist.github.com/eugene70/bd805db52863e54f7bc2144d954aebe5)
+
 [ch1(Wayne, 통구이, 영서)](https://gist.github.com/tong92/02ae40970ad0615cf3879d35ee7e5fab)
 
 [ch2(Wayne, 통구이, 영서)](https://gist.github.com/1b9952bbd68741a598eff662ef7ce05b.git)
