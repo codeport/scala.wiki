@@ -27,6 +27,7 @@
 
 ## 코드
 [ch1(유진, 성큼)](https://gist.github.com/eugene70/392ed77fde811391cf15724b20f410f6)
+[ch2(유진, 성큼)](https://gist.github.com/eugene70/d058c246f72660c54230fa8a8b5d7751)
 
 [ch1(Wayne, 통구이, 영서)](https://gist.github.com/tong92/02ae40970ad0615cf3879d35ee7e5fab)
 
