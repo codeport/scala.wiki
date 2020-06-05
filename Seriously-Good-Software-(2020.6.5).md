@@ -32,6 +32,7 @@
 
 [ch1(Wayne, 통구이, 영서)](https://gist.github.com/tong92/02ae40970ad0615cf3879d35ee7e5fab)
 
+[ch2(Wayne, 통구이, 영서)](https://gist.github.com/1b9952bbd68741a598eff662ef7ce05b.git)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
