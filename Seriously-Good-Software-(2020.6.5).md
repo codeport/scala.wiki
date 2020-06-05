@@ -27,6 +27,7 @@
 
 ## 코드
 [ch1(유진, 성큼)](https://gist.github.com/eugene70/392ed77fde811391cf15724b20f410f6)
+[chq(Wayne, 통구이, 영서)](https://gist.github.com/tong92/02ae40970ad0615cf3879d35ee7e5fab)
 
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
