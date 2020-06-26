@@ -1,7 +1,7 @@
 # Seriously Good Software
 
 [Seriously Good Software]( https://www.manning.com/books/seriously-good-software ) 
-(~ ??)
+(~ Ch3 speed 2)
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
@@ -34,4 +34,23 @@
 * [ch3-speed2_state(영서, 성큼)](https://gist.github.com/tomatophobia/a38a4a3055740e9a816ea1215afaa44d)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
-* 
+* 성큼
+  * 코딩 열심히 했다
+  * 공유를 간단히만 한 거
+  * 복습
+* 영서
+  * State Monad 처음 써봤다
+  * 딱히 없다
+  * 책 읽은지 오래돼서 복습하겟다
+* Wayne
+  * State Monad 봤다
+  * 없다
+  * 잘 쉬고 오겠다
+* 벨몽
+  * 오랫만에 스칼라 코딩했다
+  * 없다
+  * 스칼라를 좀 보고 오겠다
+* 통구이
+  * 이전 문제 스칼라로 풀어봤다
+  * State Monad를 너무 마지막에 봤다
+  * 잘 쉬고 오겠다
