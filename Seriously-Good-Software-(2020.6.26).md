@@ -28,6 +28,7 @@
 ## 코드
 
 [ch3-ex1(영서,성큼)](https://gist.github.com/tomatophobia/7584cca459aae1315a3ec7e8eb49e2c0)
+[ch3-ex1(벨몽,Wayne,통구이)](https://gist.github.com/horace-velmont/485973f214b2ea9cad89c391d628c172)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
