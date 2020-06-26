@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Seriously Good Software (2020.6.26)]]
 * [[Seriously Good Software (2020.6.12)]]
 * [[Seriously Good Software (2020.6.5)]]
 * [[Seriously Good Software (2020.5.29)]]
