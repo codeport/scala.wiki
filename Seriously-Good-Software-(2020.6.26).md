@@ -31,6 +31,7 @@
 * [ch3-speed1(벨몽,Wayne,통구이)](https://gist.github.com/horace-velmont/485973f214b2ea9cad89c391d628c172)
 * [ch3-speed2(영서, 성큼)](https://gist.github.com/tomatophobia/e819a66d262186315e80cc5986b03a31)
 * [ch3-speed2(벨몽,Wayne,통구이)](https://gist.github.com/horace-velmont/751fa84a9c104b5cf479a1560bbc5acc)
+* [ch3-speed2_state(영서, 성큼)](https://gist.github.com/tomatophobia/a38a4a3055740e9a816ea1215afaa44d)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
