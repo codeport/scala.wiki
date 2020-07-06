@@ -28,3 +28,6 @@
   * 열심히 코딩을 해봐서 좋았다.
   * 중간에 시행착오를 많이 겪은것 같다.
   * State Monad 복습을 해 오겠다.
+
+## 나머지공부
+* [성큼이](https://gist.github.com/sungkmi/b30a338e35825f1eaf804fed92ed550e)
