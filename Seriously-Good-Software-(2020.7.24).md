@@ -24,7 +24,27 @@
   * 피곤하다.
   * 열심히 일하고 육아도 하고 있다.
   * 코딩을 했으면 좋겠다.
-
+## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
+* Wayne
+  * State Monad를 봐서 좋았다.
+  * Monad Trans 당황했다.
+  * 잘 쉬고 오겠다.
+* Jake
+  * Scala 해서 좋았다.
+  * 많이 이해를 못해서 아쉽다.
+  * 덜피곤하게 오겠다.
+* 영서
+  * StateT, F를 알게되어 좋았다.
+  * 없다.
+  * Cats를 좀더 잘 알아보고 오겠다.
+* 벨몽
+  * State Monad를 봐서 좋았다.
+  * 피로가 몰려와서 아쉬웠다.
+  * 참석하겠다.
+* 성큼
+  * 오랜만에 스터디 해서 좋았다.
+  * 진도를 못나가서 아쉬웠다.
+  * 하던거 마무리를 해오겠다.
 # 코드
 * [영서, 벨몽, 성큼](https://gist.github.com/horace-velmont/5a22c2891dd42f434b8095beb10ceac1)
 * [영서, 벨몽, 성큼 - 작업중(StateMonad)](https://gist.github.com/horace-velmont/c3dbad55a34af2dec5b8fd66e89a43e7)
