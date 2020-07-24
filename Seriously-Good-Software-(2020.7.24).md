@@ -24,3 +24,6 @@
   * 피곤하다.
   * 열심히 일하고 육아도 하고 있다.
   * 코딩을 했으면 좋겠다.
+
+# 코드
+* [영서, 벨몽, 성큼](https://gist.github.com/horace-velmont/5a22c2891dd42f434b8095beb10ceac1)
