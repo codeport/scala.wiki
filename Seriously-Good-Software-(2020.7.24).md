@@ -48,3 +48,6 @@
 # 코드
 * [영서, 벨몽, 성큼](https://gist.github.com/horace-velmont/5a22c2891dd42f434b8095beb10ceac1)
 * [영서, 벨몽, 성큼 - 작업중(StateMonad)](https://gist.github.com/horace-velmont/c3dbad55a34af2dec5b8fd66e89a43e7)
+
+# 나머지 공부
+* [성큼이](https://gist.github.com/sungkmi/0d2cb8686d7f6170eec0a216eb776301)
