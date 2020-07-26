@@ -51,3 +51,4 @@
 
 # 나머지 공부
 * [성큼이](https://gist.github.com/sungkmi/0d2cb8686d7f6170eec0a216eb776301)
+* [WayneJo](https://gist.github.com/waynejo/577ec265401b27fd0e00b8477cd7bdcf)
