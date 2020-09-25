@@ -28,6 +28,7 @@
 * [영서](https://gist.github.com/tomatophobia/3f1741978ae12a9d173c5d4622caa214)
 * [성큼](https://gist.github.com/sungkmi/56bd2a907afef3dfe568c0fbe861fb14)
 * [제이크](https://gist.github.com/TGRyu/e9f70c8e1c72af6a95f42a0eb6fa2696)
+* [상근](https://gist.github.com/sangkeon/00989d52da98eb9c4c776143150b9657)
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
 
