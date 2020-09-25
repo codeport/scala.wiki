@@ -24,11 +24,13 @@
   * 여러가지로 바쁨
   * 재밌게 잘 읽고 갔으면
 
+# 코드
+* [영서](https://gist.github.com/tomatophobia/3f1741978ae12a9d173c5d4622caa214)
+* [성큼](https://gist.github.com/sungkmi/56bd2a907afef3dfe568c0fbe861fb14)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
 
-# 코드
-[영서](https://gist.github.com/tomatophobia/3f1741978ae12a9d173c5d4622caa214)
 
 # 나머지 공부
 
