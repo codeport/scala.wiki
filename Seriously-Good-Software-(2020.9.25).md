@@ -28,6 +28,7 @@
 * 
 
 # 코드
+[영서](https://gist.github.com/tomatophobia/3f1741978ae12a9d173c5d4622caa214)
 
 # 나머지 공부
 
