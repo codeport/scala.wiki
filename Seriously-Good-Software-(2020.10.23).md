@@ -30,6 +30,7 @@
 
 # 코드
 * [성큼](https://gist.github.com/sungkmi/bacee474006ffde3925222925ac39773)
+* [Wayne](https://gist.github.com/waynejo/0d22e5e022f18f898ba4bdae5c6cbab7)
 
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
