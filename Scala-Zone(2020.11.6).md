@@ -2,7 +2,7 @@
 
 [Scala Zone]( https://scala.zone/ )
 
-~ ???
+~ Pattern Syntax
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
