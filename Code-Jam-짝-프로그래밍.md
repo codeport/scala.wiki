@@ -6,7 +6,8 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
-* [[Scala Zone(2020.11.6)]] 
+* [[Scala Zone(2020.11.13)]] 
+* [[Scala Zone(2020.11.6)]]
 * [[Scala Zone(2020.10.30)]]  
 * [[Seriously Good Software (2020.10.23)]]
 * [[Seriously Good Software (2020.9.25)]]
