@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Moving Forward from Scala 2 to Scala 3(2020.11.27)]]
 * [[Moving Forward from Scala 2 to Scala 3(2020.11.20)]]
 * [[Scala Zone(2020.11.13)]] 
 * [[Scala Zone(2020.11.6)]]
