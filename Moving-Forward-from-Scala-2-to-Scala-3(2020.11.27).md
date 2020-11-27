@@ -2,7 +2,7 @@
 
 [Moving Forward from Scala 2 to Scala 3]( https://github.com/lunatech-labs/lunatech-scala-2-to-scala3-course )
 
-~ Ex.3 Top-level Definitions
+Ex.4 Parameter Untupling ~ 
 
 ## 체크인 (기분/근황/기대하는 바)
 * 
