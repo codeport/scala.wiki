@@ -2,7 +2,7 @@
 
 [Moving Forward from Scala 2 to Scala 3]( https://github.com/lunatech-labs/lunatech-scala-2-to-scala3-course )
 
-Ex.4 Parameter Untupling ~ 
+Ex.4 Parameter Untupling ~ Contextual Abstractions - II given, using and summon (슬라이드만)
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
@@ -23,4 +23,19 @@ Ex.4 Parameter Untupling ~
   * 네트웤이 안 끊겼으면
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
-* 
+* 성큼
+  * 비교적 매끄럽게 잘 진행되고 배운것도 많았음
+  * 특별히 없다
+  * 복습
+* Wayne
+  * untuple 기능이 맘에 들었다
+  * 딱히 없다
+  * 잘 쉬고 오겠음
+* 유진
+  * 하나라도 배운 것 같다
+  * 없다
+  * 잘 참석할 수 있도록
+* 창우
+  * 잘 배웠다. 실습도 같이 할 수 있었다.
+  * 인터넷이 또 여러 번 끊겼다
+  * 참석
