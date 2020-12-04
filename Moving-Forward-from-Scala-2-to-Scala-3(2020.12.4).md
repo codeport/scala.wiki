@@ -2,7 +2,7 @@
 
 [Moving Forward from Scala 2 to Scala 3]( https://github.com/lunatech-labs/lunatech-scala-2-to-scala3-course )
 
-Ex.4 Contextual Abstractions - II given, using and summon (슬라이드만) ~ ???
+Ex.4 Contextual Abstractions - II given, using and summon ~ New Types in Dotty: Union- and Intersection Types
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
