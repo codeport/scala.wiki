@@ -2,7 +2,7 @@
 
 [Moving Forward from Scala 2 to Scala 3]( https://github.com/lunatech-labs/lunatech-scala-2-to-scala3-course )
 
-Opaque Type Aliases ~ ???
+Opaque Type Aliases ~ Multiversal equality
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
@@ -23,4 +23,16 @@ Opaque Type Aliases ~ ???
   * 잘 배워갔으면
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
-* 
+* 성큼
+  * 잘 마무리했다
+  * Multiversal Equality 잘 모륵겠다
+  * 문서 좀 찾아보고 오겠다
+* Wayne
+  * 마지막까지 했다
+  * 마지막 문제 못풀었다
+  * 잘 쉬고 오겠다
+* 유진
+  * 이런것도 있구나 알았다
+  * 점점 더 어렵다
+  * 스칼라 기초를 더 하고 오겠다
+
