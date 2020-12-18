@@ -22,6 +22,7 @@
   * [성큼]( https://gist.github.com/sungkmi/61b4f44180f7b4e2b22532149191ab39 )
 * Day2
   * Wayne [part1](https://gist.github.com/waynejo/11aef7c611ab22e2ab1081f1db34cdc5) [part2](https://gist.github.com/waynejo/355a0a2d0edb8bc7056fb3aecfe5717d)
+  * [성큼](https://gist.github.com/sungkmi/18138d11cd3f2b9b2c2cfc8f54df41bb)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
