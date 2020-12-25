@@ -28,6 +28,7 @@
 * Day4
   * Wayne [part1](https://gist.github.com/waynejo/816cad09736ec3aa051d35fd8c833e84) [part2](https://gist.github.com/waynejo/6116d0a545fb44dce5f9600881c1f7b4)
   * [성큼](https://gist.github.com/sungkmi/d4f30461f96c933bef09d3a97515a27f)
+  * [유진](https://gist.github.com/eugene70/51d06e8146fc3dc3935da05cb4686733)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
