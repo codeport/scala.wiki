@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2020
+* [[Advent of Code 2020(2020.12.25)]]
 * [[Advent of Code 2020(2020.12.18)]]
 * [[Moving Forward from Scala 2 to Scala 3(2020.12.11)]]
 * [[Moving Forward from Scala 2 to Scala 3(2020.12.4)]]
