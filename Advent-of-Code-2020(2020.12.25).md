@@ -23,6 +23,8 @@
 ## 문제풀이
 * Day3
   * Wayne [part1](https://gist.github.com/waynejo/e396c6b52bf96be4f5f4c91e5cec4759) [part2](https://gist.github.com/waynejo/4cb04586444bb2816bd588fc547d7b54)
+  * [성큼](https://gist.github.com/sungkmi/bd75d95f4de473734f0693b64e6096fe)
+
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
