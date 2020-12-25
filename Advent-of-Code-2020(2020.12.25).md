@@ -25,6 +25,8 @@
   * Wayne [part1](https://gist.github.com/waynejo/e396c6b52bf96be4f5f4c91e5cec4759) [part2](https://gist.github.com/waynejo/4cb04586444bb2816bd588fc547d7b54)
   * [성큼](https://gist.github.com/sungkmi/bd75d95f4de473734f0693b64e6096fe)
   * [유진](https://gist.github.com/eugene70/ab988e3dd0dc294cef41a3c3b5f7a5bd)
+* Day4
+  * Wayne [part1](https://gist.github.com/waynejo/816cad09736ec3aa051d35fd8c833e84) [part2](https://gist.github.com/waynejo/6116d0a545fb44dce5f9600881c1f7b4)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
