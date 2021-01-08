@@ -24,7 +24,7 @@
 ## 문제풀이
 * Day5
   * [성큼](https://gist.github.com/sungkmi/3506ba60a555442770b56a03834fc04a)
-
+  * [Wayne](https://gist.github.com/waynejo/bc38a5894c5224871e71dce55306e163)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
