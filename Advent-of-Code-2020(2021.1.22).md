@@ -21,5 +21,6 @@
   * [유진](https://gist.github.com/eugene70/200e24b99dd108f772992d412c523cf8)
   * [Wayne](https://gist.github.com/waynejo/5cb541e171d1ff79bc14dad001944afe)
   * [성큼](https://gist.github.com/sungkmi/00c3a9de0836a91c886790311eae0674)
+  * [상근](https://gist.github.com/sangkeon/e82f67f4f68509f32616b493804c61df)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
