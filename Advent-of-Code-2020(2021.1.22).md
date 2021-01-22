@@ -19,5 +19,6 @@
 ## 문제풀이
 * Day8
   * [유진](https://gist.github.com/eugene70/200e24b99dd108f772992d412c523cf8)
+  * [Wayne](https://gist.github.com/waynejo/5cb541e171d1ff79bc14dad001944afe)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
