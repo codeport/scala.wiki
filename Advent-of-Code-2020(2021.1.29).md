@@ -28,6 +28,7 @@
 * Day9
   * [Wayne](https://gist.github.com/waynejo/3467f76a398c8ae36edaeb84cfd91309)
   * [상근](https://gist.github.com/lamdalabs/358bf0f5bf8e46669abf384229ed91ca)
+  * [성큼](https://gist.github.com/sungkmi/178c41a149a28bcd409763318d5d41cd)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
