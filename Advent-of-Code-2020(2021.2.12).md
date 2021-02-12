@@ -19,6 +19,7 @@
 ## 문제풀이
 * Day10
   * [Wayne](https://gist.github.com/waynejo/695308246a91b2e4373b32b1831e26cf)
+  * [성큼](https://gist.github.com/sungkmi/f62d2c7774f3fa89a144c366f5778520)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
