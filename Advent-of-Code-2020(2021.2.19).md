@@ -18,6 +18,7 @@
 
 ## 문제풀이
 * Day11
+  * [Wayne](https://gist.github.com/waynejo/49599f648456e7ee57e68ba40a2e916f)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
