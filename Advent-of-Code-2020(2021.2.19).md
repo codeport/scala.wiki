@@ -20,6 +20,7 @@
 * Day11
   * [Wayne](https://gist.github.com/waynejo/49599f648456e7ee57e68ba40a2e916f)
   * [성큼](https://gist.github.com/sungkmi/7a34570efa4d17a0f0ee2434d9034963)
+  * [유진](https://gist.github.com/eugene70/ecadd8d340edc5c41b851653c491660f)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
