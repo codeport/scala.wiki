@@ -19,6 +19,7 @@
 ## 문제풀이
 * Day12
   * [Wayne](https://gist.github.com/waynejo/d97585f8134cb6dde831033793f89feb)
+  * 벨몽: 못풀었습니다!
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
