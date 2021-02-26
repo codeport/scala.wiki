@@ -20,6 +20,7 @@
 * Day12
   * [Wayne](https://gist.github.com/waynejo/d97585f8134cb6dde831033793f89feb)
   * 벨몽: 못풀었습니다!
+  * [유진](https://gist.github.com/eugene70/b786aba2fd963345b8357787ca402d2d)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
