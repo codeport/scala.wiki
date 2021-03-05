@@ -21,6 +21,7 @@
   * [Wayne](https://gist.github.com/waynejo/1075a603162730ad2e5161b6c06b177f)
   * [벨몽 (2번실패)](https://gist.github.com/horace-velmont/36cb74c52f01e74e66278b9aab0b5691)
   * [성큼](https://gist.github.com/sungkmi/97a162bfa3d149162d6300fd1b66102a)
+  * [유진](https://gist.github.com/eugene70/f55d513e68475ee5471b6810dd7967fc)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
