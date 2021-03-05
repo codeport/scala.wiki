@@ -18,7 +18,7 @@
 
 ## 문제풀이
 * Day13
-
+  * [https://gist.github.com/waynejo/1075a603162730ad2e5161b6c06b177f](Wayne)
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
 ## 나머지 공부
