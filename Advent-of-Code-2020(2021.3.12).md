@@ -22,7 +22,7 @@
 
 ## 문제풀이
 * Day14
-  * 
+  * [Wayne](https://gist.github.com/waynejo/af1f9095b6448580d71c99f6faf7eb9f)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
