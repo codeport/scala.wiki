@@ -24,6 +24,7 @@
 * Day14
   * [Wayne](https://gist.github.com/waynejo/af1f9095b6448580d71c99f6faf7eb9f)
   * [성큼](https://gist.github.com/sungkmi/d48af906a7c18a4477b51b8a7c69a58e)
+  * [벨몽-실패] (https://gist.github.com/horace-velmont/a5887a2d55ec53d3b45caade73a53c38)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
