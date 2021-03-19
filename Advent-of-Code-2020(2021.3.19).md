@@ -24,6 +24,8 @@
 * Day15
   * [Wayne](https://gist.github.com/waynejo/ab5cd673970a9c1138a83b6acfab95b3)
   * [벨몽](https://gist.github.com/horace-velmont/d62e2ee1c1a2bb3ef3abaa2ef94a12ad)
+  * [성큼](https://gist.github.com/sungkmi/e5803b637504e474b001b951915de5f4)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
 
