@@ -23,7 +23,7 @@
 ## 문제풀이
 * Day16
   * [Wayne](https://gist.github.com/waynejo/64d6f6eb183b9ba67be4ed59d76c6b6b)
-  * [성큼](https://gist.github.com/sungkmi/476371cdde768b6334842cc0ff5c59d5)
+  * [성큼](https://gist.github.com/sungkmi/476371cdde768b6334842cc0ff5c59d5/048b53d4fc52d4ca228180173c309fc703828fc4)
   * [유진](https://gist.github.com/eugene70/8c23579e870ace3ae597afb11f455534)
    
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
@@ -39,5 +39,7 @@
   * 참석할 수 있어서 좋았다.
   * 문제를 다 못풀어서 아쉽다.
   * 잘 마무리해서 오겠습니다.
+
 ## 나머지 공부
-* 
+* Day16
+  * [성큼](https://gist.github.com/sungkmi/476371cdde768b6334842cc0ff5c59d5)
