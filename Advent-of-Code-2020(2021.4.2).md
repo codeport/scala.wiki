@@ -23,6 +23,7 @@
 ## 문제풀이
 * Day16
   * [Wayne](https://gist.github.com/waynejo/64d6f6eb183b9ba67be4ed59d76c6b6b)
+  * [성큼](https://gist.github.com/sungkmi/476371cdde768b6334842cc0ff5c59d5)
    
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
