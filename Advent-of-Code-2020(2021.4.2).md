@@ -24,6 +24,7 @@
 * Day16
   * [Wayne](https://gist.github.com/waynejo/64d6f6eb183b9ba67be4ed59d76c6b6b)
   * [성큼](https://gist.github.com/sungkmi/476371cdde768b6334842cc0ff5c59d5)
+  * [유진](https://gist.github.com/eugene70/8c23579e870ace3ae597afb11f455534)
    
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
