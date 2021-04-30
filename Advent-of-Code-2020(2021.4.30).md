@@ -20,6 +20,7 @@
 * Day19
   * [Wayne](https://gist.github.com/waynejo/a3760a066f1c0206254f96f4f0dfc8fa)
   * [성큼](https://gist.github.com/sungkmi/e54089a341361637f56a53049a1a2c00)
+  * [유진](https://gist.github.com/eugene70/ba636f331e670f9667fee010d7f6d2c8)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
