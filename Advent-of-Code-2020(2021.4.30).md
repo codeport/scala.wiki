@@ -17,6 +17,9 @@
   * 문제 잘 풀었으면 좋겠다.
 
 ## 문제풀이
+* Day19
+  * [Wayne](https://gist.github.com/waynejo/a3760a066f1c0206254f96f4f0dfc8fa)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
 ## 나머지 공부
