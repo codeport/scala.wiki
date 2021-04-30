@@ -19,6 +19,7 @@
 ## 문제풀이
 * Day19
   * [Wayne](https://gist.github.com/waynejo/a3760a066f1c0206254f96f4f0dfc8fa)
+  * [성큼](https://gist.github.com/sungkmi/e54089a341361637f56a53049a1a2c00)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
