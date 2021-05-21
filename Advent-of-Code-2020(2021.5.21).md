@@ -19,6 +19,7 @@
 ## 문제풀이
 * Day21
   * [Wayne](https://gist.github.com/waynejo/db28ae717333462f803a8cb02f5fc7b2)
+  * [성큼](https://gist.github.com/sungkmi/92daff31b801976ff9c288b656caaed5)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
