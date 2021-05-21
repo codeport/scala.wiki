@@ -20,6 +20,7 @@
 * Day21
   * [Wayne](https://gist.github.com/waynejo/db28ae717333462f803a8cb02f5fc7b2)
   * [성큼](https://gist.github.com/sungkmi/92daff31b801976ff9c288b656caaed5)
+  * [유진](https://gist.github.com/eugene70/c0774f9b1a50ca73377e54bb8016b629)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
