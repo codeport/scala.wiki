@@ -27,3 +27,5 @@
   * 다른 사람 풀이 참고 좀 해보겠다
 
 ## 나머지 공부
+* Day22
+  * [성큼](https://gist.github.com/sungkmi/62a7a8b3209119414de06bdd355ae3ff)
