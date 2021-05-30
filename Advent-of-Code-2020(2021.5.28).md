@@ -29,3 +29,4 @@
 ## 나머지 공부
 * Day22
   * [성큼](https://gist.github.com/sungkmi/62a7a8b3209119414de06bdd355ae3ff)
+  * [Wayne](https://gist.github.com/waynejo/56bf25b8e2cf12407081e55c3705db45)
