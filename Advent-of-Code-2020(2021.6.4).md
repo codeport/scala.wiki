@@ -20,7 +20,7 @@
 * Day23
   * [Wayne](https://gist.github.com/waynejo/be8f70219e828bffe6a247257f3ea18d)
   * [유진](https://gist.github.com/eugene70/46abca0e1380b7ddee3b10fa0352f351)
-  * [성큼](https://gist.github.com/sungkmi/6f5f4f9e059d7bec8ce31d9ef62aaa9c)
+  * [성큼](https://gist.github.com/sungkmi/6f5f4f9e059d7bec8ce31d9ef62aaa9c/e35b8d2ed82365963878dbabf8aad5573ede72b7)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 성큼
@@ -37,3 +37,5 @@
   * 잘 쉬고 오겠다
 
 ## 나머지 공부
+* Day23
+  * [성큼](https://gist.github.com/sungkmi/6f5f4f9e059d7bec8ce31d9ef62aaa9c)
