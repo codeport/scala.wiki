@@ -39,3 +39,4 @@
 ## 나머지 공부
 * Day23
   * [성큼](https://gist.github.com/sungkmi/6f5f4f9e059d7bec8ce31d9ef62aaa9c)
+  * [유진](https://gist.github.com/eugene70/42b881666762e3896d8017f3bc1d2a91)
