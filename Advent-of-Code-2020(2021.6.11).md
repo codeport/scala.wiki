@@ -14,6 +14,7 @@
 
 ## 문제풀이
 * Day24
+  * [Wayne](https://gist.github.com/waynejo/9dbc0594ecc165ada3c126dd550a8a94)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
