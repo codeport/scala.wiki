@@ -28,4 +28,4 @@
   * 잘 쉬고 오겠다
 
 ## 나머지 공부
-* 
+* [유진](https://gist.github.com/eugene70/abee3c458a31796ee8252e99139f6de2)
