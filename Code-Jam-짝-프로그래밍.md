@@ -7,7 +7,7 @@
 
 ## 2021
 * [[Effective Programming in Scala(2021.7.2)]]
-* [[Effective Programming in Scala(2021.06.25)]]
+* [[Effective Programming in Scala(2021.6.25)]]
 * [[Advent of Code 2020(2021.6.18)]]
 * [[Advent of Code 2020(2021.6.11)]]
 * [[Advent of Code 2020(2021.6.4)]]
