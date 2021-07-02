@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2021
+* [[Effective Programming in Scala(2021.7.2)]]
 * [[Effective Programming in Scala(2021.06.25)]]
 * [[Advent of Code 2020(2021.6.18)]]
 * [[Advent of Code 2020(2021.6.11)]]
