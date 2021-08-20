@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2021
+* [[Grokking Simplicity(2021.8.20)]]
 * [[Grokking Simplicity(2021.8.13)]]
 * [[Effective Programming in Scala(2021.8.6)]]
 * [[Effective Programming in Scala(2021.7.30)]]
