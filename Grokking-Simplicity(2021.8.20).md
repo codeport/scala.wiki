@@ -35,6 +35,7 @@ P.39 ~ P.86
   * 그럭저럭 잘 따라갔다
   * 딱히 없었다
   * 이번주 내용도 notion에 정리해보겠다
+  * [Day 2 정리](https://k70.notion.site/Grokking-Simplicity-day-2-10435205ada44e44a6a864876deaece4)
 * Wayne
   * 다 봤다
   * 진도가 천천히 나가는 느낌
