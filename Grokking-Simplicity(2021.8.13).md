@@ -39,3 +39,4 @@
   * functional thinking에 대해서 알 수 있었다
   * 없다
   * 오늘 배운걸 간단하게 정리해보겠다
+  * [Day 1 정리](https://k70.notion.site/Grokking-Simplicity-day-1-cda6a94ee74749ed8e7a6b532283f6b0)
