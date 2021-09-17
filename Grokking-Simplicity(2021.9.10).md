@@ -2,7 +2,7 @@
 
 [Grokking Simplicity]( https://www.manning.com/books/grokking-simplicity )
 
-P.133 ~
+P.133 ~ 166
 
 ## 체크인 (기분/근황/기대하는 바)
 * Wayne
@@ -23,5 +23,3 @@ P.133 ~
   * 짧은 시간에 진도 많이 나가서 좋았다.
   * 여러가지 난관이 있어서 아쉬웠다.
   * 잘쉬고 일 열심히 하고 오겠다.
-
-166p까지 읽음
