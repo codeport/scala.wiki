@@ -2,7 +2,7 @@
 
 [Grokking Simplicity]( https://www.manning.com/books/grokking-simplicity )
 
-P.391 ~
+P.391 ~ 440
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼
