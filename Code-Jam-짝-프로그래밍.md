@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2021
+* [[Grokking Simplicity(2021.12.17)]]
 * [[Grokking Simplicity(2021.11.26)]]
 * [[Grokking Simplicity(2021.11.19)]]
 * [[Grokking Simplicity(2021.11.12)]]
