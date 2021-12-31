@@ -28,6 +28,10 @@
   * [성큼](https://gist.github.com/sungkmi/88db56b12b90fa9d33324bcd2aa1f21f)
   * [유진](https://gist.github.com/eugene70/5aefe5875944b72665b66542ff0db567)
 
+
+* Day3
+  * [Wayne](https://gist.github.com/waynejo/a43eecaa23bcdaa4ffedd8a0289dc13e)
+
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
 
