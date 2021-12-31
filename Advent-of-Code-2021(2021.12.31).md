@@ -31,6 +31,7 @@
 
 * Day3
   * [Wayne](https://gist.github.com/waynejo/a43eecaa23bcdaa4ffedd8a0289dc13e)
+  * [유진](https://gist.github.com/eugene70/e067b25a9871f5215fd06247b952c865)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
