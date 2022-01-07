@@ -14,6 +14,7 @@
 
 ## 문제풀이
 * Day4
+  * [Wayne](https://gist.github.com/waynejo/c75a7d6f9f9affdd6509be2c278ed9f6)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 
