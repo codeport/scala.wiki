@@ -31,3 +31,6 @@
   * 나머지 공부 하고 오겠다
 
 ## 나머지 공부
+* Day 4
+  * [성큼](https://gist.github.com/sungkmi/c532b0725b1a47677364a285527c7b47)
+
