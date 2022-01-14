@@ -20,6 +20,7 @@
 * Day5
   * [Wayne](https://gist.github.com/waynejo/e6d8da750a350bf1cb9d0d8b868def18)
   * [성큼이](https://gist.github.com/sungkmi/b8798b695ddd8aadef706b062e2aa718)
+  * [유진](https://gist.github.com/eugene70/f9395d4a2aa9f2adc9b84cddc8bb64c7)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
