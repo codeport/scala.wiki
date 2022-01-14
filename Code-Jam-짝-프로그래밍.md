@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2021
+* [[Advent of Code 2021(2021.1.14)]]
 * [[Advent of Code 2021(2021.1.7)]]
 * [[Advent of Code 2021(2021.12.31)]]
 * [[Grokking Simplicity(2021.12.24)]]
