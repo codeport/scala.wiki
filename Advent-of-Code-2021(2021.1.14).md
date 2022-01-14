@@ -17,7 +17,7 @@
   * 잘 풀었으면
 
 ## 문제풀이
-* 
+* [Wayne](https://gist.github.com/waynejo/e6d8da750a350bf1cb9d0d8b868def18)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
