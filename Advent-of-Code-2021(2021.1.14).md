@@ -23,6 +23,7 @@
   * [유진](https://gist.github.com/eugene70/f9395d4a2aa9f2adc9b84cddc8bb64c7)
 * Day6
   * [Wayne](https://gist.github.com/waynejo/35d53607bc40972ff79909bf26ed5d52)
+  * [성큼이](https://gist.github.com/sungkmi/cc7bfc5f1e177980b14d8c39879aa1ad)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
