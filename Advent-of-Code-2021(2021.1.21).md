@@ -25,6 +25,7 @@
 * Day8
   * [Wayne](https://gist.github.com/waynejo/ebec8e10fffdf2037e1e88fb418e77de)
   * [성큼](https://gist.github.com/sungkmi/2ef39a7c13f185cab54a175cc3fceb2b)
+  * [유진](https://gist.github.com/eugene70/aa6a35bdd14583e000bcf91461e81179)
 
 ## 회고(좋았던 점/아쉬웠던 점/다음주까지 할일)
 * 
