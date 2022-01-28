@@ -22,7 +22,7 @@
 
 ## 문제풀이
 * Day9
-  * 
+  * [Wayne](https://gist.github.com/waynejo/c00a0a59ff2b0f33ccd879e65884367b)
 
 ## 나머지 공부
 * 
