@@ -24,6 +24,7 @@
 * Day9
   * [Wayne](https://gist.github.com/waynejo/c00a0a59ff2b0f33ccd879e65884367b)
   * [성큼](https://gist.github.com/sungkmi/ce890f3afd33b2945b9a8839062816ad)
+  * [유진](https://gist.github.com/eugene70/79546404ce1687a8dcea0ed59133884a)
 
 ## 나머지 공부
 * 
