@@ -21,10 +21,17 @@
   * 문제 잘 풀었으면
 
 ## 문제풀이
+* Day1
+  * [한뫼](https://github.com/hanmoi-choi/advent-of-code-2021/blob/main/src/main/scala/example/Day1.scala)
+* Day2
+  * [한뫼](https://github.com/hanmoi-choi/advent-of-code-2021/blob/main/src/main/scala/example/Day2.scala)
+* Day3
+  * [한뫼](https://github.com/hanmoi-choi/advent-of-code-2021/blob/main/src/main/scala/example/Day3.scala)
 * Day9
   * [Wayne](https://gist.github.com/waynejo/c00a0a59ff2b0f33ccd879e65884367b)
   * [성큼](https://gist.github.com/sungkmi/ce890f3afd33b2945b9a8839062816ad)
   * [유진](https://gist.github.com/eugene70/79546404ce1687a8dcea0ed59133884a)
+  * [한뫼](https://github.com/hanmoi-choi/advent-of-code-2021/blob/main/src/main/scala/example/Day9.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 성큼
@@ -39,6 +46,10 @@
   * 문제 잘 풀었다
   * 없다
   * 연휴 잘 쉬고 오겠다
+* 한뫼
+  * 문제 풀어서 좋았다. 파트2가 먼지는 모르겠다. 어떻게 하면 볼수 있는지
+  * 시차때문에 1시간만 하고 나와서 아쉬웠다(2시간 늦음)
+  * 아직 풀지못한 다른 날차 문제 풀어오겠다
 
 ## 나머지 공부
 * 
