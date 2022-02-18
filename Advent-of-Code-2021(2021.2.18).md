@@ -15,6 +15,7 @@
 ## 문제풀이
 * Day12
   * [Wayne](https://gist.github.com/waynejo/23bfab1d66356c3c5c69efa5f0f08876)
+  * [성큼](https://gist.github.com/sungkmi/db1aaa5bbd9a6de8a7988e148a403d4f)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
