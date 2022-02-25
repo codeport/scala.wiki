@@ -25,6 +25,7 @@
 * Day14
   * [Wayne](https://gist.github.com/waynejo/12ee755fee2a362c7dcaee2f7989bce6)
   * [성큼](https://gist.github.com/sungkmi/7b84efc609bc0b32cb3c228123a8954b)
+  * [유진](https://gist.github.com/eugene70/7fd8f2b93e45f1b240af65c59456c5d9)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
