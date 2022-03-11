@@ -20,6 +20,7 @@
 * Day15
   * [Wayne](https://gist.github.com/waynejo/3a1c41029f02a2ea458a7b7efe2fc9d3)
   * [유진](https://gist.github.com/eugene70/1cfcdddd4af1c3669454202d22e694f5)
+  * [성큼](https://gist.github.com/sungkmi/26fb4b99fd7374071617090d1ba05c49)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
