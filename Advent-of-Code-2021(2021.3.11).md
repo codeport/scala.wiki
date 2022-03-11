@@ -18,7 +18,7 @@
 
 ## 문제풀이
 * Day15
-  * 
+  * [Wayne](https://gist.github.com/waynejo/3a1c41029f02a2ea458a7b7efe2fc9d3)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
