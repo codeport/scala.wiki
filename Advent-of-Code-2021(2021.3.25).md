@@ -20,6 +20,7 @@
 * Day16
   * [Wayne](https://gist.github.com/waynejo/a66a2aaa5b35be3626e2f6b4288b982e)
   * [성큼](https://gist.github.com/sungkmi/ea599f931af1b63fe26b03c8d9361496)
+  * [tong92](https://gist.github.com/6a6c81948d1109f6f566e5fb707a8762.git)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 *
