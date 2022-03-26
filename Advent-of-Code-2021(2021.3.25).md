@@ -43,3 +43,4 @@
 ## 나머지 공부
 * Day16
   * [성큼](https://gist.github.com/sungkmi/ea599f931af1b63fe26b03c8d9361496)
+  * [tong92](https://gist.github.com/ba22ab87aca99a9e7453a38ccc342192.git)
