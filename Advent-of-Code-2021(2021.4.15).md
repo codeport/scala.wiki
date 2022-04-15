@@ -23,7 +23,7 @@
 ## 문제풀이
 * Day18
   * [Wayne](https://gist.github.com/waynejo/46523042fae20f395630299d6107e7b5)
-  * [성큼](https://gist.github.com/sungkmi/974706cf9f166f9457b34592d1ff93e7)
+  * [성큼](https://gist.github.com/sungkmi/974706cf9f166f9457b34592d1ff93e7/0318698eac7810c32ca48033c92c2950c26d266c)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 성큼이
@@ -44,4 +44,5 @@
   * 참석
 
 ## 나머지 공부
-* 
+* Day18
+  * [성큼](https://gist.github.com/sungkmi/974706cf9f166f9457b34592d1ff93e7)
