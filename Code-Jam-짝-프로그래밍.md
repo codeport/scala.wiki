@@ -364,6 +364,8 @@
 * [[Many Prizes (2015.01.09)]]
 * [[Data Packing (2015.01.02)]]
 
+[[Code Jam 짝 프로그래밍 - 2014]]
+
 ## 2014
 * [[Fair Warning (2014.12.26)]]
 * [[Rope Intranet (2014.12.19)]]
