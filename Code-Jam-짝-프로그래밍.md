@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2022
+* [[Macro Tutorial(2022.12.16)]]
 * [[Macro Tutorial(2022.12.09)]]
 * [[Macro Tutorial(2022.11.18)]]
 * [[Macro Tutorial(2022.11.11)]]
