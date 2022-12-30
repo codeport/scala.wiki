@@ -19,13 +19,28 @@
   * 잘 마무리했으면
 
 ## Advent of Code 2022 문제풀이
+
+[Day 1](https://adventofcode.com/2022/day/1)
+
 ### 문제1
 * [Wayne](https://gist.github.com/waynejo/3113e91cce51f9b9d5934171d180ea22)
 * [tong92](https://gist.github.com/tong92/0001a9751a202a5fd3d55d2b79528918)
 * [성큼이](https://github.com/sungkmi/2022aoc/blob/main/modules/aoc/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day1.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
-* 
+* 통구이
+  * 매크로 마무리 잘했다. 다음거 진행도 했다
+  * 딱히 없다
+  * 잘 쉬다 오겠다
+* Wayne
+  * 하나 잘 마무리했다
+  * 없다
+  * 잘 쉬다 오겠다
+* 성큼이
+  * 매크로 잘 끝냈다
+  * Advent of code 프로젝트 셋업이 시간이 많이 걸렸다
+  * 열심히 일하다 오겠다
+
 
 ## 나머지 공부
 * 
