@@ -18,6 +18,10 @@
   * 할일이 많다
   * 잘 마무리했으면
 
+## Advent of Code 2022 문제풀이
+### 문제1
+* [Wayne](https://gist.github.com/waynejo/3113e91cce51f9b9d5934171d180ea22)
+
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
 
