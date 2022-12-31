@@ -2,8 +2,6 @@
 
 [Macro Tutorial]( https://docs.scala-lang.org/scala3/guides/macros/ )
 
-~ Reflection / Symbols 까지 진도 나갔음 
-
 ## 체크인 (기분/근황/기대하는 바)
 * 통구이
   * 평범
@@ -25,7 +23,7 @@
 ### 문제1
 * [Wayne](https://gist.github.com/waynejo/3113e91cce51f9b9d5934171d180ea22)
 * [tong92](https://gist.github.com/tong92/0001a9751a202a5fd3d55d2b79528918)
-* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/modules/aoc/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day1.scala)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day1.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 통구이
@@ -40,7 +38,6 @@
   * 매크로 잘 끝냈다
   * Advent of code 프로젝트 셋업이 시간이 많이 걸렸다
   * 열심히 일하다 오겠다
-
 
 ## 나머지 공부
 * 
