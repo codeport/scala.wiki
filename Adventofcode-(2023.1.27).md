@@ -16,6 +16,13 @@
   * 열심히 일하고 있다.
   * 간만에 스칼라 코딩이라 잘 적응했으면 좋겠다.
 
+## Advent of Code 2022 문제풀이
+
+[Day 1](https://adventofcode.com/2022/day/1)
+
+### 문제2
+* [Wayne](https://gist.github.com/waynejo/7234d84bf0e5e966a0ea977a7b5062e9)
+
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 
 
