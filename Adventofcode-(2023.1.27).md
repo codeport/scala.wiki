@@ -22,6 +22,7 @@
 
 ### 문제2
 * [Wayne](https://gist.github.com/waynejo/7234d84bf0e5e966a0ea977a7b5062e9)
+* [통구이](https://gist.github.com/ccf146bfff7e523d77b0a4b7866113cc.git)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 
