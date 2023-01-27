@@ -5,6 +5,9 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
+## 2023
+* [[adventofcode (2023.1.27)]]
+
 ## 2022
 * [[Macro Tutorial(2022.12.30)]]
 * [[Macro Tutorial(2022.12.16)]]
