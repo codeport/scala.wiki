@@ -18,7 +18,7 @@
 
 ## Advent of Code 2022 문제풀이
 
-[Day 1](https://adventofcode.com/2022/day/1)
+[Day 2](https://adventofcode.com/2022/day/2)
 
 ### 문제2
 * [Wayne](https://gist.github.com/waynejo/7234d84bf0e5e966a0ea977a7b5062e9)
