@@ -19,6 +19,7 @@
 * [Wayne](https://gist.github.com/waynejo/4fd632b0573f3e4aa88ad61435f490b7)
 * [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day4.scala)
 * [tong92](https://gist.github.com/tong92/519396fe27956c0174e103135adc5c91)
+* [유진](https://gist.github.com/eugene70/2d321f4304fae3f36c7e9f9703511c02)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * Wayne
