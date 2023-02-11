@@ -40,4 +40,18 @@
   * 별 일 없으면 참석하겠다
 
 ## 나머지 공부
-* 
+* 유진
+  * 못 풀었던 day04 문제를 풀었다.
+  * sliding(3, 3)을 사용했는데 grouped(3)이라는 간단한 표현이 있는 걸 알았고, 내부에서는 같은 일을 한다는 걸 알았다.
+  * 다른 풀이 예를 찾아보던 중 scala.util.chaining._ 의 pipe 오퍼레이션을 알게 됐고, 
+이런 체이닝 펑션은 map 같이 원소를 다루는 오퍼레이션이 아니라 객체 자체를 다루는 오퍼레이션이라는 것을 알았다.
+```
+  private def part1_2(data: InputType): Int =
+    data
+      .map(line => line
+        .splitAt(line.length / 2)
+        .tap(println)
+        .pipe((l, r) => l.toSet.intersect(r.toSet).head))
+      .map(toInt)
+      .sum
+```
