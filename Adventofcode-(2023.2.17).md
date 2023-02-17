@@ -48,3 +48,4 @@
 
 
 ## 나머지 공부
+  * [tong92 - day5](https://gist.github.com/tong92/b54b311312024c3273c621907581a861)
