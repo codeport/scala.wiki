@@ -18,6 +18,9 @@
 
 ## 문제풀이
 
+### 문제5
+* [Wayne](https://gist.github.com/waynejo/7100fc3c7667c07c1f73aa22c39a2abe)
+
 ### [Day 5](https://adventofcode.com/2022/day/5)
 * 
 
