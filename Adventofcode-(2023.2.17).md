@@ -22,7 +22,7 @@
 * [Wayne](https://gist.github.com/waynejo/7100fc3c7667c07c1f73aa22c39a2abe)
 
 
-### [Day 5](https://adventofcode.com/2022/day/6)
+### [Day 6](https://adventofcode.com/2022/day/6)
 * [Wayne](https://gist.github.com/waynejo/9ab4f0b2a274eeef46417c207ab11f82)
 
 
