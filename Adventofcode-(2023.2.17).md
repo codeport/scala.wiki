@@ -20,6 +20,7 @@
 
 ### [Day 5](https://adventofcode.com/2022/day/5)
 * [Wayne](https://gist.github.com/waynejo/7100fc3c7667c07c1f73aa22c39a2abe)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day5.scala)
 
 
 ### [Day 6](https://adventofcode.com/2022/day/6)
