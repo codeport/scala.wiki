@@ -24,6 +24,7 @@
 
 ### [Day 7](https://adventofcode.com/2022/day/7)
 * [Wayne](https://gist.github.com/waynejo/b171e576cb1f50b23f358017ee721458)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day7.scala)
 
 
 ### [Day 8](https://adventofcode.com/2022/day/8)
