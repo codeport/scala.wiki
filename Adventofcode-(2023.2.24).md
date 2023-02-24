@@ -29,6 +29,7 @@
 
 ### [Day 8](https://adventofcode.com/2022/day/8)
 * [Wayne](https://gist.github.com/waynejo/31bb1d565c7ca9c4f24e5d69b8ca3f6a)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day8.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
