@@ -54,3 +54,6 @@
   * 푼 것 참조해서 구조를 잡아서 마저 풀어보겠다
 
 ## 나머지 공부
+* 상호
+  * [day07](https://github.com/segomin/2022aoc/blob/main/src/main/scala/aoc/Day07.scala)
+  * [day08](https://github.com/segomin/2022aoc/blob/main/src/main/scala/aoc/Day08.scala)
