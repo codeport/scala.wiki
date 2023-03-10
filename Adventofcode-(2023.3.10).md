@@ -20,7 +20,7 @@
 ## 문제풀이
 
 ### [Day 9](https://adventofcode.com/2022/day/9)
-* 
+* [Wayne](https://gist.github.com/waynejo/7d8927fa4c78a832c5d05b296e0e42d1)
 
 ### [Day 10](https://adventofcode.com/2022/day/10)
 *
