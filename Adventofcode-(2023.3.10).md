@@ -23,7 +23,7 @@
 * [Wayne](https://gist.github.com/waynejo/7d8927fa4c78a832c5d05b296e0e42d1)
 * [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day9.scala)
 * [tong92](https://gist.github.com/tong92/c42d5d8dc8cc5b3bc1d2e4b4f2687f6f)
-* [상호](https://github.com/segomin/2022aoc/blob/main/src/main/scala/aoc/Day09.scala)
+* [상호](https://github.com/segomin/2022aoc/blob/main/src/main/scala/aoc/day10/Day09.scala)
 ### [Day 10](https://adventofcode.com/2022/day/10)
 * [Wayne](https://gist.github.com/waynejo/897ca3aa58ebf1daec37e38a6a1fd523)
 
@@ -50,3 +50,5 @@
   * 장거리 제사가 있어서 운전하고 잘 돌아오겠다
 
 ## 나머지 공부
+* 상호
+  * [day10](https://github.com/segomin/2022aoc/blob/main/src/main/scala/aoc/day10/Day10.scala)
