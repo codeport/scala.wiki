@@ -10,6 +10,7 @@
 
 ### [Day 10](https://adventofcode.com/2022/day/10)
 * [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day10.scala)
+* [tong92](https://gist.github.com/tong92/d7822451695b398e21f14f133f9f3a4c)
 
 ### [Day 11](https://adventofcode.com/2022/day/11)
 * 
