@@ -9,6 +9,9 @@
 ## 문제풀이
 
 ### [Day 10](https://adventofcode.com/2022/day/10)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day1to10/Day10.scala)
+
+### [Day 11](https://adventofcode.com/2022/day/11)
 * 
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
