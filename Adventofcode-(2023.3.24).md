@@ -16,6 +16,7 @@
 
 ### [Day 12](https://adventofcode.com/2022/day/12)
 * [Wayne](https://gist.github.com/waynejo/be6ba0a157c8b2709cb75efb14cbd131)
+* [성큼이](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day11to20/Day12.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
