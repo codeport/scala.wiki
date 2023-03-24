@@ -22,4 +22,4 @@
 * 
 
 ## 나머지 공부
-* 
+* [성큼이 Day11](https://github.com/sungkmi/2022aoc/blob/main/src/main/scala/dev/sungkm/adventofcode2022/day11to20/Day11.scala)
