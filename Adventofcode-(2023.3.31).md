@@ -19,7 +19,7 @@
 ## 문제풀이
 
 ### [Day 13](https://adventofcode.com/2022/day/13)
-*
+* [Wayne](https://gist.github.com/waynejo/623eed33f6767c606d55c71c75f11b46)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
