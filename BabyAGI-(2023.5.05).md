@@ -20,6 +20,9 @@
   * 별 일은 없다
   * 잘 알아갔으면
 
+## 작업내용
+* [성큼이](https://github.com/sungkmi/baby-agi-scala/blob/main/src/main/scala/dev/sungkm/babyagi/BabyAgiMain.scala)
+
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
 
