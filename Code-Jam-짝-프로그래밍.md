@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2023
+* [[BabyAGI (2023.5.05)]]
 * [[Adventofcode (2023.4.28)]]
 * [[Adventofcode (2023.4.21)]]
 * [[Adventofcode (2023.4.14)]]
