@@ -42,4 +42,5 @@
   * 컨디션 잘 유지해서 오겠다
 
 ## 나머지 공부
-* 
+* [상호](https://github.com/segomin/babyagi-scala/blob/main/src/main/scala/main/Main.scala)
+
