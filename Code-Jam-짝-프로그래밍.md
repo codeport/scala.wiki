@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2023
+* [[Writing a GitHub Action with Scala.js (2023.6.02)]]
 * [[BabyAGI (2023.5.19)]]
 * [[BabyAGI (2023.5.12)]]
 * [[BabyAGI (2023.5.05)]]
