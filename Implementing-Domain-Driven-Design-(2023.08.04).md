@@ -2,7 +2,7 @@
 
 [Implementing Domain-Driven Design](https://dl.ebooksworld.ir/motoman/AW.Implementing.Domain-Driven.Design.www.EBooksWorld.ir.pdf)
 
-~ P.29
+~ P.52
 
 ## 체크인 (기분/근황/기대하는 바)
 * 상호
