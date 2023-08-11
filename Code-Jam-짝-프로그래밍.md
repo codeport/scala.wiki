@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2023
+* [[Implementing Domain-Driven Design (2023.08.11)]]
 * [[Implementing Domain-Driven Design (2023.08.04)]]
 * [[Implementing Domain-Driven Design (2023.07.28)]]
 * [[Building a functional, effectful Distributed System from scratch in Scala 3 (2023.7.14)]]
