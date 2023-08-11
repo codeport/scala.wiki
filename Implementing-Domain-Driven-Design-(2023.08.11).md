@@ -2,7 +2,7 @@
 
 [Implementing Domain-Driven Design](https://dl.ebooksworld.ir/motoman/AW.Implementing.Domain-Driven.Design.www.EBooksWorld.ir.pdf)
 
-~ P.52
+P.52 ~ 72
 
 ## 체크인 (기분/근황/기대하는 바)
 * 성큼이
@@ -22,7 +22,18 @@
 *
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
-* 
+* 성큼이
+  * 진도를 어느정도 뺐다
+  * 책이 좀 장황해서 내용 파악에 어려움이 있었다
+  * 한 주 쉬고 다다음주에 뵙겠습니다
+* Wayne
+  * 진도 좀 나갔다
+  * 앞으로도 비슷할 것 같아서 걱정이 좀 된다
+  * 잘 쉬고 오겠다
+* 상호
+  * 늦게라도 참석할 수 있었다
+  * 딱히 없다
+  * 복습해오겠다
 
 ## 나머지 공부
 * 
