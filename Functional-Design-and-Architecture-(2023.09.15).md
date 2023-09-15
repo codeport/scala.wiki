@@ -1,7 +1,7 @@
 # Functional Design and Architecture
 ( https://www.manning.com/books/functional-design-and-architecture )
 
-Ch 2
+Ch 2.1
 
 
 ## 체크인 (기분/근황/기대하는 바)
@@ -22,7 +22,18 @@ Ch 2
 *
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
-* 
+* Wayne
+  * 진도 좀 나갔다
+  * 본격적인 내용보다는 앞으로 어떻게 될 거다가 많았던 것 같다
+  * 잘 쉬다 오겠다
+* 성큼이
+  * 마인드맵을 본 게 인상적이었다
+  * 크게 없다
+  * 열심히 일하다 오겠다
+* 상호
+  * 다른 분들 말씀을 많이 들었다
+  * 별로 없다
+  * 한 번 더 읽고 오겠다
 
 ## 나머지 공부
 * 
