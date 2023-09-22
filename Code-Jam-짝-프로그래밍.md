@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2023
+* [[Functional Design and Architecture (2023.09.22)]]
 * [[Functional Design and Architecture (2023.09.15)]]
 * [[Functional Design and Architecture (2023.09.01)]]
 * [[Implementing Domain-Driven Design (2023.08.25)]]
