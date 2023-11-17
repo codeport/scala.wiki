@@ -6,6 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2023
+* [[Functional Design and Architecture (2023.11.17)]]
 * [[Functional Design and Architecture (2023.10.06)]]
 * [[Functional Design and Architecture (2023.09.22)]]
 * [[Functional Design and Architecture (2023.09.15)]]
