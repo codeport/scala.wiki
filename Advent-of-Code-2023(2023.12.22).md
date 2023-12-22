@@ -18,7 +18,7 @@
 
 ## 문제풀이
 * Day1
-  * [Wayne](https://gist.github.com/waynejo/61ac2a6f5f18e939b47ccc07c1825d6a)
+  * [Wayne](https://gist.github.com/waynejo/753604005c91a574d8a781461e9b0092)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
