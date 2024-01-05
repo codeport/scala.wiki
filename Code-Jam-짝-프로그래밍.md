@@ -5,6 +5,9 @@
 1. [Algospot](http://algospot.com/) 문제 연구 및 풀이 및 공유
 1. 스터디 마무리하며 회고
 
+## 2024
+* [[Advent of Code 2023(2024.01.05)]]
+
 ## 2023
 * [[Advent of Code 2023(2023.12.22)]]
 * [[Functional Design and Architecture (2023.12.15)]]
