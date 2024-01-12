@@ -21,7 +21,14 @@
   * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day05.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
-* 
+* 성큼이
+  * 진도를 조금 나갔다
+  * Day 5는 아직 다 못 풀었다
+  * 문제 마저 풀어 오겠다
+* Wayne
+  * 문제 풀었다
+  * Day 5를 깔끔하게 풀지는 못했다
+  * 잘 쉬고 오겠다
 
 ## 나머지 공부
 * 
