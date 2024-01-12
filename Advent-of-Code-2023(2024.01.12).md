@@ -18,7 +18,7 @@
   * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day04.scala)
 * Day5
   * [Wayne](https://gist.github.com/waynejo/f8f48edc834302682e63da00f55926bb)
-  * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day05.scala)
+  * [성큼이](https://github.com/sungkmi/aoc-2023/blob/3f1d86e11df92fc4b785b82e597550aa082f8768/src/main/scala/dev/sungkm/aoc2023/day01/Day05.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 성큼이
@@ -31,4 +31,5 @@
   * 잘 쉬고 오겠다
 
 ## 나머지 공부
-* 
+* Day5
+  * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day05.scala)
