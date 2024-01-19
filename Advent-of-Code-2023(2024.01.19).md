@@ -19,7 +19,7 @@
 ## 문제풀이
 * Day6
   * [Wayne](https://gist.github.com/waynejo/24da294fdf737a1b9ac1ebdfbc14fbf1)
-
+  * [상호](https://gist.github.com/segomin/2a8d20bb034f8284c8bf70d964f3e719)
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 *
 
