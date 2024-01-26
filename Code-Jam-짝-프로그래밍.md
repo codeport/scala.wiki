@@ -6,7 +6,7 @@
 1. 스터디 마무리하며 회고
 
 ## 2024
-* [[Advent of Code 2023(2024.01.19)]]
+* [[Advent of Code 2023(2024.01.26)]]
 * [[Advent of Code 2023(2024.01.19)]]
 * [[Advent of Code 2023(2024.01.12)]]
 * [[Advent of Code 2023(2024.01.05)]]
