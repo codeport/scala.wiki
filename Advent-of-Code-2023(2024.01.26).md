@@ -20,6 +20,7 @@
 * Day8
   * [Wayne](https://gist.github.com/waynejo/9a2a9a8eb6114a0802883ec69e414908)
   * [성큼이](https://github.com/sungkmi/aoc-2023/blob/5777363be7b1ff4b8bf449e4de6f278d684c1f5f/src/main/scala/dev/sungkm/aoc2023/day01/Day08.scala)
+  * [상호](https://gist.github.com/segomin/5b24e7ffb470bc9f83ccd439845bd0a3)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
