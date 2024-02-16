@@ -18,7 +18,18 @@
   * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day09.scala)
   * [상호](https://gist.github.com/segomin/a7b7a2e7d7748a23894c28fbd9bc7d8a)
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
-* 
+* 성큼이
+  * 문제 깔끔하게 풀었다
+  * 특별히 없다
+  * 잘 쉬고 오겠다
+* Wayne
+  * 문제 무난하게 풀었다
+  * 없다
+  * 잘 쉬고 오겠다
+* 상호
+  * 문제 시간내에 풀었다
+  * 좀 오래 걸린 것 같다
+  * 다른 분들 코드 더 보겠다
 
 ## 나머지 공부
 * 
