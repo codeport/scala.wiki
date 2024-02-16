@@ -14,6 +14,7 @@
 
 ## 문제풀이
 * Day9
+  * [Wayne](https://gist.github.com/waynejo/cecb5c6db8f64ff6a381913434e227bc)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
