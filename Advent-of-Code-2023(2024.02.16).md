@@ -15,6 +15,7 @@
 ## 문제풀이
 * Day9
   * [Wayne](https://gist.github.com/waynejo/cecb5c6db8f64ff6a381913434e227bc)
+  * [성큼이](https://github.com/sungkmi/aoc-2023/blob/main/src/main/scala/dev/sungkm/aoc2023/day01/Day09.scala)
 
 ## 회고 (좋았던 점/ 아쉬웠던 점/ 다음주 이 시간까지 할 일)
 * 
